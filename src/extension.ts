@@ -23,20 +23,8 @@ export function activate(context: vscode.ExtensionContext) {
 		vscode.window.showInformationMessage('Hello World from wc3-lua-natives!');
 	});
 
-	// Example command to navigate to a native function definition
-	const goToNative = vscode.commands.registerCommand('wc3-lua-natives.goToNative', async (nativeName?: string) => {
-		// If no name provided, ask the user
-		if (!nativeName) {
-			nativeName = await vscode.window.showInputBox({
-				prompt: 'Enter native function name',
-				placeHolder: 'e.g., ConvertRace'
-			});
-		}
-
-		if (!nativeName) {
-			return;
-		}
-
+	// Helper function to navigate to a native definition
+	async function navigateToNative(nativeName: string) {
 		const mapping = jassdocMap[nativeName];
 		if (!mapping) {
 			vscode.window.showErrorMessage(`Native function '${nativeName}' not found in documentation.`);
@@ -59,9 +47,46 @@ export function activate(context: vscode.ExtensionContext) {
 		} catch (error) {
 			vscode.window.showErrorMessage(`Failed to open ${mapping.file}: ${error}`);
 		}
+	}
+
+	// Command to navigate to a native function definition (with input prompt)
+	const goToNative = vscode.commands.registerCommand('wc3-lua-natives.goToNative', async (nativeName?: string) => {
+		// If no name provided, ask the user
+		if (!nativeName) {
+			nativeName = await vscode.window.showInputBox({
+				prompt: 'Enter native function name',
+				placeHolder: 'e.g., ConvertRace'
+			});
+		}
+
+		if (!nativeName) {
+			return;
+		}
+
+		await navigateToNative(nativeName);
 	});
 
-	context.subscriptions.push(disposable, goToNative);
+	// Command to navigate to native under cursor
+	const goToNativeUnderCursor = vscode.commands.registerCommand('wc3-lua-natives.goToNativeUnderCursor', async () => {
+		const editor = vscode.window.activeTextEditor;
+		if (!editor) {
+			return;
+		}
+
+		const document = editor.document;
+		const position = editor.selection.active;
+		const wordRange = document.getWordRangeAtPosition(position);
+
+		if (!wordRange) {
+			vscode.window.showWarningMessage('No word under cursor');
+			return;
+		}
+
+		const word = document.getText(wordRange);
+		await navigateToNative(word);
+	});
+
+	context.subscriptions.push(disposable, goToNative, goToNativeUnderCursor);
 }
 
 // This method is called when your extension is deactivated

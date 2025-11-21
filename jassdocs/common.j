@@ -290,7 +290,7 @@ Warcraft 3 game speed setting:
 | Medium         | `MAP_SPEED_SLOW`   | 0.8x  | 12.5s         |
 | Slow           | `MAP_SPEED_SLOWEST`| 0.6x  | 16.667s       |
 
-@note
+@note 
 This setting is actually just a multiplier for a "base game speed",
 which is normally set to 1.0x (100%).
 
@@ -856,7 +856,7 @@ Returns the race that corresponds to the given integer.
 
 @param i The integer representation of the race.
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -867,7 +867,7 @@ Returns the alliancetype that corresponds to the given integer.
 
 @param i The integer representation of the alliancetype.
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -878,7 +878,7 @@ Returns the racepreference that corresponds to the given integer.
 
 @param i The integer representation of the racepreference.
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -889,7 +889,7 @@ Returns the igamestate that corresponds to the given integer.
 
 @param i The integer representation of the igamestate.
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -900,7 +900,7 @@ Returns the fgamestate that corresponds to the given integer.
 
 @param i The integer representation of the fgamestate.
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -911,7 +911,7 @@ Returns the playerstate that corresponds to the given integer.
 
 @param i The integer representation of the playerstate.
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -922,7 +922,7 @@ Returns the playerscore that corresponds to the given integer.
 
 @param i The integer representation of the playerscore.
 
-@pure
+@pure 
 
 @patch 1.13
 */
@@ -933,14 +933,14 @@ Returns the playergameresult that corresponds to the given integer.
 
 @param i The integer representation of the playergameresult.
 
-@pure
+@pure 
 
 @patch 1.00
 */
 constant native ConvertPlayerGameResult     takes integer i returns playergameresult
 
 /**
-Returns unitstate, first index is 0.
+Returns unitstate, first index is 0. 
 
 It is used to define the constants representing unit state. Accepts any integer, the unitstate reference is always the same for a given integer.
 
@@ -950,7 +950,7 @@ It is used to define the constants representing unit state. Accepts any integer,
 
 @note See: `GetUnitState`, `SetUnitState`.
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -961,7 +961,7 @@ Returns the aidifficulty that corresponds to the given integer.
 
 @param i The integer representation of the aidifficulty.
 
-@pure
+@pure 
 
 @patch 1.07
 */
@@ -972,7 +972,7 @@ Returns the gameevent that corresponds to the given integer.
 
 @param i The integer representation of the gameevent.
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -983,7 +983,7 @@ Returns the playerevent that corresponds to the given integer.
 
 @param i The integer representation of the playerevent.
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -994,7 +994,7 @@ Returns the playerunitevent that corresponds to the given integer.
 
 @param i The integer representation of the playerunitevent.
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -1005,7 +1005,7 @@ Returns the widgetevent that corresponds to the given integer.
 
 @param i The integer representation of the widgetevent.
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -1016,7 +1016,7 @@ Returns the dialogevent that corresponds to the given integer.
 
 @param i The integer representation of the dialogevent.
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -1027,7 +1027,7 @@ Returns the unitevent that corresponds to the given integer.
 
 @param i The integer representation of the unitevent.
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -1038,7 +1038,7 @@ Returns the limitop that corresponds to the given integer.
 
 @param i The integer representation of the limitop.
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -1049,7 +1049,7 @@ Returns the unittype that corresponds to the given integer.
 
 @param i The integer representation of the unittype.
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -1062,7 +1062,7 @@ It is used to define the constants representing gamespeed. First index is 0. Acc
 
 @param i The integer representation of the gamespeed.
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -1073,7 +1073,7 @@ Returns the placement that corresponds to the given integer.
 
 @param i The integer representation of the placement.
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -1084,7 +1084,7 @@ Returns the startlocprio that corresponds to the given integer.
 
 @param i The integer representation of the startlocprio.
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -1095,7 +1095,7 @@ Returns the gamedifficulty that corresponds to the given integer.
 
 @param i The integer representation of the gamedifficulty.
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -1106,7 +1106,7 @@ Returns the gametype that corresponds to the given integer.
 
 @param i The integer representation of the gametype.
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -1117,7 +1117,7 @@ Returns the mapflag that corresponds to the given integer.
 
 @param i The integer representation of the mapflag.
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -1128,7 +1128,7 @@ Returns the mapvisibility that corresponds to the given integer.
 
 @param i The integer representation of the mapvisibility.
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -1139,7 +1139,7 @@ Returns the mapsetting that corresponds to the given integer.
 
 @param i The integer representation of the mapsetting.
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -1150,7 +1150,7 @@ Returns the mapdensity that corresponds to the given integer.
 
 @param i The integer representation of the mapdensity.
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -1161,7 +1161,7 @@ Returns the mapcontrol that corresponds to the given integer.
 
 @param i The integer representation of the mapcontrol.
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -1172,7 +1172,7 @@ Returns the playercolor that corresponds to the given integer.
 
 @param i The integer representation of the playercolor.
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -1183,7 +1183,7 @@ Returns the playerslotstate that corresponds to the given integer.
 
 @param i The integer representation of the playerslotstate.
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -1194,7 +1194,7 @@ Returns the volumegroup that corresponds to the given integer.
 
 @param i The integer representation of the volumegroup.
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -1205,7 +1205,7 @@ Returns the camerafield that corresponds to the given integer.
 
 @param i The integer representation of the camerafield.
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -1216,7 +1216,7 @@ Returns the blendmode that corresponds to the given integer.
 
 @param i The integer representation of the blendmode.
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -1227,7 +1227,7 @@ Returns the raritycontrol that corresponds to the given integer.
 
 @param i The integer representation of the raritycontrol.
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -1238,7 +1238,7 @@ Returns the texmapflags that corresponds to the given integer.
 
 @param i The integer representation of the texmapflags.
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -1250,7 +1250,7 @@ Converts a bitmask in integer i to a fog of war type. See: `fogstate`.
 @note Can be used for extended typecasting.
 <http://www.hiveworkshop.com/forums/j-280/t-232039/>
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -1261,7 +1261,7 @@ Returns the effecttype that corresponds to the given integer.
 
 @param i The integer representation of the effecttype.
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -1272,7 +1272,7 @@ Returns the version that corresponds to the given integer.
 
 @param i The integer representation of the version.
 
-@pure
+@pure 
 
 @patch 1.07
 */
@@ -1283,7 +1283,7 @@ Returns the itemtype that corresponds to the given integer.
 
 @param i The integer representation of the itemtype.
 
-@pure
+@pure 
 
 @patch 1.07
 */
@@ -1294,7 +1294,7 @@ constant native ConvertItemType             takes integer i returns itemtype
 `ConvertAttackType(7)`.
 <http://www.hiveworkshop.com/forums/t-269/h-227993/>
 
-@pure
+@pure 
 
 @patch 1.17a
 */
@@ -1305,7 +1305,7 @@ Returns the damagetype that corresponds to the given integer.
 
 @param i The integer representation of the damagetype.
 
-@pure
+@pure 
 
 @patch 1.17a
 */
@@ -1316,7 +1316,7 @@ Returns the weapontype that corresponds to the given integer.
 
 @param i The integer representation of the weapontype.
 
-@pure
+@pure 
 
 @patch 1.17a
 */
@@ -1327,7 +1327,7 @@ Returns the soundtype that corresponds to the given integer.
 
 @param i The integer representation of the soundtype.
 
-@pure
+@pure 
 
 @patch 1.17a
 */
@@ -1338,7 +1338,7 @@ Returns the pathingtype that corresponds to the given integer.
 
 @param i The integer representation of the pathingtype.
 
-@pure
+@pure 
 
 @patch 1.18a
 */
@@ -1349,7 +1349,7 @@ Returns the mousebuttontype that corresponds to the given integer.
 
 @param i The integer representation of the mousebuttontype.
 
-@pure
+@pure 
 
 @patch 1.29.0.8803
 */
@@ -1360,7 +1360,7 @@ Returns the animtype that corresponds to the given integer.
 
 @param i The integer representation of the animtype.
 
-@pure
+@pure 
 
 @patch 1.30.0.9655
 */
@@ -1371,147 +1371,147 @@ Returns the subanimtype that corresponds to the given integer.
 
 @param i The integer representation of the subanimtype.
 
-@pure
+@pure 
 
 @patch 1.30.0.9655
 */
 constant native ConvertSubAnimType          takes integer i returns subanimtype
 
 /**
-@pure
+@pure 
 
 @patch 1.31.0.11889
 */
 constant native ConvertOriginFrameType      takes integer i returns originframetype
 
 /**
-@pure
+@pure 
 
 @patch 1.31.0.11889
 */
 constant native ConvertFramePointType       takes integer i returns framepointtype
 
 /**
-@pure
+@pure 
 
 @patch 1.31.0.11889
 */
 constant native ConvertTextAlignType        takes integer i returns textaligntype
 
 /**
-@pure
+@pure 
 
 @patch 1.31.0.11889
 */
 constant native ConvertFrameEventType       takes integer i returns frameeventtype
 
 /**
-@pure
+@pure 
 
 @patch 1.31.0.11889
 */
 constant native ConvertOsKeyType            takes integer i returns oskeytype
 
 /**
-@pure
+@pure 
 
 @patch 1.31.0.11889
 */
 constant native ConvertAbilityIntegerField              takes integer i returns abilityintegerfield
 
 /**
-@pure
+@pure 
 
 @patch 1.31.0.11889
 */
 constant native ConvertAbilityRealField                 takes integer i returns abilityrealfield
 
 /**
-@pure
+@pure 
 
 @patch 1.31.0.11889
 */
 constant native ConvertAbilityBooleanField              takes integer i returns abilitybooleanfield
 
 /**
-@pure
+@pure 
 
 @patch 1.31.0.11889
 */
 constant native ConvertAbilityStringField               takes integer i returns abilitystringfield
 
 /**
-@pure
+@pure 
 
 @patch 1.31.0.11889
 */
 constant native ConvertAbilityIntegerLevelField         takes integer i returns abilityintegerlevelfield
 
 /**
-@pure
+@pure 
 
 @patch 1.31.0.11889
 */
 constant native ConvertAbilityRealLevelField            takes integer i returns abilityreallevelfield
 
 /**
-@pure
+@pure 
 
 @patch 1.31.0.11889
 */
 constant native ConvertAbilityBooleanLevelField         takes integer i returns abilitybooleanlevelfield
 
 /**
-@pure
+@pure 
 
 @patch 1.31.0.11889
 */
 constant native ConvertAbilityStringLevelField          takes integer i returns abilitystringlevelfield
 
 /**
-@pure
+@pure 
 
 @patch 1.31.0.11889
 */
 constant native ConvertAbilityIntegerLevelArrayField    takes integer i returns abilityintegerlevelarrayfield
 
 /**
-@pure
+@pure 
 
 @patch 1.31.0.11889
 */
 constant native ConvertAbilityRealLevelArrayField       takes integer i returns abilityreallevelarrayfield
 
 /**
-@pure
+@pure 
 
 @patch 1.31.0.11889
 */
 constant native ConvertAbilityBooleanLevelArrayField    takes integer i returns abilitybooleanlevelarrayfield
 
 /**
-@pure
+@pure 
 
 @patch 1.31.0.11889
 */
 constant native ConvertAbilityStringLevelArrayField     takes integer i returns abilitystringlevelarrayfield
 
 /**
-@pure
+@pure 
 
 @patch 1.31.0.11889
 */
 constant native ConvertUnitIntegerField                 takes integer i returns unitintegerfield
 
 /**
-@pure
+@pure 
 
 @patch 1.31.0.11889
 */
 constant native ConvertUnitRealField                    takes integer i returns unitrealfield
 
 /**
-@pure
+@pure 
 
 @patch 1.31.0.11889
 */
@@ -1549,119 +1549,119 @@ for k,rawcode in pairs(t) do
 end
 ```
 
-@pure
+@pure 
 
 @patch 1.31.0.11889
 */
 constant native ConvertUnitStringField                  takes integer i returns unitstringfield
 
 /**
-@pure
+@pure 
 
 @patch 1.31.0.11889
 */
 constant native ConvertUnitWeaponIntegerField           takes integer i returns unitweaponintegerfield
 
 /**
-@pure
+@pure 
 
 @patch 1.31.0.11889
 */
 constant native ConvertUnitWeaponRealField              takes integer i returns unitweaponrealfield
 
 /**
-@pure
+@pure 
 
 @patch 1.31.0.11889
 */
 constant native ConvertUnitWeaponBooleanField           takes integer i returns unitweaponbooleanfield
 
 /**
-@pure
+@pure 
 
 @patch 1.31.0.11889
 */
 constant native ConvertUnitWeaponStringField            takes integer i returns unitweaponstringfield
 
 /**
-@pure
+@pure 
 
 @patch 1.31.0.11889
 */
 constant native ConvertItemIntegerField                 takes integer i returns itemintegerfield
 
 /**
-@pure
+@pure 
 
 @patch 1.31.0.11889
 */
 constant native ConvertItemRealField                    takes integer i returns itemrealfield
 
 /**
-@pure
+@pure 
 
 @patch 1.31.0.11889
 */
 constant native ConvertItemBooleanField                 takes integer i returns itembooleanfield
 
 /**
-@pure
+@pure 
 
 @patch 1.31.0.11889
 */
 constant native ConvertItemStringField                  takes integer i returns itemstringfield
 
 /**
-@pure
+@pure 
 
 @patch 1.31.0.11889
 */
 constant native ConvertMoveType                         takes integer i returns movetype
 
 /**
-@pure
+@pure 
 
 @patch 1.31.0.11889
 */
 constant native ConvertTargetFlag                       takes integer i returns targetflag
 
 /**
-@pure
+@pure 
 
 @patch 1.31.0.11889
 */
 constant native ConvertArmorType                        takes integer i returns armortype
 
 /**
-@pure
+@pure 
 
 @patch 1.31.0.11889
 */
 constant native ConvertHeroAttribute                    takes integer i returns heroattribute
 
 /**
-@pure
+@pure 
 
 @patch 1.31.0.11889
 */
 constant native ConvertDefenseType                      takes integer i returns defensetype
 
 /**
-@pure
+@pure 
 
 @patch 1.31.0.11889
 */
 constant native ConvertRegenType                        takes integer i returns regentype
 
 /**
-@pure
+@pure 
 
 @patch 1.31.0.11889
 */
 constant native ConvertUnitCategory                     takes integer i returns unitcategory
 
 /**
-@pure
+@pure 
 
 @patch 1.31.0.11889
 */
@@ -1681,10 +1681,10 @@ OrderId("humanbuild") == 851995 -- this order opens the human build menu
 
 @bug Do not use this in a global initialisation (map init) as it returns 0 there.
 
-@bug
+@bug 
 Orders: `humainbuild` / `orcbuild` / `nightelfbuild` / `undeadbuild` are [totally broken](https://www.hiveworkshop.com/threads/build-order-causing-all-player-builders-to-open-build-menu.339196/post-3529953), don't issue them.
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -1703,7 +1703,7 @@ OrderId2String(851995) --> returns "humanbuild" (opens human build menu)
 
 @note See: `OrderId`, `GetIssuedOrderId`
 
-@pure
+@pure 
 
 @bug Always returns null after the game is loaded/if the game is a replay.
 
@@ -1739,7 +1739,7 @@ Apparently ability names were never implemented.
 
 @note See: `AbilityId2String`, `AddSpellEffect`
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -1751,7 +1751,7 @@ Apparently ability names were never implemented.
 
 @note See: `AbilityId`, `AddSpellEffect`
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -1769,9 +1769,9 @@ If the object ID is invalid, returns literal `Default string` in any locale.
 
 @note See: `UnitId2String`.
 
-@pure
+@pure 
 
-@async
+@async 
 
 @bug Do not use this in a global initialisation (on map init) as it crashes the game there.
 
@@ -3918,15 +3918,15 @@ Use `GetSummonedUnit` for the new unit and `GetSummoningUnit` for the spell cast
 @patch 1.00
 */
     constant unitevent EVENT_UNIT_DESELECTED                            = ConvertUnitEvent(58)
-
+                                                                        
 
 /**
 @patch 1.00
 */
-    constant unitevent EVENT_UNIT_STATE_LIMIT                           = ConvertUnitEvent(59)
+    constant unitevent EVENT_UNIT_STATE_LIMIT                           = ConvertUnitEvent(59)                                                                        
 
-    // Events which may have a filter for the "other unit"
-    //
+    // Events which may have a filter for the "other unit"              
+    //                                                                  
 
 /**
 @patch 1.00
@@ -3947,7 +3947,7 @@ Use `GetSummonedUnit` for the new unit and `GetSummoningUnit` for the spell cast
 @patch 1.00
 */
     constant unitevent EVENT_UNIT_RESCUED                               = ConvertUnitEvent(63)
-
+                                                                        
 
 /**
 @patch 1.00
@@ -3958,7 +3958,7 @@ Use `GetSummonedUnit` for the new unit and `GetSummoningUnit` for the spell cast
 @patch 1.00
 */
     constant unitevent EVENT_UNIT_CONSTRUCT_FINISH                      = ConvertUnitEvent(65)
-
+                                                                        
 
 /**
 @patch 1.00
@@ -3974,10 +3974,10 @@ Use `GetSummonedUnit` for the new unit and `GetSummoningUnit` for the spell cast
 @patch 1.00
 */
     constant unitevent EVENT_UNIT_UPGRADE_FINISH                        = ConvertUnitEvent(68)
-
-    // Events which involve the specified unit performing
-    // training of other units
-    //
+                                                                        
+    // Events which involve the specified unit performing               
+    // training of other units                                          
+    //                                                                  
 
 /**
 @patch 1.00
@@ -3993,7 +3993,7 @@ Use `GetSummonedUnit` for the new unit and `GetSummoningUnit` for the spell cast
 @patch 1.00
 */
     constant unitevent EVENT_UNIT_TRAIN_FINISH                          = ConvertUnitEvent(71)
-
+                                                                        
 
 /**
 @patch 1.00
@@ -4009,7 +4009,7 @@ Use `GetSummonedUnit` for the new unit and `GetSummoningUnit` for the spell cast
 @patch 1.00
 */
     constant unitevent EVENT_UNIT_RESEARCH_FINISH                       = ConvertUnitEvent(74)
-
+                                                                        
 
 /**
 A generic order for a unit, without an explicit target.
@@ -4051,7 +4051,7 @@ Examples:
 @patch 1.00
 */
     constant unitevent EVENT_UNIT_ISSUED_TARGET_ORDER                   = ConvertUnitEvent(77)
-
+                                                                       
 
 /**
 @patch 1.00
@@ -4062,7 +4062,7 @@ Examples:
 @patch 1.00
 */
     constant unitevent EVENT_UNIT_HERO_SKILL                            = ConvertUnitEvent(79)
-
+                                                                        
 
 /**
 @patch 1.00
@@ -4083,7 +4083,7 @@ Examples:
 @patch 1.00
 */
     constant unitevent EVENT_UNIT_HERO_REVIVE_FINISH                    = ConvertUnitEvent(83)
-
+                                                                        
 
 /**
 Runs when a unit summons another unit.
@@ -4100,7 +4100,7 @@ the new unit is spawned.
 @patch 1.00
 */
     constant unitevent EVENT_UNIT_SUMMON                                = ConvertUnitEvent(84)
-
+                                                                        
 
 /**
 @patch 1.00
@@ -4153,8 +4153,8 @@ a specific widget (unit/item/destructable).
     // Frozen Throne Expansion Events
     // Need to be added here to preserve compat
     //===================================================
-
-    //===================================================
+   
+    //===================================================    
     // For use with TriggerRegisterGameEvent
     //===================================================
 
@@ -4259,7 +4259,7 @@ followMouse_func = function()
 	if not followMouse_unit then
 		followMouse_unit = CreateUnit(followMouse_player, FourCC("Otch"), -100, 0, 90)
 	end
-
+	
 	local unit = followMouse_unit
 	local mx,my = BlzGetTriggerPlayerMouseX(), BlzGetTriggerPlayerMouseY()
 	SetUnitX(unit, mx); SetUnitY(unit, my)
@@ -5119,7 +5119,7 @@ See `fogstate` for an explanation.
     constant frameeventtype         FRAMEEVENT_POPUPMENU_ITEM_CHANGED    = ConvertFrameEventType(10)
 
 /**
-Not functional.
+Not functional. 
 
 @note This constant is exposed in the API but has no corresponding implementation in the internal event map.
 
@@ -5128,7 +5128,7 @@ Not functional.
     constant frameeventtype         FRAMEEVENT_MOUSE_DOUBLECLICK         = ConvertFrameEventType(11)
 
 /**
-Not functional.
+Not functional. 
 
 @note This constant is exposed in the API but has no corresponding implementation in the internal event map.
 
@@ -6109,7 +6109,7 @@ Not functional.
 //===================================================
 // Instanced Object Operation API constants
 //===================================================
-
+    
     // Ability
 
 /**
@@ -6229,7 +6229,7 @@ Vertical position aka "Art - Button Position - Research (Y)". Point of origin: t
 /**
 @patch 1.31.0.11889
 */
-    constant abilityintegerfield ABILITY_IF_LEVEL_SKIP_REQUIREMENT          = ConvertAbilityIntegerField('alsk')
+    constant abilityintegerfield ABILITY_IF_LEVEL_SKIP_REQUIREMENT          = ConvertAbilityIntegerField('alsk') 
 
 
 /**
@@ -8074,7 +8074,7 @@ Vertical position aka "Art - Button Position - Research (Y)". Point of origin: t
 /**
 @patch 1.31.0.11889
 */
-    constant abilityreallevelfield ABILITY_RLF_MOVEMENT_SPEED_FACTOR_POA4                        = ConvertAbilityRealLevelField('Poa4')
+    constant abilityreallevelfield ABILITY_RLF_MOVEMENT_SPEED_FACTOR_POA4                        = ConvertAbilityRealLevelField('Poa4')   
 
 /**
 @patch 1.31.0.11889
@@ -10625,7 +10625,7 @@ TARGETS_ALLOWED = {
 @patch 1.31.0.11889
 */
     constant unitweaponbooleanfield UNIT_WEAPON_BF_ATTACK_PROJECTILE_HOMING_ENABLED = ConvertUnitWeaponBooleanField('umh1')
-
+    
 
 /**
 @note Works as intended
@@ -10675,7 +10675,7 @@ TARGETS_ALLOWED = {
 @patch 1.31.0.11889
 */
     constant movetype       MOVE_TYPE_UNBUILDABLE           = ConvertMoveType(64)
-
+    
     // Target Flag
 
 /**
@@ -10990,7 +10990,7 @@ Converts degrees into radians. This is similar to multiplying the degree value b
 @note This is slightly more accurate than multiplying the degree value
 by `bj_PI / 2`. `bj_PI` has a value of 3.14159. This native uses a pi value closer to 3.141592496.
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -11001,7 +11001,7 @@ Converts a radian value into its degree equivalent.
 
 @param radians The radian value to be converted.
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -11014,7 +11014,7 @@ the input is all real numbers and the range of the output is -1 to 1 inclusive.
 
 @param radians The input radians.
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -11026,7 +11026,7 @@ the input is all real numbers and the range of the output is -1 to 1 inclusive.
 
 @param radians The input radians.
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -11037,7 +11037,7 @@ Takes a real value input in radians and returns its tangent value.
 
 @param radians The input radians.
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -11052,7 +11052,7 @@ Returns 0 for invalid input.
 
 @param y A value between -1 and 1.
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -11065,7 +11065,7 @@ Returns 0 for invalid input.
 
 @param x A value between -1 and 1.
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -11079,7 +11079,7 @@ Returns 0 for invalid input.
 
 @param x A value between -1 and 1.
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -11092,7 +11092,7 @@ Arctangent function with two arguments.
 The result is returned in radians in range (-Pi;Pi].
 Returns 0 if x and y are both 0
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -11106,7 +11106,7 @@ If x is less than or equal to zero this returns 0.0
 
 @param x Should be greater than or equal to 0.
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -11121,7 +11121,7 @@ native SquareRoot takes real x returns real
 Computes x to the y'th power.
 If y is zero this returns 1.0 and if both x is zero and y is less than zero this returns 0.0
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -11131,7 +11131,7 @@ native Pow      takes real x, real power returns real
 /**
 @patch 1.32.0.14411
 
-@pure
+@pure 
 */
 constant native MathRound takes real r returns integer
 
@@ -11143,7 +11143,7 @@ Returns a real representation for integer i.
 
 Lua: If i is not an integer or i is null, raises an error.
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -11159,7 +11159,7 @@ For extermely large values the minimum/maximum representable signed integer will
 
 @note NaN is not a possible value in Warcraft 3 (always reset to 1.0).
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -11170,7 +11170,7 @@ Returns the string representation for integer i.
 
 Lua: Raises an error if i is null or has no integer representation.
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -11189,7 +11189,7 @@ Equivalent to: `R2SW(r, 0, 3)` and Lua: `string.format("%.3f", r)`{.lua}
 
 @note See: `R2SW`.
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -11210,7 +11210,7 @@ but does not support negative width (left-align with right padding).
 R2SW(31.1235, 5, 3) == "31.124"
 R2SW(1, 5, 0) == "  1.0" --> two spaces followed by number
 ```
-
+	
 
 @param r The number to be converted.
 
@@ -11222,7 +11222,7 @@ R2SW(1, 5, 0) == "  1.0" --> two spaces followed by number
 
 @note See: `R2S` for a simple converter with preset values.
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -11258,7 +11258,7 @@ are not supported.
 If the input string starts with some valid input but ends in invalid input
 this will return the conversion of the valid part: `S2I("123asd") == 123`.
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -11279,7 +11279,7 @@ are not supported.
 If the input string starts with some valid input but ends in invalid input
 this will return the conversion of the valid part: `S2R(".123asd") == 0.123`.
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -11338,7 +11338,7 @@ SubString("abcdef", 2, 0) == "cdef"
 
 @param end Last position, zero-indexed, exclusive.
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -11350,7 +11350,7 @@ This means Unicode (non-ASCII) characters will take up and return a higher byte 
 
 **Example**: `StringLength("я")` returns 2.
 
-@pure
+@pure 
 
 @patch 1.13
 */
@@ -11363,7 +11363,7 @@ Turns the text to upper/lower case and returns it. Only works for ASCII characte
 
 @param upper True: turn to UPPER CASE. False: turn to lower case.
 
-@pure
+@pure 
 
 @patch 1.13
 */
@@ -11387,7 +11387,7 @@ StringHash is also used for variable lookup: string name -> integer index.
 It's unknown if hashes of these characters are different in old versions between Windows/Mac OS
 or depends on OS-default character page settings (non-Unicode programs on Windows).
 
-@pure
+@pure 
 
 @patch 1.24a
 */
@@ -11406,7 +11406,7 @@ Possible sources are the .fdf files and the war3map.wts file.
 @bug (Jass) Cannot assign it to a constant variable as it will crash the game.
 `constant string foo = GetLocalizedString("bar")`
 
-@async
+@async 
 
 @patch 1.00
 */
@@ -11429,7 +11429,7 @@ into your map. A sample `war3mapMisc.txt` could look like this:
 
 See also <https://www.hiveworkshop.com/threads/chrord.274579/>.
 
-@async
+@async 
 
 @patch 1.00
 */
@@ -11454,7 +11454,7 @@ the map for preview.
 
 @note v1.32.10: WorldEditor limits map name input to 36 characters (ASCII/Unicode).
 
-@note
+@note 
 Old game versions (tested v1.0) used different sources for map name based on
 where it was intended to be displayed:
 
@@ -12514,7 +12514,7 @@ X for the maximum point (maxX, maxY).
     |    |
     |    |
     N----+
-
+	
 
 @bug You can't create your own rectangle that would match the dimensions
 of `GetWorldBounds`. The maxX and maxY will be smaller by `32.0` than that of
@@ -12632,7 +12632,7 @@ Returns zero if `whichRect` is null or invalid.
 native GetRectCenterY           takes rect whichRect returns real
 
 /**
-Returns rectangle's bottom-left X coordinate.
+Returns rectangle's bottom-left X coordinate. 
 
 Returns zero if `whichRect` is null or invalid.
 
@@ -12641,7 +12641,7 @@ Returns zero if `whichRect` is null or invalid.
 native GetRectMinX              takes rect whichRect returns real
 
 /**
-Returns rectangle's bottom-left Y coordinate.
+Returns rectangle's bottom-left Y coordinate. 
 
 Returns zero if `whichRect` is null or invalid.
 
@@ -12650,7 +12650,7 @@ Returns zero if `whichRect` is null or invalid.
 native GetRectMinY              takes rect whichRect returns real
 
 /**
-Returns rectangle's top-right X coordinate.
+Returns rectangle's top-right X coordinate. 
 
 Returns zero if `whichRect` is null or invalid.
 
@@ -12659,7 +12659,7 @@ Returns zero if `whichRect` is null or invalid.
 native GetRectMaxX              takes rect whichRect returns real
 
 /**
-Returns rectangle's top-right Y coordinate.
+Returns rectangle's top-right Y coordinate. 
 
 Returns zero if `whichRect` is null or invalid.
 
@@ -12801,7 +12801,7 @@ The current Z-height at that map position can be retrieved with `GetLocationZ`.
 To avoid leaks, use `RemoveLocation` to destroy the location.
 
 @note Some natives may return a location with (0,0,0) which is different from
-a manually created location at (x=0,y=0) that will return the map's height via `GetLocationZ`.
+a manually created location at (x=0,y=0) that will return the map's height via `GetLocationZ`. 
 
 @patch 1.00
 */
@@ -12865,7 +12865,7 @@ Other reasons could be the rendering state of destructables and visibility diffe
 
 @note Returns 0 if `whichLocation` is null.
 
-@async
+@async 
 
 @patch 1.18a
 */
@@ -13180,7 +13180,7 @@ in the best case it does nothing but in the worst case it would affect some inte
 
 This behavior is similar to `Filter`.
 
-@pure
+@pure 
 
 @note See: `And`, `Or`, `Not`, `Condition`, `Filter`, `DestroyCondition`
 
@@ -13222,7 +13222,7 @@ in the best case it does nothing but in the worst case it would affect some inte
 
 This behavior is similar to `Condition`.
 
-@pure
+@pure 
 
 @note See: `And`, `Or`, `Not`, `Condition`, `DestroyFilter`;
 `GetFilterUnit`, `GetFilterItem`, `GetFilterPlayer`, `GetFilterDestructable`.
@@ -14091,7 +14091,7 @@ whichIssuedOrderTrig = CreateTrigger()
 whichIssuedTargetOrderTrig = CreateTrigger()
 whichIssuedPointOrderTrig = CreateTrigger()
 
-whichOrderTrigEvent =
+whichOrderTrigEvent = 
 	TriggerRegisterUnitEvent(whichIssuedOrderTrig,       footman, EVENT_UNIT_ISSUED_ORDER)
 
 whichIssuedTargetOrderTrigEvent =
@@ -14167,7 +14167,7 @@ get that target object first.
 @note Returned location must be removed with `RemoveLocation` to avoid leaks.
 
 @note When this is used improperly, it returns a location with (0,0,0) which is different from
-a manually created location at (x=0,y=0) that will return the map's height via `GetLocationZ`.
+a manually created location at (x=0,y=0) that will return the map's height via `GetLocationZ`. 
 
 @note See: `GetOrderPointX`, `GetOrderPointY` if you want to avoid object creation or don't need the Z coordinate.
 
@@ -14587,7 +14587,7 @@ function widgetDied()
 		i = LoadItemHandle(hasht, 1, 1) -- retrieve as item
 	end
 	print("died object (widget, unit, destr, item):", w, u, d, i)
-
+	
 	local wXpos, uXpos, dXpos, iXpos
 	wXpos = GetWidgetX(w)
 	if u then uXpos = GetUnitX(u) end
@@ -15325,7 +15325,7 @@ d = CreateDestructable(FourCC("LTbr"), 96, 0, 180, 1, 0)
 print(GetDestructableName(d)) --> "Barrel"
 ```
 
-@async
+@async 
 
 @note See: `GetUnitName`, `GetItemName`, `GetObjectName`.
 
@@ -15427,7 +15427,7 @@ native          SetItemInvulnerable takes item whichItem, boolean flag returns n
 native          IsItemInvulnerable  takes item whichItem returns boolean
 
 /**
-@note
+@note 
 An item can be hidden locally, but it will desync if visibility causes a local side-effect.
 
 @patch 1.07
@@ -15505,7 +15505,7 @@ item = CreateItem(FourCC("war2"), 64, 128)
 print(GetItemName(item)) --> Боевые барабаны орков (Orcs' battledrums)
 ```
 
-@async
+@async 
 
 @note See: `GetUnitName`, `GetDestructableName`, `GetObjectName`.
 
@@ -15551,7 +15551,7 @@ Returns handle to unit.
     -- Lua
     CreateUnit(Player(0), FourCC("hfoo"), -30, 0, 90)
 ```
-
+	
 
 @param id The owner of the unit.
 
@@ -15571,7 +15571,7 @@ Returns handle to unit.
 
 @note See: `bj_UNIT_FACING` constant for default facing direction of units in BJ scripts and GUI.
 
-@note
+@note 
 If you want to create a unit with a specific shadow you can use something along
 these lines. [See also](https://www.hiveworkshop.com/threads/how-to-remove-building-shadow.246701/#post-2469975).
 
@@ -15677,7 +15677,7 @@ Set unit's unit state to a new absolute value.
 **Example:** Set unit's max mana to 105 MP.
 
     call SetUnitState(myUnit, UNIT_STATE_MAX_MANA, 105.0)
-
+	
 
 @note See: `GetUnitState`.
 
@@ -15730,10 +15730,10 @@ do
 		return function()
 			local speed = followWave_speed
 			local amplitudeX, amplitudeY = 128, 128
-
+			
 			local ux,uy = mapX+math.sin(counter)*amplitudeX, mapY+math.cos(counter)*amplitudeY
 			setPosFunc(whichUnit, ux, uy)
-
+			
 			counter = counter + math.pi/60 * speed
 			if counter > math.pi*2 then
 				counter = counter - math.pi*2
@@ -15987,7 +15987,7 @@ Sets a unit's player color accent (tinting).
 @bug Visual bug (tested v1.32.10): if you create two units of the same type (Normal and Colored)
 and set Colored's color to a different color, then clicking between the two units
 will not change the portrait color. The portrait will only update correctly if you
-deselect the unit.
+deselect the unit. 
 
 @patch 1.00
 */
@@ -16453,7 +16453,7 @@ Returns the level of the ability for the unit.
 If the unit has one of them, it has all of them (and vice-versa). Therefore a wisp with 'ANbu'==1 also has 'AHbu'==1.
 See: <https://github.com/lep/jassdoc/issues/152>
 
-@note 'ABnP' can be used to detect building in construction and 'AUnP' for upgrading building
+@note 'ABnP' can be used to detect building in construction and 'AUnP' for upgrading building 
 
 @patch 1.13
 */
@@ -16488,7 +16488,7 @@ Returns the new ability level.
 @param abilcode The four digit rawcode representation of the ability.
 
 @bug `IncUnitAbilityLevel` can increase an abilities level to maxlevel+1.
-On maxlevel+1 all ability fields are 0.
+On maxlevel+1 all ability fields are 0. 
 See <http://www.wc3c.net/showthread.php?p=1029039#post1029039>
 and <http://www.hiveworkshop.com/forums/lab-715/silenceex-everything-you-dont-know-about-silence-274351/>.
 
@@ -16543,7 +16543,7 @@ Returns false otherwise (hero alive, unit isn't a hero/doesn't exist etc.).
 @param y Y map coordinate.
 
 @param doEyecandy True to revive with revival special effects, false without.
-Special effects include: sound, visual effect.
+Special effects include: sound, visual effect. 
 
 @note If the unit has a food cost != 0 (greater or less than 0), for the revival to be successful, the owning player of the unit must not exceed the maximum food limit
 (including the revived unit's food cost), i.e., `PLAYER_STATE_RESOURCE_FOOD_USED` + unit's food cost <= `PLAYER_STATE_FOOD_CAP_CEILING`.
@@ -16563,7 +16563,7 @@ Returns false otherwise (hero alive, unit isn't a hero/doesn't exist etc.)
 @param loc Location on map.
 
 @param doEyecandy True to revive with revival special effects, false without.
-Special effects include: sound, visual effect.
+Special effects include: sound, visual effect. 
 
 @note If the unit has a food cost != 0 (greater or less than 0), for the revival to be successful, the owning player of the unit must not exceed the maximum food limit
 (including the revived unit's food cost), i.e., `PLAYER_STATE_RESOURCE_FOOD_USED` + unit's food cost <= `PLAYER_STATE_FOOD_CAP_CEILING`.
@@ -16896,7 +16896,7 @@ Units that cannot use items will not do anything.
 Examples:
 
 - Potion of Healing `'phea'`:
-Restores HP
+Restores HP 
 
 - Dagger of Escape `'desc'`:
 Casts immediately towards (x,y), even if too far, item on cooldown.
@@ -17016,7 +17016,7 @@ Returns unit's current unit state as an absolute value.
 **Example:** Retrieve a unit's current/max HP and mana:
 
     call GetUnitState(myUnit, UNIT_STATE_MAX_MANA) // returns 285.0
-
+	
 
 @note See: `SetUnitState`.
 
@@ -17057,7 +17057,7 @@ print(GetUnitName(u)) --> "Footman"
 
 @param whichUnit Target unit.
 
-@async
+@async 
 
 @note See: `BlzSetUnitName`, `GetHeroProperName`, `GetDestructableName`, `GetItemName`, `GetObjectName`.
 
@@ -17182,7 +17182,7 @@ constant native IsUnitType          takes unit whichUnit, unittype whichUnitType
 /**
 @note Useless. Use operator== instead.
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -17294,7 +17294,7 @@ Returns:
 @bug Removing non-interrupt abilities like divine shield while they're being
 cast (at the EVENT_PLAYER_UNIT_SPELL_EFFECT point), and while the caster is
 moving, will cause the caster to become unresponsive to new commands until
-they reach their ordered move point.
+they reach their ordered move point. 
 
 @note See `UnitModifySkillPoints`/`ModifyHeroSkillPoints` to grant a hero skill points.
 
@@ -17968,7 +17968,7 @@ Returns the instance of player based on ID number.
 This function always returns the same instance, does not create new objects.
 If used with invalid values (below 0 or above `GetBJMaxPlayerSlots`), returns null in Reforged, crashed on Classic.
 
-@note
+@note 
 Common.j: IDs start from 0, e.g. Player(0) is red, 1 is blue etc. -> `GetPlayerId`
 Blizzard.j (WorldEdit): IDs start with 1 -> `GetConvertedPlayerId`.
 
@@ -17977,7 +17977,7 @@ Blizzard.j (WorldEdit): IDs start with 1 -> `GetConvertedPlayerId`.
 @bug In old versions (which?) crashes the game if used with wrong values, that is values greather than 15
 or values lower than 0.
 
-@pure
+@pure 
 
 @patch 1.00
 */
@@ -17993,14 +17993,14 @@ Always test your map in LAN multiplayer after changing code around it.
 Warcraft 3 has the lock-step network/execution model.
 This means the game simulation and code run on all players' computers with the exact same data at any point in time.
 Look at this example (Lua):
-
+    
 ```{.lua}
 function whoami_command()
     -- all players know who entered this command, equal value on every computer
     local player_who_entered_command = GetTriggerPlayer()
     -- this always points to you!
-    local myself = GetLocalPlayer()
-
+    local myself = GetLocalPlayer() 
+    
     local command_player_name = GetPlayerName(player_who_entered_command)
     local my_player_name = GetPlayerName(myself)
     -- everybody will see this player's name
@@ -18030,7 +18030,7 @@ changing their health, attack, invisibility etc. - anything that changes the gam
        call KillUnit(someUnit)
     endif
 
-@async
+@async 
 
 @patch 1.00
 */
@@ -18842,7 +18842,7 @@ On a QWERTY layout you need to press SHIFT+2 to enter "@".
 
 @note You can add up to 12 working buttons.
 
-@bug
+@bug 
 The 13th button will still render correctly, but not work when clicked/hotkey is used.
 The 14th button will render outside the dialog border background.
 The 15th button will render outside the visible area (you'll see a few pixels of it at the bottom).
@@ -19720,7 +19720,7 @@ function bounds(low, high)
     local delta = (low > high) and (low - high) or (high - low)
     local mid = low + delta / 2
     local max = low + delta
-
+		
     return min, mid, max
 end
 ````
@@ -19871,7 +19871,7 @@ Useful for testing or when you want a repeatable outcome. WorldEdit has an optio
 	GetRandomInt(0, 18) == 2
 	SetRandomSeed(42)
 	GetRandomInt(0, 18) == 12
-
+	
 
 @param seed New seed for the PRNG.
 
@@ -19925,7 +19925,7 @@ The text line fades out in the end.
 @param message text (supports color codes)
 
 @bug Changing x or y moves the entire text box, including previously displayed lines.
-An example is shown at
+An example is shown at 
 [Luashine/DisplayTextToPlayer-position](https://github.com/Luashine/wc3-test-maps/blob/master/DisplayTextToPlayer-position/DisplayTextToPlayer-position.md)
 
 @note The text lines are bottom-left aligned: text continues to the right and new lines
@@ -20580,7 +20580,7 @@ This is called "ally color mode" by the game (hotkey: Alt+A).
 If the models you use rely on this color to match player color,
 you can choose to force state=0 with `SetAllyColorFilterState`.
 
-@async
+@async 
 
 @patch 1.07
 */
@@ -20624,7 +20624,7 @@ next to the minimap to toggle it while playing (hotkey: Alt+R).
 
 @note See: `SetCreepCampFilterState`, `GetAllyColorFilterState`
 
-@async
+@async 
 
 @patch 1.13
 */
@@ -20717,7 +20717,7 @@ Drag select will not allow you to select too.
 
 If `false`, no visual indicator is shown.
 
-@note
+@note 
 You can use `SelectUnit` and other functions to select the units for a player,
 even when `state` is set to `false`.
 
@@ -21613,7 +21613,7 @@ Returns true if minimized, false if maximized.
 
 @param lb Target multiboard.
 
-@async
+@async 
 
 @note See: `MultiboardMinimize`.
 
@@ -22177,7 +22177,7 @@ the z-offset specified by the camerasetup through `CameraSetupSetField`.
 @param zDestOffset The camera's z-offset will gradually change to this value over the specified duration.
 
 @bug If a player pauses the game after the camerasetup has been applied, the
-z-offset of the game camera will change to the z-offset of the camerasetup for that player.
+z-offset of the game camera will change to the z-offset of the camerasetup for that player. 
 
 @patch 1.00
 */
@@ -22398,7 +22398,7 @@ native GetCameraMargin                  takes integer whichMargin returns real
 /**
 Return-value for the local players camera only.
 
-@async
+@async 
 
 @patch 1.00
 */
@@ -22407,7 +22407,7 @@ constant native GetCameraBoundMinX          takes nothing returns real
 /**
 Return-value for the local players camera only.
 
-@async
+@async 
 
 @patch 1.00
 */
@@ -22416,7 +22416,7 @@ constant native GetCameraBoundMinY          takes nothing returns real
 /**
 Return-value for the local players camera only.
 
-@async
+@async 
 
 @patch 1.00
 */
@@ -22425,7 +22425,7 @@ constant native GetCameraBoundMaxX          takes nothing returns real
 /**
 Return-value for the local players camera only.
 
-@async
+@async 
 
 @patch 1.00
 */
@@ -22434,7 +22434,7 @@ constant native GetCameraBoundMaxY          takes nothing returns real
 /**
 Return-value for the local players camera only.
 
-@async
+@async 
 
 @patch 1.00
 */
@@ -22443,7 +22443,7 @@ constant native GetCameraField              takes camerafield whichField returns
 /**
 Return-value for the local players camera only.
 
-@async
+@async 
 
 @patch 1.00
 */
@@ -22452,7 +22452,7 @@ constant native GetCameraTargetPositionX    takes nothing returns real
 /**
 Return-value for the local players camera only.
 
-@async
+@async 
 
 @patch 1.00
 */
@@ -22461,7 +22461,7 @@ constant native GetCameraTargetPositionY    takes nothing returns real
 /**
 Return-value for the local players camera only.
 
-@async
+@async 
 
 @patch 1.00
 */
@@ -22470,7 +22470,7 @@ constant native GetCameraTargetPositionZ    takes nothing returns real
 /**
 Return-value for the local players camera only.
 
-@async
+@async 
 
 @patch 1.00
 */
@@ -22479,7 +22479,7 @@ constant native GetCameraTargetPositionLoc  takes nothing returns location
 /**
 Return-value for the local players camera only.
 
-@async
+@async 
 
 @patch 1.00
 */
@@ -22488,7 +22488,7 @@ constant native GetCameraEyePositionX       takes nothing returns real
 /**
 Return-value for the local players camera only.
 
-@async
+@async 
 
 @patch 1.00
 */
@@ -22497,7 +22497,7 @@ constant native GetCameraEyePositionY       takes nothing returns real
 /**
 Return-value for the local players camera only.
 
-@async
+@async 
 
 @patch 1.00
 */
@@ -22506,7 +22506,7 @@ constant native GetCameraEyePositionZ       takes nothing returns real
 /**
 Return-value for the local players camera only.
 
-@async
+@async 
 
 @patch 1.00
 */
@@ -22545,7 +22545,7 @@ The known settings available in Warcraft III are:
 | Value              |  Setting               |
 |--------------------| ---------------------- |
 |`"CombatSoundsEAX"` | combat                 |
-|`"KotoDrumsEAX"`    | drums                  |
+|`"KotoDrumsEAX"`    | drums                  | 
 |`"SpellsEAX"`       | spells                 |
 |`"MissilesEAX"`     | missiles               |
 |`"HeroAcksEAX"`     | hero acknowledgements  |
@@ -22750,7 +22750,7 @@ You can overcome this by starting one earlier and then using `SetSoundPosition`.
 native StartSound                   takes sound soundHandle returns nothing
 
 /**
-Starts playing a sound.
+Starts playing a sound. 
 
 @note An officially exported native in: 1.33.0 (checked v1.33.0.18897 PTR).
 Unofficially available in: 1.32 (not declared a native, but visible in Lua).
@@ -22933,7 +22933,7 @@ Returns sound length in milliseconds.
 if you use native wc3-sounds as these can have different length in different languages.
 This can cause desyncs if you use the duration for non-local stuff.
 
-@async
+@async 
 
 @patch 1.00
 */
@@ -22946,7 +22946,7 @@ Returns length of the sound file under the path in milliseconds.
 if you use native wc3-sounds as these can have different length in different languages.
 This can cause desyncs if you use the duration for non-local stuff.
 
-@async
+@async 
 
 @patch 1.00
 */
@@ -22967,7 +22967,7 @@ native VolumeGroupReset             takes nothing returns nothing
 /**
 @note If you just started the sound this still returns false.
 
-@async
+@async 
 
 @patch 1.00
 */
@@ -23201,7 +23201,7 @@ If the attachment point does not exist, it will attach the effect to the model's
 @note Strings such as "Large" and "Medium" affect effects' sizes on the widget
 it is attached to. You can add or remove these by going to the object editor and
 modifying "Art - Required Animation Names - Attachments" for a particular unit
-you are attaching effects to.
+you are attaching effects to. 
 
 @note To create an effect only visible to one player see <https://www.hiveworkshop.com/threads/gs.300430/#post-3209073>.
 
@@ -23472,14 +23472,14 @@ native SetLightningColor            takes lightning whichBolt, real r, real g, r
 @bug Does nothing because no one knows what "abilityString" is supposed to be.
 It's probably not implemented like `AbilityId2String` doesn't work too.
 
-@pure
+@pure 
 
 @patch 1.17a
 */
 native GetAbilityEffect             takes string abilityString, effecttype t, integer index returns string
 
 /**
-@pure
+@pure 
 
 @patch 1.17a
 */
@@ -23489,14 +23489,14 @@ native GetAbilityEffectById         takes integer abilityId, effecttype t, integ
 @bug Does nothing because no one knows what "abilityString" is supposed to be.
 It's probably not implemented like `AbilityId2String` doesn't work too.
 
-@pure
+@pure 
 
 @patch 1.17a
 */
 native GetAbilitySound              takes string abilityString, soundtype t returns string
 
 /**
-@pure
+@pure 
 
 @patch 1.17a
 */
@@ -23964,17 +23964,17 @@ PreloadGenStart()
 Preload(' ")\ncall otherFunction("123")\n//')
 PreloadGenEnd("its-a-feature.txt")
 ```
-
+	
 Results in the following preload file code (Jass):
 
     function PreloadFiles takes nothing returns nothing
-
+     
             call PreloadStart()
             call Preload( " ")
     call otherFunction("123")
     //" )
             call PreloadEnd( 754.6 )
-
+     
     endfunction
 
 @note **Game folder:**
@@ -24004,7 +24004,7 @@ This must be done manually:
 ```{.lua}
 Preloader("MyPreloadFile.txt")
 ```
-
+	
 **Lua code in preload files?**
 
 It is possible although in a very hacky way, [described here](https://www.hiveworkshop.com/threads/blizzards-hidden-jass2lua-transpiler.337281/).
@@ -24142,7 +24142,7 @@ Only "common.j" functions are available and these can be used to transfer data v
 When the map runs in Lua mode, the Jass code is compiled using Jass2Lua before execution.
 
 @note On pre-Reforged (version?) this only works if you have enabled the usage of local files in your registry.
-The registry key is `HKEY_CURRENT_USER\Software\Blizzard Entertainment\Warcraft III\` (DWORD) `Allow Local Files` = `1` to allow.
+The registry key is `HKEY_CURRENT_USER\Software\Blizzard Entertainment\Warcraft III\` (DWORD) `Allow Local Files` = `1` to allow. 
 
 @note Here are some ways to get the data out of the preload file into your map:
 To store multiple integers you can use `SetPlayerTechMaxAllowed` to have a good
@@ -24156,7 +24156,7 @@ Inside the preload script you can also use `ExecuteFunc` to call your map-define
 functions and interleave the preload script with your functions.
 
 @note If you use `Preloader` to load some values into your map, these values
-are very likely to be different for each player (since the player might not
+are very likely to be different for each player (since the player might not 
 even have local files enabled), so treat them as async values.
 
 @note Also see the documentation of `Preload` to see how to properly get the data
@@ -24319,7 +24319,7 @@ native BlzSetAbilityResearchExtendedTooltip        takes integer abilCode, strin
 Get the ability tooltip of an ability.
 Supports Unit/Item/Ability/Tech Codes.
 
-@async
+@async 
 
 @patch 1.29.2.9231
 */
@@ -24328,7 +24328,7 @@ native BlzGetAbilityTooltip                        takes integer abilCode, integ
 /**
 Get the ability activated tooltip (for abilities that have an “activated” state) of an ability.
 
-@async
+@async 
 
 @patch 1.29.2.9231
 */
@@ -24338,7 +24338,7 @@ native BlzGetAbilityActivatedTooltip               takes integer abilCode, integ
 Get the extended ability tooltip of an ability.
 Supports Unit/Item/Ability/Tech Codes.
 
-@async
+@async 
 
 @patch 1.29.2.9231
 */
@@ -24347,7 +24347,7 @@ native BlzGetAbilityExtendedTooltip                takes integer abilCode, integ
 /**
 Get the extended ability activated tooltip (for abilities that have an “activated” state such as defend, Avatar, etc.) of an ability.
 
-@async
+@async 
 
 @patch 1.29.2.9231
 */
@@ -24356,7 +24356,7 @@ native BlzGetAbilityActivatedExtendedTooltip       takes integer abilCode, integ
 /**
 Get the ability research tooltip (for abilities that can be researched/learned such as defend, hero abilities, etc) of an ability.
 
-@async
+@async 
 
 @patch 1.29.2.9231
 */
@@ -24365,7 +24365,7 @@ native BlzGetAbilityResearchTooltip                takes integer abilCode, integ
 /**
 Get the extended ability research tooltip (for abilities that can be researched/learned such as defend, hero abilities, etc) of an ability.
 
-@async
+@async 
 
 @patch 1.29.2.9231
 */
@@ -24506,7 +24506,7 @@ native BlzSetItemDescription                       takes item whichItem, string 
 /**
 Get the item description.
 
-@async
+@async 
 
 @patch 1.29.2.9231
 */
@@ -24524,7 +24524,7 @@ native BlzSetItemTooltip                           takes item whichItem, string 
 /**
 Get the item tooltip.
 
-@async
+@async 
 
 @patch 1.29.2.9231
 */
@@ -24540,7 +24540,7 @@ native BlzSetItemExtendedTooltip                   takes item whichItem, string 
 /**
 Get the extended item tooltip.
 
-@async
+@async 
 
 @patch 1.29.2.9231
 */
@@ -24657,7 +24657,7 @@ E.g. a campaign building (prop) cannot show an owner's color, but regular playab
 @note If the effect is attached to a unit, then whenever the unit is recolored,
 that new color will be applied to attached effects too: `SetUnitColor`, `SetUnitOwner` (when changeColor is true).
 
-**Example (Lua):**
+**Example (Lua):** 
 
 ```{.lua}
 -- hero created for Player Red
@@ -24853,7 +24853,7 @@ native BlzSetSpecialEffectPitch                    takes effect whichEffect, rea
 native BlzSetSpecialEffectRoll                     takes effect whichEffect, real roll returns nothing
 
 /**
-Sets the effect's absolute X map position (east-west).
+Sets the effect's absolute X map position (east-west). 
 
 @note Does not apply if the effect is attached to some model's attachment point (remains 0.0).
 
@@ -24869,7 +24869,7 @@ but reset Z to the original spawn height of the effect (spawn height does accoun
 native BlzSetSpecialEffectX                        takes effect whichEffect, real x returns nothing
 
 /**
-Sets the effect's absolute Y map position (north/south).
+Sets the effect's absolute Y map position (north/south). 
 
 @note Does not apply if the effect is attached to some model's attachment point (remains 0.0).
 
@@ -24926,7 +24926,7 @@ Get the X map coordinate (Cartesian System; east-west) of the special effect.
 
 If the effect is attached to something, returns 0.0.
 
-@async
+@async 
 
 @patch 1.29.2.9231
 */
@@ -24937,7 +24937,7 @@ Get the Y map coordinate (Cartesian System; north-south) of the special effect.
 
 If the effect is attached to something, returns 0.0.
 
-@async
+@async 
 
 @patch 1.29.2.9231
 */
@@ -24952,7 +24952,7 @@ If the effect is attached to something, returns 0.0.
 
 @note See: `BlzSetSpecialEffectHeight`, `BlzSetSpecialEffectPosition`, `BlzSetSpecialEffectPositionLoc`
 
-@async
+@async 
 
 @patch 1.29.2.9231
 */
@@ -25132,7 +25132,7 @@ Get a real which is the collision size of the specific unit being passed. For re
 native BlzGetUnitCollisionSize                     takes unit whichUnit returns real
 
 /**
-Requires an ability ID and the ability level and returns the ability’s (at the level passed) mana cost.
+Requires an ability ID and the ability level and returns the ability’s (at the level passed) mana cost. 
 
 @note Since 1.31: use Level 0 to read manacosts of Level 1.
 
@@ -25229,7 +25229,7 @@ Retrieving Z is desync prone, this version might cause desyncs, but (unconfirmed
 @note Since unit extends from widget, you can use widget-related functions too.
 See: `BlzGetUnitZ`, `GetUnitX`, `GetUnitY`, `GetWidgetX`, `GetWidgetY`.
 
-@async
+@async 
 
 @patch 1.29.2.9231
 */
@@ -25317,7 +25317,7 @@ Returns weapontype of a damage being taken. This only affects the sound of impac
 native BlzGetEventWeaponType  	                   takes nothing returns weapontype
 
 /**
-Set the attacktype of a damage being taken.
+Set the attacktype of a damage being taken. 
 Can be only used to change attacktype before armor reduction.
 
 @event EVENT_UNIT_DAMAGED
@@ -25327,7 +25327,7 @@ Can be only used to change attacktype before armor reduction.
 native BlzSetEventAttackType                       takes attacktype attackType returns boolean
 
 /**
-Set the damagetype of a damage being taken.
+Set the damagetype of a damage being taken. 
 Can be only used to change damagetype before armor reduction.
 
 @event EVENT_UNIT_DAMAGED
@@ -25337,7 +25337,7 @@ Can be only used to change damagetype before armor reduction.
 native BlzSetEventDamageType                       takes damagetype damageType returns boolean
 
 /**
-Set the weapontype of a damage being taken.
+Set the weapontype of a damage being taken. 
 Can be used to modify the sound of impact in the event before armor reduction.
 
 @event EVENT_UNIT_DAMAGED
@@ -25358,7 +25358,7 @@ native BlzGetEventIsAttack                         takes nothing returns boolean
 @note Since unit extends from widget, you can use widget-related functions too.
 See: `GetUnitX`, `GetUnitY`, `GetWidgetX`, `GetWidgetY`.
 
-@async
+@async 
 
 @patch 1.30.0.9655
 */
@@ -25371,7 +25371,7 @@ Controls selection settings globally: enables/disables selection of units, and v
 
 @param enableSelectionCircle true to show, false to hide selection circles on units and doodads.
 
-@note
+@note 
 Acts exactly the same as `EnableSelect`
 
 @patch 1.31.0.11889
@@ -25381,7 +25381,7 @@ native BlzEnableSelections                         takes boolean enableSelection
 /**
 Returns whether unit selection is enabled (a global setting, see `BlzEnableSelections` and `EnableSelect`).
 
-@note
+@note 
 Does not account for `EnablePreSelect` or `EnableDragSelect` settings.
 
 @patch 1.31.0.11889
@@ -25391,7 +25391,7 @@ native BlzIsSelectionEnabled                       takes nothing returns boolean
 /**
 Returns whether unit selection circles are shown (a global setting, see `BlzEnableSelections` and `EnableSelect`).
 
-@note
+@note 
 Does not account for `EnablePreSelect` or `EnableDragSelect` settings.
 
 @patch 1.31.0.11889
@@ -25488,7 +25488,7 @@ The one with indices above 0 are:
 	// 1 = Allies
 	// 2 = Log
 	// 3 = Quest
-    ORIGIN_FRAME_SYSTEM_BUTTON <0 to 3>
+    ORIGIN_FRAME_SYSTEM_BUTTON <0 to 3> 
 
 Here is a basic example that creates a custom timerdialog window:
 
@@ -25528,7 +25528,7 @@ Unaffected: Mouse, Command Buttons, Chat, Messages, TimerDialog, Multiboard, Lea
 native BlzHideOriginFrames                         takes boolean enable returns nothing
 
 /**
-@pure
+@pure 
 
 @patch 1.31.0.11889
 */
@@ -25570,7 +25570,7 @@ Can use a root-(Simple)Frame-BluePrint with inherits, when that is done it needs
 
 @bug Using the `"CONTROL"` or `"SIMPLEMESSAGEFRAME"` as type name causes a game crash.
 
-@param typeName A string reference to the internal frame type.
+@param typeName A string reference to the internal frame type. 
 List of known valid type names that return a new frame:
 
 * `"FRAME"`
@@ -25682,7 +25682,7 @@ Returns visibility status of frame.
 
 @param frame Target frame.
 
-@async
+@async 
 
 @patch 1.31.0.11889
 */
@@ -25717,7 +25717,7 @@ native BlzFrameGetName                             takes framehandle frame retur
 /**
 Ignores visibility. Triggers `FRAMEEVENT_CONTROL_CLICK`.
 
-Should work with the following frame types:
+Should work with the following frame types: 
 `BUTTON`, `TEXTBUTTON`, `CHECKBOX`, `EDITBOX`, `SLIDER`, `RADIOGROUP`, `MODEL`, `CHATDISPLAY`, `SIMPLEBUTTON`, `SIMPLECHECKBOX`.
 
 @patch 1.31.0.11889
@@ -25730,7 +25730,7 @@ Supports Warcraft 3 formatting codes:
 * Colors (`|cffffcc00`)
 * Multiple lines (`|n`, `\n`)
 
-Should work with the following frame types:
+Should work with the following frame types: 
 `TEXT`, `TEXTBUTTON`, `EDITBOX`, `TEXTAREA`, `SIMPLEBUTTON`, `SIMPLEFONTSTRING`.
 
 @bug Applying this native to `ORIGIN_FRAME_PORTRAIT_HP_TEXT` or `ORIGIN_FRAME_PORTRAIT_MANA_TEXT` (likely a `SIMPLEFONTSTRING`) crashes the game.
@@ -25742,12 +25742,12 @@ native BlzFrameSetText                             takes framehandle frame, stri
 /**
 Returns(Get) the text of that frame. For user input frames this text probably differs between them. For some frames the child contains the Text.
 
-Should work with the following frame types:
+Should work with the following frame types: 
 `TEXT`, `TEXTBUTTON`, `EDITBOX`, `TEXTAREA`, `SIMPLEBUTTON`, `SIMPLEFONTSTRING`.
 
 @bug Applying this native to `ORIGIN_FRAME_PORTRAIT_HP_TEXT` or `ORIGIN_FRAME_PORTRAIT_MANA_TEXT` (likely a `SIMPLEFONTSTRING`) crashes the game.
 
-@async
+@async 
 
 @patch 1.31.0.11889
 */
@@ -25800,7 +25800,7 @@ native BlzFrameSetFocus                            takes framehandle frame, bool
 Sets a 3D model for the specified frame.
 Supported frame types: `SPRITE`, `MODEL`, `STATUSBAR`.
 
-@note If the cameraIndex argument is invalid (non-existent camera ID), the model is drawn in screen space with world sizes (multiplied by the frame’s scale).
+@note If the cameraIndex argument is invalid (non-existent camera ID), the model is drawn in screen space with world sizes (multiplied by the frame’s scale). 
 `X/Y` correspond to screen position, `Z` controls depth (draw order).
 The model will appear rotated by `-90°` around `Z`, then `-90°` around `Y`.
 
@@ -25819,7 +25819,7 @@ The frame's Tooltip is still shown on hover.
 native BlzFrameSetEnable                           takes framehandle frame, boolean enabled returns nothing
 
 /**
-@async
+@async 
 
 @patch 1.31.0.11889
 */
@@ -25835,7 +25835,7 @@ Affects child-Frames, when they don't have an own Alpha.
 native BlzFrameSetAlpha                            takes framehandle frame, integer alpha returns nothing
 
 /**
-@async
+@async 
 
 @patch 1.31.0.11889
 */
@@ -25982,7 +25982,7 @@ native BlzFrameSetValue                            takes framehandle frame, real
 Gets the current Frame Value. Works only for FrameTypes that support values:
 `POPUPMENU`, `SLIDER`, `SIMPLESTATUSBAR`, `STATUSBAR`. Otherwise returns `0.0`.
 
-@async
+@async 
 
 @patch 1.31.0.11889
 */
@@ -26004,7 +26004,7 @@ native BlzFrameSetMinMaxValue                      takes framehandle frame, real
 native BlzFrameSetStepSize                         takes framehandle frame, real stepSize returns nothing
 
 /**
-Sets the frame’s width and height in Blizzard’s screen coordinates.
+Sets the frame’s width and height in Blizzard’s screen coordinates. 
 
 @note For sprite-based frames, this function may not behave as expected.
 In most cases, changing the size does not affect the model’s actual display size.
@@ -26016,7 +26016,7 @@ If you want to control the model’s size, use `BlzFrameSetScale` instead.
 native BlzFrameSetSize                             takes framehandle frame, real width, real height returns nothing
 
 /**
-`SIMPLESTATUSBAR` and `SIMPLETEXTURE` (``Texture`` in FDF) only.
+`SIMPLESTATUSBAR` and `SIMPLETEXTURE` (``Texture`` in FDF) only. 
 
 @param color Four byte integer of the form 0xaarrggbb. You can also use `BlzConvertColor` to create such an integer.
 
@@ -26046,14 +26046,14 @@ native BlzFrameSetParent                           takes framehandle frame, fram
 native BlzFrameGetParent                           takes framehandle frame returns framehandle
 
 /**
-@async
+@async 
 
 @patch 1.31.0.11889
 */
 native BlzFrameGetHeight                           takes framehandle frame returns real
 
 /**
-@async
+@async 
 
 @patch 1.31.0.11889
 */
@@ -26063,12 +26063,12 @@ native BlzFrameGetWidth                            takes framehandle frame retur
 Sets the font file and font height for the frame, using Blizzard’s UI screen coordinates for height.
 Overrides the FDF property `FrameFont`.
 
-Should work with the following frame types:
+Should work with the following frame types: 
 `EDITBOX`, `SIMPLEMESSAGEFRAME`, `SIMPLEFONTSTRING`, FDF `String` (SimpleFrame).
 
-@bug Applying this native to the following frames will crash the game:
+@bug Applying this native to the following frames will crash the game: 
 
-* `ORIGIN_FRAME_TOP_MSG`, `ORIGIN_FRAME_UNIT_MSG`, `ORIGIN_FRAME_CHAT_MSG` (likely `SIMPLEMESSAGEFRAME`),
+* `ORIGIN_FRAME_TOP_MSG`, `ORIGIN_FRAME_UNIT_MSG`, `ORIGIN_FRAME_CHAT_MSG` (likely `SIMPLEMESSAGEFRAME`), 
 * `ORIGIN_FRAME_PORTRAIT_HP_TEXT`, `ORIGIN_FRAME_PORTRAIT_MANA_TEXT` (likely `SIMPLEFONTSTRING`).
 
 @patch 1.31.0.11889
@@ -26085,7 +26085,7 @@ Accepts the following constants for each axis:
 
 Overwrites the corresponding FDF properties (like `Justifytop`, etc.).
 
-Should work with the following frame types:
+Should work with the following frame types: 
 `TEXT`, `SIMPLEMESSAGEFRAME`, `SIMPLEFONTSTRING`.
 
 @patch 1.31.0.11889
@@ -26111,7 +26111,7 @@ native BlzFrameGetChild                            takes framehandle frame, inte
 /**
 The event starts for all players when one player triggers it.
 
-The Event Getter functions.
+The Event Getter functions. 
 
 * `BlzGetTriggerFrame`
 * `BlzGetTriggerFrameEvent`
@@ -26205,10 +26205,10 @@ Meta keys are modifier keys like CTRL, SHIFT, ALT. See `BlzGetTriggerPlayerMetaK
 trg_key = CreateTrigger()
 -- prints oskey as object, metakey as integer
 TriggerAddAction(trg_key, function() print(BlzGetTriggerPlayerKey(),  BlzGetTriggerPlayerMetaKey()) end)
-
+ 
 -- register key press ESCAPE
 BlzTriggerRegisterPlayerKeyEvent(trg_key, Player(0), OSKEY_ESCAPE, 0, false)
-
+ 
 -- register key press CTRL+1
 BlzTriggerRegisterPlayerKeyEvent(trg_key, Player(0), OSKEY_1, 2, false)
 ````
@@ -26280,7 +26280,7 @@ native BlzSetMousePos                              takes integer x, integer y re
 /**
 Gets the width (pixels) of the Warcraft 3 window.
 
-@async
+@async 
 
 @patch 1.31.0.11889
 */
@@ -26289,7 +26289,7 @@ native BlzGetLocalClientWidth                      takes nothing returns integer
 /**
 Gets the height (pixels) of the Warcraft 3 window.
 
-@async
+@async 
 
 @patch 1.31.0.11889
 */
@@ -26298,7 +26298,7 @@ native BlzGetLocalClientHeight                     takes nothing returns integer
 /**
 Returns true if Warcraft 3 window is in focus.
 
-@async
+@async 
 
 @patch 1.31.0.11889
 */
@@ -26307,7 +26307,7 @@ native BlzIsLocalClientActive                      takes nothing returns boolean
 /**
 Returns the unit that is currently hovered by the mouse of the local player.
 
-@async
+@async 
 
 @patch 1.31.0.11889
 */
@@ -26323,24 +26323,24 @@ native BlzChangeMinimapTerrainTex                  takes string texFile returns 
 /**
 Returns player's active locale ID (LCID).
 
-    //  English (US)            = 'enUS'
-    //  English (UK)            = 'enGB'
-    //  French                  = 'frFR'
-    //  German                  = 'deDE'
-    //  Spanish                 = 'esES'
-    //  Italian                 = 'itIT'
-    //  Czech                   = 'csCZ'
-    //  Russian                 = 'ruRU'
-    //  Polish                  = 'plPL'
-    //  Portuguese (Brazilian)  = 'ptBR'
-    //  Portuguese (Portugal)   = 'ptPT'
-    //  Turkish                 = 'tkTK'
-    //  Japanese                = 'jaJA'
-    //  Korean                  = 'koKR'
-    //  Chinese (Traditional)   = 'zhTW'
-    //  Chinese (Simplified)    = 'zhCN'
+    //  English (US)            = 'enUS' 
+    //  English (UK)            = 'enGB' 
+    //  French                  = 'frFR' 
+    //  German                  = 'deDE' 
+    //  Spanish                 = 'esES' 
+    //  Italian                 = 'itIT' 
+    //  Czech                   = 'csCZ' 
+    //  Russian                 = 'ruRU' 
+    //  Polish                  = 'plPL' 
+    //  Portuguese (Brazilian)  = 'ptBR' 
+    //  Portuguese (Portugal)   = 'ptPT' 
+    //  Turkish                 = 'tkTK' 
+    //  Japanese                = 'jaJA' 
+    //  Korean                  = 'koKR' 
+    //  Chinese (Traditional)   = 'zhTW' 
+    //  Chinese (Simplified)    = 'zhCN' 
     //  Thai                    = 'thTH'
-
+	
 
 @note The "English" setting is represented as "enUS". "enGB" probably never existed.
 
@@ -26355,7 +26355,7 @@ only the Text Language matters for Warcraft 3. Maybe "Spoken Language" wasn't im
 through the app for the locale setting to apply. Manually starting the "Warcraft III.exe" will not
 pick up the setting.
 
-@async
+@async 
 
 @patch 1.31.0.11889
 */
@@ -26508,7 +26508,7 @@ Returns the result of connecting all bits of both numbers using OR (in regards o
 3v1 => 3 (0011 v 0001 => 0011)
 2v5 => 7 (0010 v 0101 => 0111)
 
-@pure
+@pure 
 
 @patch 1.31.0.11889
 */
@@ -26523,7 +26523,7 @@ Returns the result of connecting all bits of both numbers using AND (in regards 
 13&5 => 5 (1101 & 0101 => 0101)
 12&6 => 4 (1100 & 0100 => 0100)
 
-@pure
+@pure 
 
 @patch 1.31.0.11889
 */
@@ -26535,11 +26535,11 @@ Returns the result of connecting all bits of both numbers using XOR (Difference)
 2 xor 5 => 7 (0010 xor 0101 => 0111)
 6 xor 8 => 14  (0110 xor 1000 => 1110)
 
-@pure
+@pure 
 
 @patch 1.31.0.11889
 */
-native BlzBitXor                                   takes integer x, integer y returns integer
+native BlzBitXor                                   takes integer x, integer y returns integer 
 
 // Intanced Object Operations
 // Ability
@@ -26908,7 +26908,7 @@ Bug report: <https://us.forums.blizzard.com/en/warcraft3/t/ability-specific-tool
 */
 native BlzRemoveAbilityStringLevelArrayField       takes ability whichAbility, abilitystringlevelarrayfield whichField, integer level, string value returns boolean
 
-// Item
+// Item 
 
 /**
 @patch 1.31.0.11889
@@ -26972,7 +26972,7 @@ native BlzSetItemStringField                       takes item whichItem, itemstr
 */
 native BlzItemRemoveAbility                        takes item whichItem, integer abilCode returns boolean
 
-// Unit
+// Unit 
 
 /**
 @note Many fields don't work at all.

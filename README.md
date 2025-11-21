@@ -1,51 +1,45 @@
-# wc3-lua-natives README
+# WC3 Lua Natives
 
-This is the README for your extension "wc3-lua-natives". After writing up a brief description, we recommend including the following sections.
+Access Warcraft 3 native functions, types, constants, and globals from your Lua code. Includes comprehensive documentation for all natives from the jassdoc project.
 
 ## Features
 
-Describe specific features of your extension including screenshots of your extension in action. Image paths are relative to this README file.
+- **Go to Definition (F11)**: Press F11 while your cursor is on any native function, type, constant, or global variable to jump directly to its documentation
+- **Command Palette**: Use "WC3: Go to Native Function" to search for and navigate to any definition
+- **5500+ Definitions**: Includes natives, functions, types, constants, and global variables from:
+  - common.j - Core WC3 natives
+  - Blizzard.j - Blizzard.j library functions
+  - Extra JASS/Lua APIs
+  - AI scripts
 
-For example if there is an image subfolder under your extension project workspace:
+## Usage
 
-\!\[feature X\]\(images/feature-x.png\)
+1. Open a Lua file for Warcraft 3 modding
+2. Place your cursor on a native function name (e.g., `CreateUnit`, `ConvertRace`, `ABILITY_ILF_SHIELD_LIFE`)
+3. Press `F12` to view the full documentation with parameters and descriptions
 
-> Tip: Many popular extensions utilize animations. This is an excellent way to show off your extension! We recommend short, focused animations that are easy to follow.
+Or use `Ctrl+Shift+P` and type "WC3: Go to Native Function" to search by name.
 
 ## Requirements
 
-If you have any requirements or dependencies, add a section describing those and how to install and configure them.
+- VS Code 1.106.1 or higher
 
 ## Extension Settings
 
-Include if your extension adds any VS Code settings through the `contributes.configuration` extension point.
-
-For example:
-
-This extension contributes the following settings:
-
-* `myExtension.enable`: Enable/disable this extension.
-* `myExtension.thing`: Set to `blah` to do something.
+This extension activates automatically when you open Lua files.
 
 ## Known Issues
 
-Calling out known issues can help limit users opening duplicate issues against your extension.
+None at this time.
 
 ## Release Notes
 
-Users appreciate release notes as you update your extension.
+### 0.0.1
 
-### 1.0.0
-
-Initial release of ...
-
-### 1.0.1
-
-Fixed issue #.
-
-### 1.1.0
-
-Added features X, Y, and Z.
+Initial release:
+- Navigate to native definitions with F12
+- Support for natives, functions, types, constants, and globals
+- Comprehensive jassdoc documentation included
 
 ---
 

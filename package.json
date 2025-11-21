@@ -3,25 +3,50 @@
   "displayName": "wc3-lua-natives",
   "description": "Access the wc3 natives from your lua code. Includes documentation on all natives from the jassdoc project",
   "version": "0.0.1",
+  "publisher": "Tomotz",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Tomotz/wc3-lua-natives"
+  },
   "engines": {
     "vscode": "^1.106.1"
   },
   "categories": [
     "Other"
   ],
-  "activationEvents": [],
+  "activationEvents": [
+    "onLanguage:lua"
+  ],
   "main": "./out/extension.js",
   "contributes": {
+    "languages": [
+      {
+        "id": "lua",
+        "extensions": [".lua"]
+      }
+    ],
     "commands": [
       {
-        "command": "wc3-lua-natives.helloWorld",
-        "title": "Hello World"
+        "command": "wc3-lua-natives.goToJassdoc",
+        "title": "WC3: Go to Jassdoc Function"
+      },
+      {
+        "command": "wc3-lua-natives.goToJassdocUnderCursor",
+        "title": "WC3: Go to Jassdoc Under Cursor"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "wc3-lua-natives.goToJassdocUnderCursor",
+        "key": "f11",
+        "when": "editorTextFocus && editorLangId == lua"
       }
     ]
   },
   "scripts": {
     "vscode:prepublish": "npm run compile",
-    "compile": "tsc -p ./",
+    "compile": "tsc -p ./ && npm run copy-data",
+    "copy-data": "cp -r src/data out/",
     "watch": "tsc -watch -p ./",
     "pretest": "npm run compile && npm run lint",
     "lint": "eslint src",
@@ -39,5 +64,5 @@
   },
   "files": [
   "jassdocs"
-]
+  ]
 }
