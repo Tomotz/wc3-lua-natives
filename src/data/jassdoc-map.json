@@ -1,0 +1,6178 @@
+{
+  "ConvertRace": {
+    "file": "jassdocs/common.j",
+    "line": 863
+  },
+  "ConvertAllianceType": {
+    "file": "jassdocs/common.j",
+    "line": 874
+  },
+  "ConvertRacePref": {
+    "file": "jassdocs/common.j",
+    "line": 885
+  },
+  "ConvertIGameState": {
+    "file": "jassdocs/common.j",
+    "line": 896
+  },
+  "ConvertFGameState": {
+    "file": "jassdocs/common.j",
+    "line": 907
+  },
+  "ConvertPlayerState": {
+    "file": "jassdocs/common.j",
+    "line": 918
+  },
+  "ConvertPlayerScore": {
+    "file": "jassdocs/common.j",
+    "line": 929
+  },
+  "ConvertPlayerGameResult": {
+    "file": "jassdocs/common.j",
+    "line": 940
+  },
+  "ConvertUnitState": {
+    "file": "jassdocs/common.j",
+    "line": 957
+  },
+  "ConvertAIDifficulty": {
+    "file": "jassdocs/common.j",
+    "line": 968
+  },
+  "ConvertGameEvent": {
+    "file": "jassdocs/common.j",
+    "line": 979
+  },
+  "ConvertPlayerEvent": {
+    "file": "jassdocs/common.j",
+    "line": 990
+  },
+  "ConvertPlayerUnitEvent": {
+    "file": "jassdocs/common.j",
+    "line": 1001
+  },
+  "ConvertWidgetEvent": {
+    "file": "jassdocs/common.j",
+    "line": 1012
+  },
+  "ConvertDialogEvent": {
+    "file": "jassdocs/common.j",
+    "line": 1023
+  },
+  "ConvertUnitEvent": {
+    "file": "jassdocs/common.j",
+    "line": 1034
+  },
+  "ConvertLimitOp": {
+    "file": "jassdocs/common.j",
+    "line": 1045
+  },
+  "ConvertUnitType": {
+    "file": "jassdocs/common.j",
+    "line": 1056
+  },
+  "ConvertGameSpeed": {
+    "file": "jassdocs/common.j",
+    "line": 1069
+  },
+  "ConvertPlacement": {
+    "file": "jassdocs/common.j",
+    "line": 1080
+  },
+  "ConvertStartLocPrio": {
+    "file": "jassdocs/common.j",
+    "line": 1091
+  },
+  "ConvertGameDifficulty": {
+    "file": "jassdocs/common.j",
+    "line": 1102
+  },
+  "ConvertGameType": {
+    "file": "jassdocs/common.j",
+    "line": 1113
+  },
+  "ConvertMapFlag": {
+    "file": "jassdocs/common.j",
+    "line": 1124
+  },
+  "ConvertMapVisibility": {
+    "file": "jassdocs/common.j",
+    "line": 1135
+  },
+  "ConvertMapSetting": {
+    "file": "jassdocs/common.j",
+    "line": 1146
+  },
+  "ConvertMapDensity": {
+    "file": "jassdocs/common.j",
+    "line": 1157
+  },
+  "ConvertMapControl": {
+    "file": "jassdocs/common.j",
+    "line": 1168
+  },
+  "ConvertPlayerColor": {
+    "file": "jassdocs/common.j",
+    "line": 1179
+  },
+  "ConvertPlayerSlotState": {
+    "file": "jassdocs/common.j",
+    "line": 1190
+  },
+  "ConvertVolumeGroup": {
+    "file": "jassdocs/common.j",
+    "line": 1201
+  },
+  "ConvertCameraField": {
+    "file": "jassdocs/common.j",
+    "line": 1212
+  },
+  "ConvertBlendMode": {
+    "file": "jassdocs/common.j",
+    "line": 1223
+  },
+  "ConvertRarityControl": {
+    "file": "jassdocs/common.j",
+    "line": 1234
+  },
+  "ConvertTexMapFlags": {
+    "file": "jassdocs/common.j",
+    "line": 1245
+  },
+  "ConvertFogState": {
+    "file": "jassdocs/common.j",
+    "line": 1257
+  },
+  "ConvertEffectType": {
+    "file": "jassdocs/common.j",
+    "line": 1268
+  },
+  "ConvertVersion": {
+    "file": "jassdocs/common.j",
+    "line": 1279
+  },
+  "ConvertItemType": {
+    "file": "jassdocs/common.j",
+    "line": 1290
+  },
+  "ConvertAttackType": {
+    "file": "jassdocs/common.j",
+    "line": 1301
+  },
+  "ConvertDamageType": {
+    "file": "jassdocs/common.j",
+    "line": 1312
+  },
+  "ConvertWeaponType": {
+    "file": "jassdocs/common.j",
+    "line": 1323
+  },
+  "ConvertSoundType": {
+    "file": "jassdocs/common.j",
+    "line": 1334
+  },
+  "ConvertPathingType": {
+    "file": "jassdocs/common.j",
+    "line": 1345
+  },
+  "ConvertMouseButtonType": {
+    "file": "jassdocs/common.j",
+    "line": 1356
+  },
+  "ConvertAnimType": {
+    "file": "jassdocs/common.j",
+    "line": 1367
+  },
+  "ConvertSubAnimType": {
+    "file": "jassdocs/common.j",
+    "line": 1378
+  },
+  "ConvertOriginFrameType": {
+    "file": "jassdocs/common.j",
+    "line": 1385
+  },
+  "ConvertFramePointType": {
+    "file": "jassdocs/common.j",
+    "line": 1392
+  },
+  "ConvertTextAlignType": {
+    "file": "jassdocs/common.j",
+    "line": 1399
+  },
+  "ConvertFrameEventType": {
+    "file": "jassdocs/common.j",
+    "line": 1406
+  },
+  "ConvertOsKeyType": {
+    "file": "jassdocs/common.j",
+    "line": 1413
+  },
+  "ConvertAbilityIntegerField": {
+    "file": "jassdocs/common.j",
+    "line": 1420
+  },
+  "ConvertAbilityRealField": {
+    "file": "jassdocs/common.j",
+    "line": 1427
+  },
+  "ConvertAbilityBooleanField": {
+    "file": "jassdocs/common.j",
+    "line": 1434
+  },
+  "ConvertAbilityStringField": {
+    "file": "jassdocs/common.j",
+    "line": 1441
+  },
+  "ConvertAbilityIntegerLevelField": {
+    "file": "jassdocs/common.j",
+    "line": 1448
+  },
+  "ConvertAbilityRealLevelField": {
+    "file": "jassdocs/common.j",
+    "line": 1455
+  },
+  "ConvertAbilityBooleanLevelField": {
+    "file": "jassdocs/common.j",
+    "line": 1462
+  },
+  "ConvertAbilityStringLevelField": {
+    "file": "jassdocs/common.j",
+    "line": 1469
+  },
+  "ConvertAbilityIntegerLevelArrayField": {
+    "file": "jassdocs/common.j",
+    "line": 1476
+  },
+  "ConvertAbilityRealLevelArrayField": {
+    "file": "jassdocs/common.j",
+    "line": 1483
+  },
+  "ConvertAbilityBooleanLevelArrayField": {
+    "file": "jassdocs/common.j",
+    "line": 1490
+  },
+  "ConvertAbilityStringLevelArrayField": {
+    "file": "jassdocs/common.j",
+    "line": 1497
+  },
+  "ConvertUnitIntegerField": {
+    "file": "jassdocs/common.j",
+    "line": 1504
+  },
+  "ConvertUnitRealField": {
+    "file": "jassdocs/common.j",
+    "line": 1511
+  },
+  "ConvertUnitBooleanField": {
+    "file": "jassdocs/common.j",
+    "line": 1518
+  },
+  "ConvertUnitStringField": {
+    "file": "jassdocs/common.j",
+    "line": 1556
+  },
+  "ConvertUnitWeaponIntegerField": {
+    "file": "jassdocs/common.j",
+    "line": 1563
+  },
+  "ConvertUnitWeaponRealField": {
+    "file": "jassdocs/common.j",
+    "line": 1570
+  },
+  "ConvertUnitWeaponBooleanField": {
+    "file": "jassdocs/common.j",
+    "line": 1577
+  },
+  "ConvertUnitWeaponStringField": {
+    "file": "jassdocs/common.j",
+    "line": 1584
+  },
+  "ConvertItemIntegerField": {
+    "file": "jassdocs/common.j",
+    "line": 1591
+  },
+  "ConvertItemRealField": {
+    "file": "jassdocs/common.j",
+    "line": 1598
+  },
+  "ConvertItemBooleanField": {
+    "file": "jassdocs/common.j",
+    "line": 1605
+  },
+  "ConvertItemStringField": {
+    "file": "jassdocs/common.j",
+    "line": 1612
+  },
+  "ConvertMoveType": {
+    "file": "jassdocs/common.j",
+    "line": 1619
+  },
+  "ConvertTargetFlag": {
+    "file": "jassdocs/common.j",
+    "line": 1626
+  },
+  "ConvertArmorType": {
+    "file": "jassdocs/common.j",
+    "line": 1633
+  },
+  "ConvertHeroAttribute": {
+    "file": "jassdocs/common.j",
+    "line": 1640
+  },
+  "ConvertDefenseType": {
+    "file": "jassdocs/common.j",
+    "line": 1647
+  },
+  "ConvertRegenType": {
+    "file": "jassdocs/common.j",
+    "line": 1654
+  },
+  "ConvertUnitCategory": {
+    "file": "jassdocs/common.j",
+    "line": 1661
+  },
+  "ConvertPathingFlag": {
+    "file": "jassdocs/common.j",
+    "line": 1668
+  },
+  "OrderId": {
+    "file": "jassdocs/common.j",
+    "line": 1691
+  },
+  "OrderId2String": {
+    "file": "jassdocs/common.j",
+    "line": 1714
+  },
+  "UnitId": {
+    "file": "jassdocs/common.j",
+    "line": 1719
+  },
+  "UnitId2String": {
+    "file": "jassdocs/common.j",
+    "line": 1732
+  },
+  "AbilityId": {
+    "file": "jassdocs/common.j",
+    "line": 1746
+  },
+  "AbilityId2String": {
+    "file": "jassdocs/common.j",
+    "line": 1758
+  },
+  "GetObjectName": {
+    "file": "jassdocs/common.j",
+    "line": 1780
+  },
+  "GetBJMaxPlayers": {
+    "file": "jassdocs/common.j",
+    "line": 1796
+  },
+  "GetBJPlayerNeutralVictim": {
+    "file": "jassdocs/common.j",
+    "line": 1811
+  },
+  "GetBJPlayerNeutralExtra": {
+    "file": "jassdocs/common.j",
+    "line": 1826
+  },
+  "GetBJMaxPlayerSlots": {
+    "file": "jassdocs/common.j",
+    "line": 1841
+  },
+  "GetPlayerNeutralPassive": {
+    "file": "jassdocs/common.j",
+    "line": 1856
+  },
+  "GetPlayerNeutralAggressive": {
+    "file": "jassdocs/common.j",
+    "line": 1871
+  },
+  "Deg2Rad": {
+    "file": "jassdocs/common.j",
+    "line": 10997
+  },
+  "Rad2Deg": {
+    "file": "jassdocs/common.j",
+    "line": 11008
+  },
+  "Sin": {
+    "file": "jassdocs/common.j",
+    "line": 11021
+  },
+  "Cos": {
+    "file": "jassdocs/common.j",
+    "line": 11033
+  },
+  "Tan": {
+    "file": "jassdocs/common.j",
+    "line": 11044
+  },
+  "Asin": {
+    "file": "jassdocs/common.j",
+    "line": 11059
+  },
+  "Acos": {
+    "file": "jassdocs/common.j",
+    "line": 11072
+  },
+  "Atan": {
+    "file": "jassdocs/common.j",
+    "line": 11086
+  },
+  "Atan2": {
+    "file": "jassdocs/common.j",
+    "line": 11099
+  },
+  "SquareRoot": {
+    "file": "jassdocs/common.j",
+    "line": 11113
+  },
+  "Pow": {
+    "file": "jassdocs/common.j",
+    "line": 11128
+  },
+  "MathRound": {
+    "file": "jassdocs/common.j",
+    "line": 11136
+  },
+  "I2R": {
+    "file": "jassdocs/common.j",
+    "line": 11150
+  },
+  "R2I": {
+    "file": "jassdocs/common.j",
+    "line": 11166
+  },
+  "I2S": {
+    "file": "jassdocs/common.j",
+    "line": 11177
+  },
+  "R2S": {
+    "file": "jassdocs/common.j",
+    "line": 11196
+  },
+  "R2SW": {
+    "file": "jassdocs/common.j",
+    "line": 11229
+  },
+  "S2I": {
+    "file": "jassdocs/common.j",
+    "line": 11265
+  },
+  "S2R": {
+    "file": "jassdocs/common.j",
+    "line": 11286
+  },
+  "GetHandleId": {
+    "file": "jassdocs/common.j",
+    "line": 11315
+  },
+  "SubString": {
+    "file": "jassdocs/common.j",
+    "line": 11345
+  },
+  "StringLength": {
+    "file": "jassdocs/common.j",
+    "line": 11357
+  },
+  "StringCase": {
+    "file": "jassdocs/common.j",
+    "line": 11370
+  },
+  "StringHash": {
+    "file": "jassdocs/common.j",
+    "line": 11394
+  },
+  "GetLocalizedString": {
+    "file": "jassdocs/common.j",
+    "line": 11413
+  },
+  "GetLocalizedHotkey": {
+    "file": "jassdocs/common.j",
+    "line": 11436
+  },
+  "SetMapName": {
+    "file": "jassdocs/common.j",
+    "line": 11479
+  },
+  "SetMapDescription": {
+    "file": "jassdocs/common.j",
+    "line": 11506
+  },
+  "SetTeams": {
+    "file": "jassdocs/common.j",
+    "line": 11516
+  },
+  "SetPlayers": {
+    "file": "jassdocs/common.j",
+    "line": 11527
+  },
+  "DefineStartLocation": {
+    "file": "jassdocs/common.j",
+    "line": 11550
+  },
+  "DefineStartLocationLoc": {
+    "file": "jassdocs/common.j",
+    "line": 11570
+  },
+  "SetStartLocPrioCount": {
+    "file": "jassdocs/common.j",
+    "line": 11579
+  },
+  "SetStartLocPrio": {
+    "file": "jassdocs/common.j",
+    "line": 11588
+  },
+  "GetStartLocPrioSlot": {
+    "file": "jassdocs/common.j",
+    "line": 11593
+  },
+  "GetStartLocPrio": {
+    "file": "jassdocs/common.j",
+    "line": 11598
+  },
+  "SetEnemyStartLocPrioCount": {
+    "file": "jassdocs/common.j",
+    "line": 11603
+  },
+  "SetEnemyStartLocPrio": {
+    "file": "jassdocs/common.j",
+    "line": 11608
+  },
+  "SetGameTypeSupported": {
+    "file": "jassdocs/common.j",
+    "line": 11614
+  },
+  "SetMapFlag": {
+    "file": "jassdocs/common.j",
+    "line": 11619
+  },
+  "SetGamePlacement": {
+    "file": "jassdocs/common.j",
+    "line": 11628
+  },
+  "SetGameSpeed": {
+    "file": "jassdocs/common.j",
+    "line": 11640
+  },
+  "SetGameDifficulty": {
+    "file": "jassdocs/common.j",
+    "line": 11645
+  },
+  "SetResourceDensity": {
+    "file": "jassdocs/common.j",
+    "line": 11650
+  },
+  "SetCreatureDensity": {
+    "file": "jassdocs/common.j",
+    "line": 11655
+  },
+  "GetTeams": {
+    "file": "jassdocs/common.j",
+    "line": 11661
+  },
+  "GetPlayers": {
+    "file": "jassdocs/common.j",
+    "line": 11666
+  },
+  "IsGameTypeSupported": {
+    "file": "jassdocs/common.j",
+    "line": 11672
+  },
+  "GetGameTypeSelected": {
+    "file": "jassdocs/common.j",
+    "line": 11677
+  },
+  "IsMapFlagSet": {
+    "file": "jassdocs/common.j",
+    "line": 11682
+  },
+  "GetGamePlacement": {
+    "file": "jassdocs/common.j",
+    "line": 11688
+  },
+  "GetGameSpeed": {
+    "file": "jassdocs/common.j",
+    "line": 11697
+  },
+  "GetGameDifficulty": {
+    "file": "jassdocs/common.j",
+    "line": 11702
+  },
+  "GetResourceDensity": {
+    "file": "jassdocs/common.j",
+    "line": 11707
+  },
+  "GetCreatureDensity": {
+    "file": "jassdocs/common.j",
+    "line": 11712
+  },
+  "GetStartLocationX": {
+    "file": "jassdocs/common.j",
+    "line": 11717
+  },
+  "GetStartLocationY": {
+    "file": "jassdocs/common.j",
+    "line": 11722
+  },
+  "GetStartLocationLoc": {
+    "file": "jassdocs/common.j",
+    "line": 11727
+  },
+  "SetPlayerTeam": {
+    "file": "jassdocs/common.j",
+    "line": 11734
+  },
+  "SetPlayerStartLocation": {
+    "file": "jassdocs/common.j",
+    "line": 11743
+  },
+  "ForcePlayerStartLocation": {
+    "file": "jassdocs/common.j",
+    "line": 11761
+  },
+  "SetPlayerColor": {
+    "file": "jassdocs/common.j",
+    "line": 11769
+  },
+  "SetPlayerAlliance": {
+    "file": "jassdocs/common.j",
+    "line": 11803
+  },
+  "SetPlayerTaxRate": {
+    "file": "jassdocs/common.j",
+    "line": 11808
+  },
+  "SetPlayerRacePreference": {
+    "file": "jassdocs/common.j",
+    "line": 11817
+  },
+  "SetPlayerRaceSelectable": {
+    "file": "jassdocs/common.j",
+    "line": 11826
+  },
+  "SetPlayerController": {
+    "file": "jassdocs/common.j",
+    "line": 11835
+  },
+  "SetPlayerName": {
+    "file": "jassdocs/common.j",
+    "line": 11840
+  },
+  "SetPlayerOnScoreScreen": {
+    "file": "jassdocs/common.j",
+    "line": 11846
+  },
+  "GetPlayerTeam": {
+    "file": "jassdocs/common.j",
+    "line": 11852
+  },
+  "GetPlayerStartLocation": {
+    "file": "jassdocs/common.j",
+    "line": 11865
+  },
+  "GetPlayerColor": {
+    "file": "jassdocs/common.j",
+    "line": 11870
+  },
+  "GetPlayerSelectable": {
+    "file": "jassdocs/common.j",
+    "line": 11875
+  },
+  "GetPlayerController": {
+    "file": "jassdocs/common.j",
+    "line": 11880
+  },
+  "GetPlayerSlotState": {
+    "file": "jassdocs/common.j",
+    "line": 11885
+  },
+  "GetPlayerTaxRate": {
+    "file": "jassdocs/common.j",
+    "line": 11890
+  },
+  "IsPlayerRacePrefSet": {
+    "file": "jassdocs/common.j",
+    "line": 11895
+  },
+  "GetPlayerName": {
+    "file": "jassdocs/common.j",
+    "line": 11916
+  },
+  "CreateTimer": {
+    "file": "jassdocs/common.j",
+    "line": 11925
+  },
+  "DestroyTimer": {
+    "file": "jassdocs/common.j",
+    "line": 11933
+  },
+  "TimerStart": {
+    "file": "jassdocs/common.j",
+    "line": 11969
+  },
+  "TimerGetElapsed": {
+    "file": "jassdocs/common.j",
+    "line": 11980
+  },
+  "TimerGetRemaining": {
+    "file": "jassdocs/common.j",
+    "line": 11989
+  },
+  "TimerGetTimeout": {
+    "file": "jassdocs/common.j",
+    "line": 11994
+  },
+  "PauseTimer": {
+    "file": "jassdocs/common.j",
+    "line": 12001
+  },
+  "ResumeTimer": {
+    "file": "jassdocs/common.j",
+    "line": 12012
+  },
+  "GetExpiredTimer": {
+    "file": "jassdocs/common.j",
+    "line": 12022
+  },
+  "CreateGroup": {
+    "file": "jassdocs/common.j",
+    "line": 12031
+  },
+  "DestroyGroup": {
+    "file": "jassdocs/common.j",
+    "line": 12040
+  },
+  "GroupAddUnit": {
+    "file": "jassdocs/common.j",
+    "line": 12054
+  },
+  "GroupRemoveUnit": {
+    "file": "jassdocs/common.j",
+    "line": 12063
+  },
+  "BlzGroupAddGroupFast": {
+    "file": "jassdocs/common.j",
+    "line": 12070
+  },
+  "BlzGroupRemoveGroupFast": {
+    "file": "jassdocs/common.j",
+    "line": 12075
+  },
+  "GroupClear": {
+    "file": "jassdocs/common.j",
+    "line": 12082
+  },
+  "BlzGroupGetSize": {
+    "file": "jassdocs/common.j",
+    "line": 12092
+  },
+  "BlzGroupUnitAt": {
+    "file": "jassdocs/common.j",
+    "line": 12101
+  },
+  "GroupEnumUnitsOfType": {
+    "file": "jassdocs/common.j",
+    "line": 12129
+  },
+  "GroupEnumUnitsOfPlayer": {
+    "file": "jassdocs/common.j",
+    "line": 12154
+  },
+  "GroupEnumUnitsOfTypeCounted": {
+    "file": "jassdocs/common.j",
+    "line": 12175
+  },
+  "GroupEnumUnitsInRect": {
+    "file": "jassdocs/common.j",
+    "line": 12212
+  },
+  "GroupEnumUnitsInRectCounted": {
+    "file": "jassdocs/common.j",
+    "line": 12231
+  },
+  "GroupEnumUnitsInRange": {
+    "file": "jassdocs/common.j",
+    "line": 12272
+  },
+  "GroupEnumUnitsInRangeOfLoc": {
+    "file": "jassdocs/common.j",
+    "line": 12291
+  },
+  "GroupEnumUnitsInRangeCounted": {
+    "file": "jassdocs/common.j",
+    "line": 12314
+  },
+  "GroupEnumUnitsInRangeOfLocCounted": {
+    "file": "jassdocs/common.j",
+    "line": 12337
+  },
+  "GroupEnumUnitsSelected": {
+    "file": "jassdocs/common.j",
+    "line": 12346
+  },
+  "GroupImmediateOrder": {
+    "file": "jassdocs/common.j",
+    "line": 12352
+  },
+  "GroupImmediateOrderById": {
+    "file": "jassdocs/common.j",
+    "line": 12357
+  },
+  "GroupPointOrder": {
+    "file": "jassdocs/common.j",
+    "line": 12362
+  },
+  "GroupPointOrderLoc": {
+    "file": "jassdocs/common.j",
+    "line": 12367
+  },
+  "GroupPointOrderById": {
+    "file": "jassdocs/common.j",
+    "line": 12372
+  },
+  "GroupPointOrderByIdLoc": {
+    "file": "jassdocs/common.j",
+    "line": 12377
+  },
+  "GroupTargetOrder": {
+    "file": "jassdocs/common.j",
+    "line": 12382
+  },
+  "GroupTargetOrderById": {
+    "file": "jassdocs/common.j",
+    "line": 12387
+  },
+  "ForGroup": {
+    "file": "jassdocs/common.j",
+    "line": 12397
+  },
+  "FirstOfGroup": {
+    "file": "jassdocs/common.j",
+    "line": 12412
+  },
+  "CreateForce": {
+    "file": "jassdocs/common.j",
+    "line": 12426
+  },
+  "DestroyForce": {
+    "file": "jassdocs/common.j",
+    "line": 12435
+  },
+  "ForceAddPlayer": {
+    "file": "jassdocs/common.j",
+    "line": 12442
+  },
+  "ForceRemovePlayer": {
+    "file": "jassdocs/common.j",
+    "line": 12447
+  },
+  "BlzForceHasPlayer": {
+    "file": "jassdocs/common.j",
+    "line": 12452
+  },
+  "ForceClear": {
+    "file": "jassdocs/common.j",
+    "line": 12457
+  },
+  "ForceEnumPlayers": {
+    "file": "jassdocs/common.j",
+    "line": 12468
+  },
+  "ForceEnumPlayersCounted": {
+    "file": "jassdocs/common.j",
+    "line": 12475
+  },
+  "ForceEnumAllies": {
+    "file": "jassdocs/common.j",
+    "line": 12480
+  },
+  "ForceEnumEnemies": {
+    "file": "jassdocs/common.j",
+    "line": 12485
+  },
+  "ForForce": {
+    "file": "jassdocs/common.j",
+    "line": 12494
+  },
+  "Rect": {
+    "file": "jassdocs/common.j",
+    "line": 12527
+  },
+  "RectFromLoc": {
+    "file": "jassdocs/common.j",
+    "line": 12544
+  },
+  "RemoveRect": {
+    "file": "jassdocs/common.j",
+    "line": 12553
+  },
+  "SetRect": {
+    "file": "jassdocs/common.j",
+    "line": 12569
+  },
+  "SetRectFromLoc": {
+    "file": "jassdocs/common.j",
+    "line": 12585
+  },
+  "MoveRectTo": {
+    "file": "jassdocs/common.j",
+    "line": 12598
+  },
+  "MoveRectToLoc": {
+    "file": "jassdocs/common.j",
+    "line": 12613
+  },
+  "GetRectCenterX": {
+    "file": "jassdocs/common.j",
+    "line": 12623
+  },
+  "GetRectCenterY": {
+    "file": "jassdocs/common.j",
+    "line": 12632
+  },
+  "GetRectMinX": {
+    "file": "jassdocs/common.j",
+    "line": 12641
+  },
+  "GetRectMinY": {
+    "file": "jassdocs/common.j",
+    "line": 12650
+  },
+  "GetRectMaxX": {
+    "file": "jassdocs/common.j",
+    "line": 12659
+  },
+  "GetRectMaxY": {
+    "file": "jassdocs/common.j",
+    "line": 12668
+  },
+  "CreateRegion": {
+    "file": "jassdocs/common.j",
+    "line": 12676
+  },
+  "RemoveRegion": {
+    "file": "jassdocs/common.j",
+    "line": 12685
+  },
+  "RegionAddRect": {
+    "file": "jassdocs/common.j",
+    "line": 12708
+  },
+  "RegionClearRect": {
+    "file": "jassdocs/common.j",
+    "line": 12728
+  },
+  "RegionAddCell": {
+    "file": "jassdocs/common.j",
+    "line": 12748
+  },
+  "RegionAddCellAtLoc": {
+    "file": "jassdocs/common.j",
+    "line": 12761
+  },
+  "RegionClearCell": {
+    "file": "jassdocs/common.j",
+    "line": 12780
+  },
+  "RegionClearCellAtLoc": {
+    "file": "jassdocs/common.j",
+    "line": 12793
+  },
+  "Location": {
+    "file": "jassdocs/common.j",
+    "line": 12808
+  },
+  "RemoveLocation": {
+    "file": "jassdocs/common.j",
+    "line": 12813
+  },
+  "MoveLocation": {
+    "file": "jassdocs/common.j",
+    "line": 12818
+  },
+  "GetLocationX": {
+    "file": "jassdocs/common.j",
+    "line": 12823
+  },
+  "GetLocationY": {
+    "file": "jassdocs/common.j",
+    "line": 12828
+  },
+  "GetLocationZ": {
+    "file": "jassdocs/common.j",
+    "line": 12872
+  },
+  "IsUnitInRegion": {
+    "file": "jassdocs/common.j",
+    "line": 12888
+  },
+  "IsPointInRegion": {
+    "file": "jassdocs/common.j",
+    "line": 12907
+  },
+  "IsLocationInRegion": {
+    "file": "jassdocs/common.j",
+    "line": 12920
+  },
+  "GetWorldBounds": {
+    "file": "jassdocs/common.j",
+    "line": 12935
+  },
+  "CreateTrigger": {
+    "file": "jassdocs/common.j",
+    "line": 12946
+  },
+  "DestroyTrigger": {
+    "file": "jassdocs/common.j",
+    "line": 12954
+  },
+  "ResetTrigger": {
+    "file": "jassdocs/common.j",
+    "line": 12963
+  },
+  "EnableTrigger": {
+    "file": "jassdocs/common.j",
+    "line": 12970
+  },
+  "DisableTrigger": {
+    "file": "jassdocs/common.j",
+    "line": 12978
+  },
+  "IsTriggerEnabled": {
+    "file": "jassdocs/common.j",
+    "line": 12985
+  },
+  "TriggerWaitOnSleeps": {
+    "file": "jassdocs/common.j",
+    "line": 12995
+  },
+  "IsTriggerWaitOnSleeps": {
+    "file": "jassdocs/common.j",
+    "line": 13003
+  },
+  "GetFilterUnit": {
+    "file": "jassdocs/common.j",
+    "line": 13011
+  },
+  "GetEnumUnit": {
+    "file": "jassdocs/common.j",
+    "line": 13018
+  },
+  "GetFilterDestructable": {
+    "file": "jassdocs/common.j",
+    "line": 13026
+  },
+  "GetEnumDestructable": {
+    "file": "jassdocs/common.j",
+    "line": 13033
+  },
+  "GetFilterItem": {
+    "file": "jassdocs/common.j",
+    "line": 13039
+  },
+  "GetEnumItem": {
+    "file": "jassdocs/common.j",
+    "line": 13044
+  },
+  "ParseTags": {
+    "file": "jassdocs/common.j",
+    "line": 13050
+  },
+  "GetFilterPlayer": {
+    "file": "jassdocs/common.j",
+    "line": 13056
+  },
+  "GetEnumPlayer": {
+    "file": "jassdocs/common.j",
+    "line": 13061
+  },
+  "GetTriggeringTrigger": {
+    "file": "jassdocs/common.j",
+    "line": 13067
+  },
+  "GetTriggerEventId": {
+    "file": "jassdocs/common.j",
+    "line": 13072
+  },
+  "GetTriggerEvalCount": {
+    "file": "jassdocs/common.j",
+    "line": 13083
+  },
+  "GetTriggerExecCount": {
+    "file": "jassdocs/common.j",
+    "line": 13094
+  },
+  "ExecuteFunc": {
+    "file": "jassdocs/common.j",
+    "line": 13121
+  },
+  "And": {
+    "file": "jassdocs/common.j",
+    "line": 13137
+  },
+  "Or": {
+    "file": "jassdocs/common.j",
+    "line": 13149
+  },
+  "Not": {
+    "file": "jassdocs/common.j",
+    "line": 13161
+  },
+  "Condition": {
+    "file": "jassdocs/common.j",
+    "line": 13189
+  },
+  "DestroyCondition": {
+    "file": "jassdocs/common.j",
+    "line": 13203
+  },
+  "Filter": {
+    "file": "jassdocs/common.j",
+    "line": 13232
+  },
+  "DestroyFilter": {
+    "file": "jassdocs/common.j",
+    "line": 13246
+  },
+  "DestroyBoolExpr": {
+    "file": "jassdocs/common.j",
+    "line": 13260
+  },
+  "TriggerRegisterVariableEvent": {
+    "file": "jassdocs/common.j",
+    "line": 13270
+  },
+  "TriggerRegisterTimerEvent": {
+    "file": "jassdocs/common.j",
+    "line": 13303
+  },
+  "TriggerRegisterTimerExpireEvent": {
+    "file": "jassdocs/common.j",
+    "line": 13317
+  },
+  "TriggerRegisterGameStateEvent": {
+    "file": "jassdocs/common.j",
+    "line": 13323
+  },
+  "TriggerRegisterDialogEvent": {
+    "file": "jassdocs/common.j",
+    "line": 13329
+  },
+  "TriggerRegisterDialogButtonEvent": {
+    "file": "jassdocs/common.j",
+    "line": 13334
+  },
+  "GetEventGameState": {
+    "file": "jassdocs/common.j",
+    "line": 13343
+  },
+  "TriggerRegisterGameEvent": {
+    "file": "jassdocs/common.j",
+    "line": 13364
+  },
+  "GetWinningPlayer": {
+    "file": "jassdocs/common.j",
+    "line": 13373
+  },
+  "TriggerRegisterEnterRegion": {
+    "file": "jassdocs/common.j",
+    "line": 13408
+  },
+  "GetTriggeringRegion": {
+    "file": "jassdocs/common.j",
+    "line": 13417
+  },
+  "GetEnteringUnit": {
+    "file": "jassdocs/common.j",
+    "line": 13424
+  },
+  "TriggerRegisterLeaveRegion": {
+    "file": "jassdocs/common.j",
+    "line": 13461
+  },
+  "GetLeavingUnit": {
+    "file": "jassdocs/common.j",
+    "line": 13468
+  },
+  "TriggerRegisterTrackableHitEvent": {
+    "file": "jassdocs/common.j",
+    "line": 13476
+  },
+  "TriggerRegisterTrackableTrackEvent": {
+    "file": "jassdocs/common.j",
+    "line": 13483
+  },
+  "TriggerRegisterCommandEvent": {
+    "file": "jassdocs/common.j",
+    "line": 13492
+  },
+  "TriggerRegisterUpgradeCommandEvent": {
+    "file": "jassdocs/common.j",
+    "line": 13499
+  },
+  "GetTriggeringTrackable": {
+    "file": "jassdocs/common.j",
+    "line": 13511
+  },
+  "GetClickedButton": {
+    "file": "jassdocs/common.j",
+    "line": 13520
+  },
+  "GetClickedDialog": {
+    "file": "jassdocs/common.j",
+    "line": 13527
+  },
+  "GetTournamentFinishSoonTimeRemaining": {
+    "file": "jassdocs/common.j",
+    "line": 13536
+  },
+  "GetTournamentFinishNowRule": {
+    "file": "jassdocs/common.j",
+    "line": 13543
+  },
+  "GetTournamentFinishNowPlayer": {
+    "file": "jassdocs/common.j",
+    "line": 13550
+  },
+  "GetTournamentScore": {
+    "file": "jassdocs/common.j",
+    "line": 13557
+  },
+  "GetSaveBasicFilename": {
+    "file": "jassdocs/common.j",
+    "line": 13566
+  },
+  "TriggerRegisterPlayerEvent": {
+    "file": "jassdocs/common.j",
+    "line": 13576
+  },
+  "GetTriggerPlayer": {
+    "file": "jassdocs/common.j",
+    "line": 13588
+  },
+  "TriggerRegisterPlayerUnitEvent": {
+    "file": "jassdocs/common.j",
+    "line": 13594
+  },
+  "GetLevelingUnit": {
+    "file": "jassdocs/common.j",
+    "line": 13606
+  },
+  "GetLearningUnit": {
+    "file": "jassdocs/common.j",
+    "line": 13618
+  },
+  "GetLearnedSkill": {
+    "file": "jassdocs/common.j",
+    "line": 13627
+  },
+  "GetLearnedSkillLevel": {
+    "file": "jassdocs/common.j",
+    "line": 13636
+  },
+  "GetRevivableUnit": {
+    "file": "jassdocs/common.j",
+    "line": 13645
+  },
+  "GetRevivingUnit": {
+    "file": "jassdocs/common.j",
+    "line": 13669
+  },
+  "GetAttacker": {
+    "file": "jassdocs/common.j",
+    "line": 13680
+  },
+  "GetRescuer": {
+    "file": "jassdocs/common.j",
+    "line": 13691
+  },
+  "GetDyingUnit": {
+    "file": "jassdocs/common.j",
+    "line": 13702
+  },
+  "GetKillingUnit": {
+    "file": "jassdocs/common.j",
+    "line": 13709
+  },
+  "GetDecayingUnit": {
+    "file": "jassdocs/common.j",
+    "line": 13720
+  },
+  "GetConstructingStructure": {
+    "file": "jassdocs/common.j",
+    "line": 13732
+  },
+  "GetCancelledStructure": {
+    "file": "jassdocs/common.j",
+    "line": 13746
+  },
+  "GetConstructedStructure": {
+    "file": "jassdocs/common.j",
+    "line": 13759
+  },
+  "GetResearchingUnit": {
+    "file": "jassdocs/common.j",
+    "line": 13774
+  },
+  "GetResearched": {
+    "file": "jassdocs/common.j",
+    "line": 13785
+  },
+  "GetTrainedUnitType": {
+    "file": "jassdocs/common.j",
+    "line": 13803
+  },
+  "GetTrainedUnit": {
+    "file": "jassdocs/common.j",
+    "line": 13814
+  },
+  "GetDetectedUnit": {
+    "file": "jassdocs/common.j",
+    "line": 13823
+  },
+  "GetSummoningUnit": {
+    "file": "jassdocs/common.j",
+    "line": 13838
+  },
+  "GetSummonedUnit": {
+    "file": "jassdocs/common.j",
+    "line": 13849
+  },
+  "GetTransportUnit": {
+    "file": "jassdocs/common.j",
+    "line": 13858
+  },
+  "GetLoadedUnit": {
+    "file": "jassdocs/common.j",
+    "line": 13865
+  },
+  "GetSellingUnit": {
+    "file": "jassdocs/common.j",
+    "line": 13876
+  },
+  "GetSoldUnit": {
+    "file": "jassdocs/common.j",
+    "line": 13885
+  },
+  "GetBuyingUnit": {
+    "file": "jassdocs/common.j",
+    "line": 13894
+  },
+  "GetSoldItem": {
+    "file": "jassdocs/common.j",
+    "line": 13903
+  },
+  "GetChangingUnit": {
+    "file": "jassdocs/common.j",
+    "line": 13912
+  },
+  "GetChangingUnitPrevOwner": {
+    "file": "jassdocs/common.j",
+    "line": 13919
+  },
+  "GetManipulatingUnit": {
+    "file": "jassdocs/common.j",
+    "line": 13940
+  },
+  "GetManipulatedItem": {
+    "file": "jassdocs/common.j",
+    "line": 13957
+  },
+  "BlzGetAbsorbingItem": {
+    "file": "jassdocs/common.j",
+    "line": 13970
+  },
+  "BlzGetManipulatedItemWasAbsorbed": {
+    "file": "jassdocs/common.j",
+    "line": 13977
+  },
+  "BlzGetStackingItemSource": {
+    "file": "jassdocs/common.j",
+    "line": 13989
+  },
+  "BlzGetStackingItemTarget": {
+    "file": "jassdocs/common.j",
+    "line": 13998
+  },
+  "BlzGetStackingItemTargetPreviousCharges": {
+    "file": "jassdocs/common.j",
+    "line": 14005
+  },
+  "GetOrderedUnit": {
+    "file": "jassdocs/common.j",
+    "line": 14035
+  },
+  "GetIssuedOrderId": {
+    "file": "jassdocs/common.j",
+    "line": 14125
+  },
+  "GetOrderPointX": {
+    "file": "jassdocs/common.j",
+    "line": 14143
+  },
+  "GetOrderPointY": {
+    "file": "jassdocs/common.j",
+    "line": 14159
+  },
+  "GetOrderPointLoc": {
+    "file": "jassdocs/common.j",
+    "line": 14180
+  },
+  "GetOrderTarget": {
+    "file": "jassdocs/common.j",
+    "line": 14195
+  },
+  "GetOrderTargetDestructable": {
+    "file": "jassdocs/common.j",
+    "line": 14210
+  },
+  "GetOrderTargetItem": {
+    "file": "jassdocs/common.j",
+    "line": 14223
+  },
+  "GetOrderTargetUnit": {
+    "file": "jassdocs/common.j",
+    "line": 14236
+  },
+  "GetSpellAbilityUnit": {
+    "file": "jassdocs/common.j",
+    "line": 14272
+  },
+  "GetSpellAbilityId": {
+    "file": "jassdocs/common.j",
+    "line": 14297
+  },
+  "GetSpellAbility": {
+    "file": "jassdocs/common.j",
+    "line": 14322
+  },
+  "GetSpellTargetLoc": {
+    "file": "jassdocs/common.j",
+    "line": 14349
+  },
+  "GetSpellTargetX": {
+    "file": "jassdocs/common.j",
+    "line": 14374
+  },
+  "GetSpellTargetY": {
+    "file": "jassdocs/common.j",
+    "line": 14399
+  },
+  "GetSpellTargetDestructable": {
+    "file": "jassdocs/common.j",
+    "line": 14426
+  },
+  "GetSpellTargetItem": {
+    "file": "jassdocs/common.j",
+    "line": 14451
+  },
+  "GetSpellTargetUnit": {
+    "file": "jassdocs/common.j",
+    "line": 14476
+  },
+  "TriggerRegisterPlayerAllianceChange": {
+    "file": "jassdocs/common.j",
+    "line": 14482
+  },
+  "TriggerRegisterPlayerStateEvent": {
+    "file": "jassdocs/common.j",
+    "line": 14487
+  },
+  "GetEventPlayerState": {
+    "file": "jassdocs/common.j",
+    "line": 14496
+  },
+  "TriggerRegisterPlayerChatEvent": {
+    "file": "jassdocs/common.j",
+    "line": 14521
+  },
+  "GetEventPlayerChatString": {
+    "file": "jassdocs/common.j",
+    "line": 14539
+  },
+  "GetEventPlayerChatStringMatched": {
+    "file": "jassdocs/common.j",
+    "line": 14553
+  },
+  "TriggerRegisterDeathEvent": {
+    "file": "jassdocs/common.j",
+    "line": 14614
+  },
+  "GetTriggerUnit": {
+    "file": "jassdocs/common.j",
+    "line": 14633
+  },
+  "TriggerRegisterUnitStateEvent": {
+    "file": "jassdocs/common.j",
+    "line": 14640
+  },
+  "GetEventUnitState": {
+    "file": "jassdocs/common.j",
+    "line": 14649
+  },
+  "TriggerRegisterUnitEvent": {
+    "file": "jassdocs/common.j",
+    "line": 14655
+  },
+  "GetEventDamage": {
+    "file": "jassdocs/common.j",
+    "line": 14664
+  },
+  "GetEventDamageSource": {
+    "file": "jassdocs/common.j",
+    "line": 14671
+  },
+  "GetEventDetectingPlayer": {
+    "file": "jassdocs/common.j",
+    "line": 14684
+  },
+  "TriggerRegisterFilterUnitEvent": {
+    "file": "jassdocs/common.j",
+    "line": 14690
+  },
+  "GetEventTargetUnit": {
+    "file": "jassdocs/common.j",
+    "line": 14702
+  },
+  "TriggerRegisterUnitInRange": {
+    "file": "jassdocs/common.j",
+    "line": 14743
+  },
+  "TriggerAddCondition": {
+    "file": "jassdocs/common.j",
+    "line": 14749
+  },
+  "TriggerRemoveCondition": {
+    "file": "jassdocs/common.j",
+    "line": 14754
+  },
+  "TriggerClearConditions": {
+    "file": "jassdocs/common.j",
+    "line": 14759
+  },
+  "TriggerAddAction": {
+    "file": "jassdocs/common.j",
+    "line": 14779
+  },
+  "TriggerRemoveAction": {
+    "file": "jassdocs/common.j",
+    "line": 14789
+  },
+  "TriggerClearActions": {
+    "file": "jassdocs/common.j",
+    "line": 14799
+  },
+  "TriggerSleepAction": {
+    "file": "jassdocs/common.j",
+    "line": 14833
+  },
+  "TriggerWaitForSound": {
+    "file": "jassdocs/common.j",
+    "line": 14838
+  },
+  "TriggerEvaluate": {
+    "file": "jassdocs/common.j",
+    "line": 14861
+  },
+  "TriggerExecute": {
+    "file": "jassdocs/common.j",
+    "line": 14869
+  },
+  "TriggerExecuteWait": {
+    "file": "jassdocs/common.j",
+    "line": 14878
+  },
+  "TriggerSyncStart": {
+    "file": "jassdocs/common.j",
+    "line": 14883
+  },
+  "TriggerSyncReady": {
+    "file": "jassdocs/common.j",
+    "line": 14891
+  },
+  "GetWidgetLife": {
+    "file": "jassdocs/common.j",
+    "line": 14906
+  },
+  "SetWidgetLife": {
+    "file": "jassdocs/common.j",
+    "line": 14922
+  },
+  "GetWidgetX": {
+    "file": "jassdocs/common.j",
+    "line": 14934
+  },
+  "GetWidgetY": {
+    "file": "jassdocs/common.j",
+    "line": 14946
+  },
+  "GetTriggerWidget": {
+    "file": "jassdocs/common.j",
+    "line": 14956
+  },
+  "CreateDestructable": {
+    "file": "jassdocs/common.j",
+    "line": 15000
+  },
+  "CreateDestructableZ": {
+    "file": "jassdocs/common.j",
+    "line": 15034
+  },
+  "CreateDeadDestructable": {
+    "file": "jassdocs/common.j",
+    "line": 15068
+  },
+  "CreateDeadDestructableZ": {
+    "file": "jassdocs/common.j",
+    "line": 15104
+  },
+  "RemoveDestructable": {
+    "file": "jassdocs/common.j",
+    "line": 15111
+  },
+  "KillDestructable": {
+    "file": "jassdocs/common.j",
+    "line": 15118
+  },
+  "SetDestructableInvulnerable": {
+    "file": "jassdocs/common.j",
+    "line": 15123
+  },
+  "IsDestructableInvulnerable": {
+    "file": "jassdocs/common.j",
+    "line": 15128
+  },
+  "EnumDestructablesInRect": {
+    "file": "jassdocs/common.j",
+    "line": 15134
+  },
+  "GetDestructableTypeId": {
+    "file": "jassdocs/common.j",
+    "line": 15139
+  },
+  "GetDestructableX": {
+    "file": "jassdocs/common.j",
+    "line": 15148
+  },
+  "GetDestructableY": {
+    "file": "jassdocs/common.j",
+    "line": 15157
+  },
+  "SetDestructableLife": {
+    "file": "jassdocs/common.j",
+    "line": 15168
+  },
+  "GetDestructableLife": {
+    "file": "jassdocs/common.j",
+    "line": 15175
+  },
+  "SetDestructableMaxLife": {
+    "file": "jassdocs/common.j",
+    "line": 15186
+  },
+  "GetDestructableMaxLife": {
+    "file": "jassdocs/common.j",
+    "line": 15195
+  },
+  "DestructableRestoreLife": {
+    "file": "jassdocs/common.j",
+    "line": 15211
+  },
+  "QueueDestructableAnimation": {
+    "file": "jassdocs/common.j",
+    "line": 15233
+  },
+  "SetDestructableAnimation": {
+    "file": "jassdocs/common.j",
+    "line": 15255
+  },
+  "SetDestructableAnimationSpeed": {
+    "file": "jassdocs/common.j",
+    "line": 15265
+  },
+  "ShowDestructable": {
+    "file": "jassdocs/common.j",
+    "line": 15287
+  },
+  "GetDestructableOccluderHeight": {
+    "file": "jassdocs/common.j",
+    "line": 15307
+  },
+  "SetDestructableOccluderHeight": {
+    "file": "jassdocs/common.j",
+    "line": 15316
+  },
+  "GetDestructableName": {
+    "file": "jassdocs/common.j",
+    "line": 15334
+  },
+  "GetTriggerDestructable": {
+    "file": "jassdocs/common.j",
+    "line": 15342
+  },
+  "CreateItem": {
+    "file": "jassdocs/common.j",
+    "line": 15367
+  },
+  "RemoveItem": {
+    "file": "jassdocs/common.j",
+    "line": 15372
+  },
+  "GetItemPlayer": {
+    "file": "jassdocs/common.j",
+    "line": 15377
+  },
+  "GetItemTypeId": {
+    "file": "jassdocs/common.j",
+    "line": 15382
+  },
+  "GetItemX": {
+    "file": "jassdocs/common.j",
+    "line": 15387
+  },
+  "GetItemY": {
+    "file": "jassdocs/common.j",
+    "line": 15392
+  },
+  "SetItemPosition": {
+    "file": "jassdocs/common.j",
+    "line": 15397
+  },
+  "SetItemDropOnDeath": {
+    "file": "jassdocs/common.j",
+    "line": 15402
+  },
+  "SetItemDroppable": {
+    "file": "jassdocs/common.j",
+    "line": 15407
+  },
+  "SetItemPawnable": {
+    "file": "jassdocs/common.j",
+    "line": 15412
+  },
+  "SetItemPlayer": {
+    "file": "jassdocs/common.j",
+    "line": 15417
+  },
+  "SetItemInvulnerable": {
+    "file": "jassdocs/common.j",
+    "line": 15422
+  },
+  "IsItemInvulnerable": {
+    "file": "jassdocs/common.j",
+    "line": 15427
+  },
+  "SetItemVisible": {
+    "file": "jassdocs/common.j",
+    "line": 15435
+  },
+  "IsItemVisible": {
+    "file": "jassdocs/common.j",
+    "line": 15440
+  },
+  "IsItemOwned": {
+    "file": "jassdocs/common.j",
+    "line": 15445
+  },
+  "IsItemPowerup": {
+    "file": "jassdocs/common.j",
+    "line": 15450
+  },
+  "IsItemSellable": {
+    "file": "jassdocs/common.j",
+    "line": 15455
+  },
+  "IsItemPawnable": {
+    "file": "jassdocs/common.j",
+    "line": 15460
+  },
+  "IsItemIdPowerup": {
+    "file": "jassdocs/common.j",
+    "line": 15465
+  },
+  "IsItemIdSellable": {
+    "file": "jassdocs/common.j",
+    "line": 15470
+  },
+  "IsItemIdPawnable": {
+    "file": "jassdocs/common.j",
+    "line": 15475
+  },
+  "EnumItemsInRect": {
+    "file": "jassdocs/common.j",
+    "line": 15481
+  },
+  "GetItemLevel": {
+    "file": "jassdocs/common.j",
+    "line": 15486
+  },
+  "GetItemType": {
+    "file": "jassdocs/common.j",
+    "line": 15491
+  },
+  "SetItemDropID": {
+    "file": "jassdocs/common.j",
+    "line": 15496
+  },
+  "GetItemName": {
+    "file": "jassdocs/common.j",
+    "line": 15514
+  },
+  "GetItemCharges": {
+    "file": "jassdocs/common.j",
+    "line": 15519
+  },
+  "SetItemCharges": {
+    "file": "jassdocs/common.j",
+    "line": 15524
+  },
+  "GetItemUserData": {
+    "file": "jassdocs/common.j",
+    "line": 15529
+  },
+  "SetItemUserData": {
+    "file": "jassdocs/common.j",
+    "line": 15534
+  },
+  "CreateUnit": {
+    "file": "jassdocs/common.j",
+    "line": 15603
+  },
+  "CreateUnitByName": {
+    "file": "jassdocs/common.j",
+    "line": 15610
+  },
+  "CreateUnitAtLoc": {
+    "file": "jassdocs/common.j",
+    "line": 15623
+  },
+  "CreateUnitAtLocByName": {
+    "file": "jassdocs/common.j",
+    "line": 15630
+  },
+  "CreateCorpse": {
+    "file": "jassdocs/common.j",
+    "line": 15650
+  },
+  "KillUnit": {
+    "file": "jassdocs/common.j",
+    "line": 15656
+  },
+  "RemoveUnit": {
+    "file": "jassdocs/common.j",
+    "line": 15666
+  },
+  "ShowUnit": {
+    "file": "jassdocs/common.j",
+    "line": 15671
+  },
+  "SetUnitState": {
+    "file": "jassdocs/common.j",
+    "line": 15686
+  },
+  "SetUnitX": {
+    "file": "jassdocs/common.j",
+    "line": 15751
+  },
+  "SetUnitY": {
+    "file": "jassdocs/common.j",
+    "line": 15766
+  },
+  "SetUnitPosition": {
+    "file": "jassdocs/common.j",
+    "line": 15777
+  },
+  "SetUnitPositionLoc": {
+    "file": "jassdocs/common.j",
+    "line": 15786
+  },
+  "SetUnitFacing": {
+    "file": "jassdocs/common.j",
+    "line": 15805
+  },
+  "SetUnitFacingTimed": {
+    "file": "jassdocs/common.j",
+    "line": 15843
+  },
+  "SetUnitMoveSpeed": {
+    "file": "jassdocs/common.j",
+    "line": 15848
+  },
+  "SetUnitFlyHeight": {
+    "file": "jassdocs/common.j",
+    "line": 15853
+  },
+  "SetUnitTurnSpeed": {
+    "file": "jassdocs/common.j",
+    "line": 15858
+  },
+  "SetUnitPropWindow": {
+    "file": "jassdocs/common.j",
+    "line": 15879
+  },
+  "SetUnitAcquireRange": {
+    "file": "jassdocs/common.j",
+    "line": 15896
+  },
+  "SetUnitCreepGuard": {
+    "file": "jassdocs/common.j",
+    "line": 15901
+  },
+  "GetUnitAcquireRange": {
+    "file": "jassdocs/common.j",
+    "line": 15907
+  },
+  "GetUnitTurnSpeed": {
+    "file": "jassdocs/common.j",
+    "line": 15912
+  },
+  "GetUnitPropWindow": {
+    "file": "jassdocs/common.j",
+    "line": 15921
+  },
+  "GetUnitFlyHeight": {
+    "file": "jassdocs/common.j",
+    "line": 15926
+  },
+  "GetUnitDefaultAcquireRange": {
+    "file": "jassdocs/common.j",
+    "line": 15932
+  },
+  "GetUnitDefaultTurnSpeed": {
+    "file": "jassdocs/common.j",
+    "line": 15937
+  },
+  "GetUnitDefaultPropWindow": {
+    "file": "jassdocs/common.j",
+    "line": 15951
+  },
+  "GetUnitDefaultFlyHeight": {
+    "file": "jassdocs/common.j",
+    "line": 15956
+  },
+  "SetUnitOwner": {
+    "file": "jassdocs/common.j",
+    "line": 15976
+  },
+  "SetUnitColor": {
+    "file": "jassdocs/common.j",
+    "line": 15994
+  },
+  "SetUnitScale": {
+    "file": "jassdocs/common.j",
+    "line": 16008
+  },
+  "SetUnitTimeScale": {
+    "file": "jassdocs/common.j",
+    "line": 16013
+  },
+  "SetUnitBlendTime": {
+    "file": "jassdocs/common.j",
+    "line": 16018
+  },
+  "SetUnitVertexColor": {
+    "file": "jassdocs/common.j",
+    "line": 16053
+  },
+  "QueueUnitAnimation": {
+    "file": "jassdocs/common.j",
+    "line": 16079
+  },
+  "SetUnitAnimation": {
+    "file": "jassdocs/common.j",
+    "line": 16102
+  },
+  "SetUnitAnimationByIndex": {
+    "file": "jassdocs/common.j",
+    "line": 16110
+  },
+  "SetUnitAnimationWithRarity": {
+    "file": "jassdocs/common.j",
+    "line": 16119
+  },
+  "AddUnitAnimationProperties": {
+    "file": "jassdocs/common.j",
+    "line": 16126
+  },
+  "SetUnitLookAt": {
+    "file": "jassdocs/common.j",
+    "line": 16163
+  },
+  "ResetUnitLookAt": {
+    "file": "jassdocs/common.j",
+    "line": 16173
+  },
+  "SetUnitRescuable": {
+    "file": "jassdocs/common.j",
+    "line": 16179
+  },
+  "SetUnitRescueRange": {
+    "file": "jassdocs/common.j",
+    "line": 16184
+  },
+  "SetHeroStr": {
+    "file": "jassdocs/common.j",
+    "line": 16194
+  },
+  "SetHeroAgi": {
+    "file": "jassdocs/common.j",
+    "line": 16199
+  },
+  "SetHeroInt": {
+    "file": "jassdocs/common.j",
+    "line": 16204
+  },
+  "GetHeroStr": {
+    "file": "jassdocs/common.j",
+    "line": 16210
+  },
+  "GetHeroAgi": {
+    "file": "jassdocs/common.j",
+    "line": 16215
+  },
+  "GetHeroInt": {
+    "file": "jassdocs/common.j",
+    "line": 16220
+  },
+  "UnitStripHeroLevel": {
+    "file": "jassdocs/common.j",
+    "line": 16260
+  },
+  "GetHeroXP": {
+    "file": "jassdocs/common.j",
+    "line": 16266
+  },
+  "SetHeroXP": {
+    "file": "jassdocs/common.j",
+    "line": 16271
+  },
+  "GetHeroSkillPoints": {
+    "file": "jassdocs/common.j",
+    "line": 16279
+  },
+  "UnitModifySkillPoints": {
+    "file": "jassdocs/common.j",
+    "line": 16333
+  },
+  "AddHeroXP": {
+    "file": "jassdocs/common.j",
+    "line": 16362
+  },
+  "SetHeroLevel": {
+    "file": "jassdocs/common.j",
+    "line": 16382
+  },
+  "GetHeroLevel": {
+    "file": "jassdocs/common.j",
+    "line": 16387
+  },
+  "GetUnitLevel": {
+    "file": "jassdocs/common.j",
+    "line": 16392
+  },
+  "GetHeroProperName": {
+    "file": "jassdocs/common.j",
+    "line": 16415
+  },
+  "SuspendHeroXP": {
+    "file": "jassdocs/common.j",
+    "line": 16420
+  },
+  "IsSuspendedXP": {
+    "file": "jassdocs/common.j",
+    "line": 16425
+  },
+  "SelectHeroSkill": {
+    "file": "jassdocs/common.j",
+    "line": 16443
+  },
+  "GetUnitAbilityLevel": {
+    "file": "jassdocs/common.j",
+    "line": 16460
+  },
+  "DecUnitAbilityLevel": {
+    "file": "jassdocs/common.j",
+    "line": 16477
+  },
+  "IncUnitAbilityLevel": {
+    "file": "jassdocs/common.j",
+    "line": 16501
+  },
+  "SetUnitAbilityLevel": {
+    "file": "jassdocs/common.j",
+    "line": 16531
+  },
+  "ReviveHero": {
+    "file": "jassdocs/common.j",
+    "line": 16555
+  },
+  "ReviveHeroLoc": {
+    "file": "jassdocs/common.j",
+    "line": 16575
+  },
+  "SetUnitExploded": {
+    "file": "jassdocs/common.j",
+    "line": 16580
+  },
+  "SetUnitInvulnerable": {
+    "file": "jassdocs/common.j",
+    "line": 16591
+  },
+  "PauseUnit": {
+    "file": "jassdocs/common.j",
+    "line": 16603
+  },
+  "IsUnitPaused": {
+    "file": "jassdocs/common.j",
+    "line": 16608
+  },
+  "SetUnitPathing": {
+    "file": "jassdocs/common.j",
+    "line": 16613
+  },
+  "ClearSelection": {
+    "file": "jassdocs/common.j",
+    "line": 16623
+  },
+  "SelectUnit": {
+    "file": "jassdocs/common.j",
+    "line": 16632
+  },
+  "GetUnitPointValue": {
+    "file": "jassdocs/common.j",
+    "line": 16638
+  },
+  "GetUnitPointValueByType": {
+    "file": "jassdocs/common.j",
+    "line": 16643
+  },
+  "UnitAddItem": {
+    "file": "jassdocs/common.j",
+    "line": 16661
+  },
+  "UnitAddItemById": {
+    "file": "jassdocs/common.j",
+    "line": 16686
+  },
+  "UnitAddItemToSlotById": {
+    "file": "jassdocs/common.j",
+    "line": 16716
+  },
+  "UnitRemoveItem": {
+    "file": "jassdocs/common.j",
+    "line": 16731
+  },
+  "UnitRemoveItemFromSlot": {
+    "file": "jassdocs/common.j",
+    "line": 16747
+  },
+  "UnitHasItem": {
+    "file": "jassdocs/common.j",
+    "line": 16759
+  },
+  "UnitItemInSlot": {
+    "file": "jassdocs/common.j",
+    "line": 16773
+  },
+  "UnitInventorySize": {
+    "file": "jassdocs/common.j",
+    "line": 16783
+  },
+  "UnitDropItemPoint": {
+    "file": "jassdocs/common.j",
+    "line": 16809
+  },
+  "UnitDropItemSlot": {
+    "file": "jassdocs/common.j",
+    "line": 16830
+  },
+  "UnitDropItemTarget": {
+    "file": "jassdocs/common.j",
+    "line": 16857
+  },
+  "UnitUseItem": {
+    "file": "jassdocs/common.j",
+    "line": 16888
+  },
+  "UnitUseItemPoint": {
+    "file": "jassdocs/common.j",
+    "line": 16923
+  },
+  "UnitUseItemTarget": {
+    "file": "jassdocs/common.j",
+    "line": 16956
+  },
+  "GetUnitX": {
+    "file": "jassdocs/common.j",
+    "line": 16971
+  },
+  "GetUnitY": {
+    "file": "jassdocs/common.j",
+    "line": 16985
+  },
+  "GetUnitLoc": {
+    "file": "jassdocs/common.j",
+    "line": 16994
+  },
+  "GetUnitFacing": {
+    "file": "jassdocs/common.j",
+    "line": 17001
+  },
+  "GetUnitMoveSpeed": {
+    "file": "jassdocs/common.j",
+    "line": 17006
+  },
+  "GetUnitDefaultMoveSpeed": {
+    "file": "jassdocs/common.j",
+    "line": 17011
+  },
+  "GetUnitState": {
+    "file": "jassdocs/common.j",
+    "line": 17025
+  },
+  "GetOwningPlayer": {
+    "file": "jassdocs/common.j",
+    "line": 17036
+  },
+  "GetUnitTypeId": {
+    "file": "jassdocs/common.j",
+    "line": 17041
+  },
+  "GetUnitRace": {
+    "file": "jassdocs/common.j",
+    "line": 17046
+  },
+  "GetUnitName": {
+    "file": "jassdocs/common.j",
+    "line": 17066
+  },
+  "GetUnitFoodUsed": {
+    "file": "jassdocs/common.j",
+    "line": 17071
+  },
+  "GetUnitFoodMade": {
+    "file": "jassdocs/common.j",
+    "line": 17076
+  },
+  "GetFoodMade": {
+    "file": "jassdocs/common.j",
+    "line": 17081
+  },
+  "GetFoodUsed": {
+    "file": "jassdocs/common.j",
+    "line": 17086
+  },
+  "SetUnitUseFood": {
+    "file": "jassdocs/common.j",
+    "line": 17091
+  },
+  "GetUnitRallyPoint": {
+    "file": "jassdocs/common.j",
+    "line": 17097
+  },
+  "GetUnitRallyUnit": {
+    "file": "jassdocs/common.j",
+    "line": 17102
+  },
+  "GetUnitRallyDestructable": {
+    "file": "jassdocs/common.j",
+    "line": 17107
+  },
+  "IsUnitInGroup": {
+    "file": "jassdocs/common.j",
+    "line": 17113
+  },
+  "IsUnitInForce": {
+    "file": "jassdocs/common.j",
+    "line": 17118
+  },
+  "IsUnitOwnedByPlayer": {
+    "file": "jassdocs/common.j",
+    "line": 17123
+  },
+  "IsUnitAlly": {
+    "file": "jassdocs/common.j",
+    "line": 17128
+  },
+  "IsUnitEnemy": {
+    "file": "jassdocs/common.j",
+    "line": 17133
+  },
+  "IsUnitVisible": {
+    "file": "jassdocs/common.j",
+    "line": 17138
+  },
+  "IsUnitDetected": {
+    "file": "jassdocs/common.j",
+    "line": 17143
+  },
+  "IsUnitInvisible": {
+    "file": "jassdocs/common.j",
+    "line": 17148
+  },
+  "IsUnitFogged": {
+    "file": "jassdocs/common.j",
+    "line": 17153
+  },
+  "IsUnitMasked": {
+    "file": "jassdocs/common.j",
+    "line": 17158
+  },
+  "IsUnitSelected": {
+    "file": "jassdocs/common.j",
+    "line": 17163
+  },
+  "IsUnitRace": {
+    "file": "jassdocs/common.j",
+    "line": 17168
+  },
+  "IsUnitType": {
+    "file": "jassdocs/common.j",
+    "line": 17180
+  },
+  "IsUnit": {
+    "file": "jassdocs/common.j",
+    "line": 17189
+  },
+  "IsUnitInRange": {
+    "file": "jassdocs/common.j",
+    "line": 17194
+  },
+  "IsUnitInRangeXY": {
+    "file": "jassdocs/common.j",
+    "line": 17199
+  },
+  "IsUnitInRangeLoc": {
+    "file": "jassdocs/common.j",
+    "line": 17204
+  },
+  "IsUnitHidden": {
+    "file": "jassdocs/common.j",
+    "line": 17214
+  },
+  "IsUnitIllusion": {
+    "file": "jassdocs/common.j",
+    "line": 17219
+  },
+  "IsUnitInTransport": {
+    "file": "jassdocs/common.j",
+    "line": 17225
+  },
+  "IsUnitLoaded": {
+    "file": "jassdocs/common.j",
+    "line": 17230
+  },
+  "IsHeroUnitId": {
+    "file": "jassdocs/common.j",
+    "line": 17236
+  },
+  "IsUnitIdType": {
+    "file": "jassdocs/common.j",
+    "line": 17241
+  },
+  "UnitShareVision": {
+    "file": "jassdocs/common.j",
+    "line": 17247
+  },
+  "UnitSuspendDecay": {
+    "file": "jassdocs/common.j",
+    "line": 17252
+  },
+  "UnitAddType": {
+    "file": "jassdocs/common.j",
+    "line": 17257
+  },
+  "UnitRemoveType": {
+    "file": "jassdocs/common.j",
+    "line": 17262
+  },
+  "UnitAddAbility": {
+    "file": "jassdocs/common.j",
+    "line": 17280
+  },
+  "UnitRemoveAbility": {
+    "file": "jassdocs/common.j",
+    "line": 17306
+  },
+  "UnitMakeAbilityPermanent": {
+    "file": "jassdocs/common.j",
+    "line": 17313
+  },
+  "UnitRemoveBuffs": {
+    "file": "jassdocs/common.j",
+    "line": 17328
+  },
+  "UnitRemoveBuffsEx": {
+    "file": "jassdocs/common.j",
+    "line": 17387
+  },
+  "UnitHasBuffsEx": {
+    "file": "jassdocs/common.j",
+    "line": 17396
+  },
+  "UnitCountBuffsEx": {
+    "file": "jassdocs/common.j",
+    "line": 17455
+  },
+  "UnitAddSleep": {
+    "file": "jassdocs/common.j",
+    "line": 17460
+  },
+  "UnitCanSleep": {
+    "file": "jassdocs/common.j",
+    "line": 17465
+  },
+  "UnitAddSleepPerm": {
+    "file": "jassdocs/common.j",
+    "line": 17470
+  },
+  "UnitCanSleepPerm": {
+    "file": "jassdocs/common.j",
+    "line": 17475
+  },
+  "UnitIsSleeping": {
+    "file": "jassdocs/common.j",
+    "line": 17480
+  },
+  "UnitWakeUp": {
+    "file": "jassdocs/common.j",
+    "line": 17485
+  },
+  "UnitApplyTimedLife": {
+    "file": "jassdocs/common.j",
+    "line": 17512
+  },
+  "UnitIgnoreAlarm": {
+    "file": "jassdocs/common.j",
+    "line": 17517
+  },
+  "UnitIgnoreAlarmToggled": {
+    "file": "jassdocs/common.j",
+    "line": 17522
+  },
+  "UnitResetCooldown": {
+    "file": "jassdocs/common.j",
+    "line": 17527
+  },
+  "UnitSetConstructionProgress": {
+    "file": "jassdocs/common.j",
+    "line": 17532
+  },
+  "UnitSetUpgradeProgress": {
+    "file": "jassdocs/common.j",
+    "line": 17537
+  },
+  "UnitPauseTimedLife": {
+    "file": "jassdocs/common.j",
+    "line": 17542
+  },
+  "UnitSetUsesAltIcon": {
+    "file": "jassdocs/common.j",
+    "line": 17547
+  },
+  "UnitDamagePoint": {
+    "file": "jassdocs/common.j",
+    "line": 17555
+  },
+  "UnitDamageTarget": {
+    "file": "jassdocs/common.j",
+    "line": 17576
+  },
+  "IssueImmediateOrder": {
+    "file": "jassdocs/common.j",
+    "line": 17582
+  },
+  "IssueImmediateOrderById": {
+    "file": "jassdocs/common.j",
+    "line": 17587
+  },
+  "IssuePointOrder": {
+    "file": "jassdocs/common.j",
+    "line": 17597
+  },
+  "IssuePointOrderLoc": {
+    "file": "jassdocs/common.j",
+    "line": 17607
+  },
+  "IssuePointOrderById": {
+    "file": "jassdocs/common.j",
+    "line": 17617
+  },
+  "IssuePointOrderByIdLoc": {
+    "file": "jassdocs/common.j",
+    "line": 17627
+  },
+  "IssueTargetOrder": {
+    "file": "jassdocs/common.j",
+    "line": 17632
+  },
+  "IssueTargetOrderById": {
+    "file": "jassdocs/common.j",
+    "line": 17637
+  },
+  "IssueInstantPointOrder": {
+    "file": "jassdocs/common.j",
+    "line": 17642
+  },
+  "IssueInstantPointOrderById": {
+    "file": "jassdocs/common.j",
+    "line": 17647
+  },
+  "IssueInstantTargetOrder": {
+    "file": "jassdocs/common.j",
+    "line": 17652
+  },
+  "IssueInstantTargetOrderById": {
+    "file": "jassdocs/common.j",
+    "line": 17657
+  },
+  "IssueBuildOrder": {
+    "file": "jassdocs/common.j",
+    "line": 17668
+  },
+  "IssueBuildOrderById": {
+    "file": "jassdocs/common.j",
+    "line": 17679
+  },
+  "IssueNeutralImmediateOrder": {
+    "file": "jassdocs/common.j",
+    "line": 17685
+  },
+  "IssueNeutralImmediateOrderById": {
+    "file": "jassdocs/common.j",
+    "line": 17692
+  },
+  "IssueNeutralPointOrder": {
+    "file": "jassdocs/common.j",
+    "line": 17697
+  },
+  "IssueNeutralPointOrderById": {
+    "file": "jassdocs/common.j",
+    "line": 17702
+  },
+  "IssueNeutralTargetOrder": {
+    "file": "jassdocs/common.j",
+    "line": 17707
+  },
+  "IssueNeutralTargetOrderById": {
+    "file": "jassdocs/common.j",
+    "line": 17712
+  },
+  "GetUnitCurrentOrder": {
+    "file": "jassdocs/common.j",
+    "line": 17718
+  },
+  "SetResourceAmount": {
+    "file": "jassdocs/common.j",
+    "line": 17737
+  },
+  "AddResourceAmount": {
+    "file": "jassdocs/common.j",
+    "line": 17750
+  },
+  "GetResourceAmount": {
+    "file": "jassdocs/common.j",
+    "line": 17761
+  },
+  "WaygateGetDestinationX": {
+    "file": "jassdocs/common.j",
+    "line": 17773
+  },
+  "WaygateGetDestinationY": {
+    "file": "jassdocs/common.j",
+    "line": 17784
+  },
+  "WaygateSetDestination": {
+    "file": "jassdocs/common.j",
+    "line": 17814
+  },
+  "WaygateActivate": {
+    "file": "jassdocs/common.j",
+    "line": 17842
+  },
+  "WaygateIsActive": {
+    "file": "jassdocs/common.j",
+    "line": 17855
+  },
+  "AddItemToAllStock": {
+    "file": "jassdocs/common.j",
+    "line": 17879
+  },
+  "AddItemToStock": {
+    "file": "jassdocs/common.j",
+    "line": 17890
+  },
+  "AddUnitToAllStock": {
+    "file": "jassdocs/common.j",
+    "line": 17895
+  },
+  "AddUnitToStock": {
+    "file": "jassdocs/common.j",
+    "line": 17900
+  },
+  "RemoveItemFromAllStock": {
+    "file": "jassdocs/common.j",
+    "line": 17906
+  },
+  "RemoveItemFromStock": {
+    "file": "jassdocs/common.j",
+    "line": 17911
+  },
+  "RemoveUnitFromAllStock": {
+    "file": "jassdocs/common.j",
+    "line": 17916
+  },
+  "RemoveUnitFromStock": {
+    "file": "jassdocs/common.j",
+    "line": 17921
+  },
+  "SetAllItemTypeSlots": {
+    "file": "jassdocs/common.j",
+    "line": 17927
+  },
+  "SetAllUnitTypeSlots": {
+    "file": "jassdocs/common.j",
+    "line": 17932
+  },
+  "SetItemTypeSlots": {
+    "file": "jassdocs/common.j",
+    "line": 17937
+  },
+  "SetUnitTypeSlots": {
+    "file": "jassdocs/common.j",
+    "line": 17942
+  },
+  "GetUnitUserData": {
+    "file": "jassdocs/common.j",
+    "line": 17948
+  },
+  "SetUnitUserData": {
+    "file": "jassdocs/common.j",
+    "line": 17960
+  },
+  "Player": {
+    "file": "jassdocs/common.j",
+    "line": 17984
+  },
+  "GetLocalPlayer": {
+    "file": "jassdocs/common.j",
+    "line": 18037
+  },
+  "IsPlayerAlly": {
+    "file": "jassdocs/common.j",
+    "line": 18042
+  },
+  "IsPlayerEnemy": {
+    "file": "jassdocs/common.j",
+    "line": 18047
+  },
+  "IsPlayerInForce": {
+    "file": "jassdocs/common.j",
+    "line": 18052
+  },
+  "IsPlayerObserver": {
+    "file": "jassdocs/common.j",
+    "line": 18057
+  },
+  "IsVisibleToPlayer": {
+    "file": "jassdocs/common.j",
+    "line": 18062
+  },
+  "IsLocationVisibleToPlayer": {
+    "file": "jassdocs/common.j",
+    "line": 18067
+  },
+  "IsFoggedToPlayer": {
+    "file": "jassdocs/common.j",
+    "line": 18072
+  },
+  "IsLocationFoggedToPlayer": {
+    "file": "jassdocs/common.j",
+    "line": 18077
+  },
+  "IsMaskedToPlayer": {
+    "file": "jassdocs/common.j",
+    "line": 18082
+  },
+  "IsLocationMaskedToPlayer": {
+    "file": "jassdocs/common.j",
+    "line": 18087
+  },
+  "GetPlayerRace": {
+    "file": "jassdocs/common.j",
+    "line": 18097
+  },
+  "GetPlayerId": {
+    "file": "jassdocs/common.j",
+    "line": 18108
+  },
+  "GetPlayerUnitCount": {
+    "file": "jassdocs/common.j",
+    "line": 18113
+  },
+  "GetPlayerTypedUnitCount": {
+    "file": "jassdocs/common.j",
+    "line": 18118
+  },
+  "GetPlayerStructureCount": {
+    "file": "jassdocs/common.j",
+    "line": 18123
+  },
+  "GetPlayerState": {
+    "file": "jassdocs/common.j",
+    "line": 18128
+  },
+  "GetPlayerScore": {
+    "file": "jassdocs/common.j",
+    "line": 18133
+  },
+  "GetPlayerAlliance": {
+    "file": "jassdocs/common.j",
+    "line": 18138
+  },
+  "GetPlayerHandicap": {
+    "file": "jassdocs/common.j",
+    "line": 18144
+  },
+  "GetPlayerHandicapXP": {
+    "file": "jassdocs/common.j",
+    "line": 18149
+  },
+  "GetPlayerHandicapReviveTime": {
+    "file": "jassdocs/common.j",
+    "line": 18154
+  },
+  "GetPlayerHandicapDamage": {
+    "file": "jassdocs/common.j",
+    "line": 18159
+  },
+  "SetPlayerHandicap": {
+    "file": "jassdocs/common.j",
+    "line": 18164
+  },
+  "SetPlayerHandicapXP": {
+    "file": "jassdocs/common.j",
+    "line": 18169
+  },
+  "SetPlayerHandicapReviveTime": {
+    "file": "jassdocs/common.j",
+    "line": 18174
+  },
+  "SetPlayerHandicapDamage": {
+    "file": "jassdocs/common.j",
+    "line": 18179
+  },
+  "SetPlayerTechMaxAllowed": {
+    "file": "jassdocs/common.j",
+    "line": 18185
+  },
+  "GetPlayerTechMaxAllowed": {
+    "file": "jassdocs/common.j",
+    "line": 18190
+  },
+  "AddPlayerTechResearched": {
+    "file": "jassdocs/common.j",
+    "line": 18205
+  },
+  "SetPlayerTechResearched": {
+    "file": "jassdocs/common.j",
+    "line": 18210
+  },
+  "GetPlayerTechResearched": {
+    "file": "jassdocs/common.j",
+    "line": 18215
+  },
+  "GetPlayerTechCount": {
+    "file": "jassdocs/common.j",
+    "line": 18246
+  },
+  "SetPlayerUnitsOwner": {
+    "file": "jassdocs/common.j",
+    "line": 18252
+  },
+  "CripplePlayer": {
+    "file": "jassdocs/common.j",
+    "line": 18269
+  },
+  "SetPlayerAbilityAvailable": {
+    "file": "jassdocs/common.j",
+    "line": 18275
+  },
+  "SetPlayerState": {
+    "file": "jassdocs/common.j",
+    "line": 18281
+  },
+  "RemovePlayer": {
+    "file": "jassdocs/common.j",
+    "line": 18286
+  },
+  "CachePlayerHeroData": {
+    "file": "jassdocs/common.j",
+    "line": 18300
+  },
+  "SetFogStateRect": {
+    "file": "jassdocs/common.j",
+    "line": 18323
+  },
+  "SetFogStateRadius": {
+    "file": "jassdocs/common.j",
+    "line": 18347
+  },
+  "SetFogStateRadiusLoc": {
+    "file": "jassdocs/common.j",
+    "line": 18369
+  },
+  "FogMaskEnable": {
+    "file": "jassdocs/common.j",
+    "line": 18385
+  },
+  "IsFogMaskEnabled": {
+    "file": "jassdocs/common.j",
+    "line": 18398
+  },
+  "FogEnable": {
+    "file": "jassdocs/common.j",
+    "line": 18414
+  },
+  "IsFogEnabled": {
+    "file": "jassdocs/common.j",
+    "line": 18427
+  },
+  "CreateFogModifierRect": {
+    "file": "jassdocs/common.j",
+    "line": 18453
+  },
+  "CreateFogModifierRadius": {
+    "file": "jassdocs/common.j",
+    "line": 18482
+  },
+  "CreateFogModifierRadiusLoc": {
+    "file": "jassdocs/common.j",
+    "line": 18512
+  },
+  "DestroyFogModifier": {
+    "file": "jassdocs/common.j",
+    "line": 18519
+  },
+  "FogModifierStart": {
+    "file": "jassdocs/common.j",
+    "line": 18527
+  },
+  "FogModifierStop": {
+    "file": "jassdocs/common.j",
+    "line": 18535
+  },
+  "VersionGet": {
+    "file": "jassdocs/common.j",
+    "line": 18543
+  },
+  "VersionCompatible": {
+    "file": "jassdocs/common.j",
+    "line": 18548
+  },
+  "VersionSupported": {
+    "file": "jassdocs/common.j",
+    "line": 18553
+  },
+  "EndGame": {
+    "file": "jassdocs/common.j",
+    "line": 18559
+  },
+  "ChangeLevel": {
+    "file": "jassdocs/common.j",
+    "line": 18574
+  },
+  "RestartGame": {
+    "file": "jassdocs/common.j",
+    "line": 18579
+  },
+  "ReloadGame": {
+    "file": "jassdocs/common.j",
+    "line": 18584
+  },
+  "SetCampaignMenuRace": {
+    "file": "jassdocs/common.j",
+    "line": 18593
+  },
+  "SetCampaignMenuRaceEx": {
+    "file": "jassdocs/common.j",
+    "line": 18598
+  },
+  "ForceCampaignSelectScreen": {
+    "file": "jassdocs/common.j",
+    "line": 18603
+  },
+  "LoadGame": {
+    "file": "jassdocs/common.j",
+    "line": 18617
+  },
+  "SaveGame": {
+    "file": "jassdocs/common.j",
+    "line": 18622
+  },
+  "RenameSaveDirectory": {
+    "file": "jassdocs/common.j",
+    "line": 18627
+  },
+  "RemoveSaveDirectory": {
+    "file": "jassdocs/common.j",
+    "line": 18632
+  },
+  "CopySaveGame": {
+    "file": "jassdocs/common.j",
+    "line": 18637
+  },
+  "SaveGameExists": {
+    "file": "jassdocs/common.j",
+    "line": 18642
+  },
+  "SetMaxCheckpointSaves": {
+    "file": "jassdocs/common.j",
+    "line": 18647
+  },
+  "SaveGameCheckpoint": {
+    "file": "jassdocs/common.j",
+    "line": 18652
+  },
+  "SyncSelections": {
+    "file": "jassdocs/common.j",
+    "line": 18657
+  },
+  "SetFloatGameState": {
+    "file": "jassdocs/common.j",
+    "line": 18662
+  },
+  "GetFloatGameState": {
+    "file": "jassdocs/common.j",
+    "line": 18667
+  },
+  "SetIntegerGameState": {
+    "file": "jassdocs/common.j",
+    "line": 18672
+  },
+  "GetIntegerGameState": {
+    "file": "jassdocs/common.j",
+    "line": 18677
+  },
+  "SetTutorialCleared": {
+    "file": "jassdocs/common.j",
+    "line": 18686
+  },
+  "SetMissionAvailable": {
+    "file": "jassdocs/common.j",
+    "line": 18691
+  },
+  "SetCampaignAvailable": {
+    "file": "jassdocs/common.j",
+    "line": 18696
+  },
+  "SetOpCinematicAvailable": {
+    "file": "jassdocs/common.j",
+    "line": 18701
+  },
+  "SetEdCinematicAvailable": {
+    "file": "jassdocs/common.j",
+    "line": 18706
+  },
+  "GetDefaultDifficulty": {
+    "file": "jassdocs/common.j",
+    "line": 18711
+  },
+  "SetDefaultDifficulty": {
+    "file": "jassdocs/common.j",
+    "line": 18716
+  },
+  "SetCustomCampaignButtonVisible": {
+    "file": "jassdocs/common.j",
+    "line": 18721
+  },
+  "GetCustomCampaignButtonVisible": {
+    "file": "jassdocs/common.j",
+    "line": 18726
+  },
+  "DoNotSaveReplay": {
+    "file": "jassdocs/common.j",
+    "line": 18731
+  },
+  "DialogCreate": {
+    "file": "jassdocs/common.j",
+    "line": 18757
+  },
+  "DialogDestroy": {
+    "file": "jassdocs/common.j",
+    "line": 18770
+  },
+  "DialogClear": {
+    "file": "jassdocs/common.j",
+    "line": 18782
+  },
+  "DialogSetMessage": {
+    "file": "jassdocs/common.j",
+    "line": 18801
+  },
+  "DialogAddButton": {
+    "file": "jassdocs/common.j",
+    "line": 18852
+  },
+  "DialogAddQuitButton": {
+    "file": "jassdocs/common.j",
+    "line": 18873
+  },
+  "DialogDisplay": {
+    "file": "jassdocs/common.j",
+    "line": 18895
+  },
+  "ReloadGameCachesFromDisk": {
+    "file": "jassdocs/common.j",
+    "line": 18904
+  },
+  "InitGameCache": {
+    "file": "jassdocs/common.j",
+    "line": 18921
+  },
+  "SaveGameCache": {
+    "file": "jassdocs/common.j",
+    "line": 18926
+  },
+  "StoreInteger": {
+    "file": "jassdocs/common.j",
+    "line": 18932
+  },
+  "StoreReal": {
+    "file": "jassdocs/common.j",
+    "line": 18937
+  },
+  "StoreBoolean": {
+    "file": "jassdocs/common.j",
+    "line": 18942
+  },
+  "StoreUnit": {
+    "file": "jassdocs/common.j",
+    "line": 18967
+  },
+  "StoreString": {
+    "file": "jassdocs/common.j",
+    "line": 18972
+  },
+  "SyncStoredInteger": {
+    "file": "jassdocs/common.j",
+    "line": 19017
+  },
+  "SyncStoredReal": {
+    "file": "jassdocs/common.j",
+    "line": 19025
+  },
+  "SyncStoredBoolean": {
+    "file": "jassdocs/common.j",
+    "line": 19033
+  },
+  "SyncStoredUnit": {
+    "file": "jassdocs/common.j",
+    "line": 19038
+  },
+  "SyncStoredString": {
+    "file": "jassdocs/common.j",
+    "line": 19045
+  },
+  "HaveStoredInteger": {
+    "file": "jassdocs/common.j",
+    "line": 19051
+  },
+  "HaveStoredReal": {
+    "file": "jassdocs/common.j",
+    "line": 19056
+  },
+  "HaveStoredBoolean": {
+    "file": "jassdocs/common.j",
+    "line": 19061
+  },
+  "HaveStoredUnit": {
+    "file": "jassdocs/common.j",
+    "line": 19066
+  },
+  "HaveStoredString": {
+    "file": "jassdocs/common.j",
+    "line": 19071
+  },
+  "FlushGameCache": {
+    "file": "jassdocs/common.j",
+    "line": 19077
+  },
+  "FlushStoredMission": {
+    "file": "jassdocs/common.j",
+    "line": 19082
+  },
+  "FlushStoredInteger": {
+    "file": "jassdocs/common.j",
+    "line": 19087
+  },
+  "FlushStoredReal": {
+    "file": "jassdocs/common.j",
+    "line": 19092
+  },
+  "FlushStoredBoolean": {
+    "file": "jassdocs/common.j",
+    "line": 19097
+  },
+  "FlushStoredUnit": {
+    "file": "jassdocs/common.j",
+    "line": 19102
+  },
+  "FlushStoredString": {
+    "file": "jassdocs/common.j",
+    "line": 19107
+  },
+  "GetStoredInteger": {
+    "file": "jassdocs/common.j",
+    "line": 19116
+  },
+  "GetStoredReal": {
+    "file": "jassdocs/common.j",
+    "line": 19123
+  },
+  "GetStoredBoolean": {
+    "file": "jassdocs/common.j",
+    "line": 19130
+  },
+  "GetStoredString": {
+    "file": "jassdocs/common.j",
+    "line": 19137
+  },
+  "RestoreUnit": {
+    "file": "jassdocs/common.j",
+    "line": 19144
+  },
+  "InitHashtable": {
+    "file": "jassdocs/common.j",
+    "line": 19153
+  },
+  "SaveInteger": {
+    "file": "jassdocs/common.j",
+    "line": 19159
+  },
+  "SaveReal": {
+    "file": "jassdocs/common.j",
+    "line": 19164
+  },
+  "SaveBoolean": {
+    "file": "jassdocs/common.j",
+    "line": 19169
+  },
+  "SaveStr": {
+    "file": "jassdocs/common.j",
+    "line": 19174
+  },
+  "SavePlayerHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19179
+  },
+  "SaveWidgetHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19184
+  },
+  "SaveDestructableHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19189
+  },
+  "SaveItemHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19194
+  },
+  "SaveUnitHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19199
+  },
+  "SaveAbilityHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19204
+  },
+  "SaveTimerHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19209
+  },
+  "SaveTriggerHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19214
+  },
+  "SaveTriggerConditionHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19219
+  },
+  "SaveTriggerActionHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19224
+  },
+  "SaveTriggerEventHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19229
+  },
+  "SaveForceHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19234
+  },
+  "SaveGroupHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19239
+  },
+  "SaveLocationHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19244
+  },
+  "SaveRectHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19249
+  },
+  "SaveBooleanExprHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19254
+  },
+  "SaveSoundHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19259
+  },
+  "SaveEffectHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19264
+  },
+  "SaveUnitPoolHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19269
+  },
+  "SaveItemPoolHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19274
+  },
+  "SaveQuestHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19279
+  },
+  "SaveQuestItemHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19284
+  },
+  "SaveDefeatConditionHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19289
+  },
+  "SaveTimerDialogHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19294
+  },
+  "SaveLeaderboardHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19299
+  },
+  "SaveMultiboardHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19304
+  },
+  "SaveMultiboardItemHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19309
+  },
+  "SaveTrackableHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19314
+  },
+  "SaveDialogHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19319
+  },
+  "SaveButtonHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19324
+  },
+  "SaveTextTagHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19329
+  },
+  "SaveLightningHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19334
+  },
+  "SaveImageHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19339
+  },
+  "SaveUbersplatHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19344
+  },
+  "SaveRegionHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19349
+  },
+  "SaveFogStateHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19354
+  },
+  "SaveFogModifierHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19359
+  },
+  "SaveAgentHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19364
+  },
+  "SaveHashtableHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19369
+  },
+  "SaveFrameHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19374
+  },
+  "LoadInteger": {
+    "file": "jassdocs/common.j",
+    "line": 19381
+  },
+  "LoadReal": {
+    "file": "jassdocs/common.j",
+    "line": 19386
+  },
+  "LoadBoolean": {
+    "file": "jassdocs/common.j",
+    "line": 19391
+  },
+  "LoadStr": {
+    "file": "jassdocs/common.j",
+    "line": 19396
+  },
+  "LoadPlayerHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19401
+  },
+  "LoadWidgetHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19406
+  },
+  "LoadDestructableHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19411
+  },
+  "LoadItemHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19416
+  },
+  "LoadUnitHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19421
+  },
+  "LoadAbilityHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19426
+  },
+  "LoadTimerHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19431
+  },
+  "LoadTriggerHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19436
+  },
+  "LoadTriggerConditionHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19441
+  },
+  "LoadTriggerActionHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19446
+  },
+  "LoadTriggerEventHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19451
+  },
+  "LoadForceHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19456
+  },
+  "LoadGroupHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19461
+  },
+  "LoadLocationHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19466
+  },
+  "LoadRectHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19471
+  },
+  "LoadBooleanExprHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19476
+  },
+  "LoadSoundHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19481
+  },
+  "LoadEffectHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19486
+  },
+  "LoadUnitPoolHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19491
+  },
+  "LoadItemPoolHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19496
+  },
+  "LoadQuestHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19501
+  },
+  "LoadQuestItemHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19506
+  },
+  "LoadDefeatConditionHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19511
+  },
+  "LoadTimerDialogHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19516
+  },
+  "LoadLeaderboardHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19521
+  },
+  "LoadMultiboardHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19526
+  },
+  "LoadMultiboardItemHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19531
+  },
+  "LoadTrackableHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19536
+  },
+  "LoadDialogHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19541
+  },
+  "LoadButtonHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19546
+  },
+  "LoadTextTagHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19551
+  },
+  "LoadLightningHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19556
+  },
+  "LoadImageHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19561
+  },
+  "LoadUbersplatHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19566
+  },
+  "LoadRegionHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19571
+  },
+  "LoadFogStateHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19576
+  },
+  "LoadFogModifierHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19581
+  },
+  "LoadHashtableHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19586
+  },
+  "LoadFrameHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19591
+  },
+  "HaveSavedInteger": {
+    "file": "jassdocs/common.j",
+    "line": 19597
+  },
+  "HaveSavedReal": {
+    "file": "jassdocs/common.j",
+    "line": 19602
+  },
+  "HaveSavedBoolean": {
+    "file": "jassdocs/common.j",
+    "line": 19607
+  },
+  "HaveSavedString": {
+    "file": "jassdocs/common.j",
+    "line": 19612
+  },
+  "HaveSavedHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19617
+  },
+  "RemoveSavedInteger": {
+    "file": "jassdocs/common.j",
+    "line": 19623
+  },
+  "RemoveSavedReal": {
+    "file": "jassdocs/common.j",
+    "line": 19628
+  },
+  "RemoveSavedBoolean": {
+    "file": "jassdocs/common.j",
+    "line": 19633
+  },
+  "RemoveSavedString": {
+    "file": "jassdocs/common.j",
+    "line": 19638
+  },
+  "RemoveSavedHandle": {
+    "file": "jassdocs/common.j",
+    "line": 19643
+  },
+  "FlushParentHashtable": {
+    "file": "jassdocs/common.j",
+    "line": 19649
+  },
+  "FlushChildHashtable": {
+    "file": "jassdocs/common.j",
+    "line": 19654
+  },
+  "GetRandomInt": {
+    "file": "jassdocs/common.j",
+    "line": 19684
+  },
+  "GetRandomReal": {
+    "file": "jassdocs/common.j",
+    "line": 19732
+  },
+  "CreateUnitPool": {
+    "file": "jassdocs/common.j",
+    "line": 19738
+  },
+  "DestroyUnitPool": {
+    "file": "jassdocs/common.j",
+    "line": 19743
+  },
+  "UnitPoolAddUnitType": {
+    "file": "jassdocs/common.j",
+    "line": 19748
+  },
+  "UnitPoolRemoveUnitType": {
+    "file": "jassdocs/common.j",
+    "line": 19753
+  },
+  "PlaceRandomUnit": {
+    "file": "jassdocs/common.j",
+    "line": 19758
+  },
+  "CreateItemPool": {
+    "file": "jassdocs/common.j",
+    "line": 19770
+  },
+  "DestroyItemPool": {
+    "file": "jassdocs/common.j",
+    "line": 19775
+  },
+  "ItemPoolAddItemType": {
+    "file": "jassdocs/common.j",
+    "line": 19790
+  },
+  "ItemPoolRemoveItemType": {
+    "file": "jassdocs/common.j",
+    "line": 19795
+  },
+  "PlaceRandomItem": {
+    "file": "jassdocs/common.j",
+    "line": 19808
+  },
+  "ChooseRandomCreep": {
+    "file": "jassdocs/common.j",
+    "line": 19822
+  },
+  "ChooseRandomNPBuilding": {
+    "file": "jassdocs/common.j",
+    "line": 19832
+  },
+  "ChooseRandomItem": {
+    "file": "jassdocs/common.j",
+    "line": 19845
+  },
+  "ChooseRandomItemEx": {
+    "file": "jassdocs/common.j",
+    "line": 19860
+  },
+  "SetRandomSeed": {
+    "file": "jassdocs/common.j",
+    "line": 19884
+  },
+  "SetTerrainFog": {
+    "file": "jassdocs/common.j",
+    "line": 19894
+  },
+  "ResetTerrainFog": {
+    "file": "jassdocs/common.j",
+    "line": 19899
+  },
+  "SetUnitFog": {
+    "file": "jassdocs/common.j",
+    "line": 19907
+  },
+  "SetTerrainFogEx": {
+    "file": "jassdocs/common.j",
+    "line": 19912
+  },
+  "DisplayTextToPlayer": {
+    "file": "jassdocs/common.j",
+    "line": 19940
+  },
+  "DisplayTimedTextToPlayer": {
+    "file": "jassdocs/common.j",
+    "line": 19962
+  },
+  "DisplayTimedTextFromPlayer": {
+    "file": "jassdocs/common.j",
+    "line": 19993
+  },
+  "ClearTextMessages": {
+    "file": "jassdocs/common.j",
+    "line": 20002
+  },
+  "SetDayNightModels": {
+    "file": "jassdocs/common.j",
+    "line": 20007
+  },
+  "SetPortraitLight": {
+    "file": "jassdocs/common.j",
+    "line": 20012
+  },
+  "SetSkyModel": {
+    "file": "jassdocs/common.j",
+    "line": 20017
+  },
+  "EnableUserControl": {
+    "file": "jassdocs/common.j",
+    "line": 20034
+  },
+  "EnableUserUI": {
+    "file": "jassdocs/common.j",
+    "line": 20044
+  },
+  "SuspendTimeOfDay": {
+    "file": "jassdocs/common.j",
+    "line": 20053
+  },
+  "SetTimeOfDayScale": {
+    "file": "jassdocs/common.j",
+    "line": 20067
+  },
+  "GetTimeOfDayScale": {
+    "file": "jassdocs/common.j",
+    "line": 20075
+  },
+  "ShowInterface": {
+    "file": "jassdocs/common.j",
+    "line": 20082
+  },
+  "PauseGame": {
+    "file": "jassdocs/common.j",
+    "line": 20087
+  },
+  "UnitAddIndicator": {
+    "file": "jassdocs/common.j",
+    "line": 20094
+  },
+  "AddIndicator": {
+    "file": "jassdocs/common.j",
+    "line": 20123
+  },
+  "PingMinimap": {
+    "file": "jassdocs/common.j",
+    "line": 20147
+  },
+  "PingMinimapEx": {
+    "file": "jassdocs/common.j",
+    "line": 20183
+  },
+  "CreateMinimapIconOnUnit": {
+    "file": "jassdocs/common.j",
+    "line": 20188
+  },
+  "CreateMinimapIconAtLoc": {
+    "file": "jassdocs/common.j",
+    "line": 20193
+  },
+  "CreateMinimapIcon": {
+    "file": "jassdocs/common.j",
+    "line": 20198
+  },
+  "SkinManagerGetLocalPath": {
+    "file": "jassdocs/common.j",
+    "line": 20203
+  },
+  "DestroyMinimapIcon": {
+    "file": "jassdocs/common.j",
+    "line": 20208
+  },
+  "SetMinimapIconVisible": {
+    "file": "jassdocs/common.j",
+    "line": 20213
+  },
+  "SetMinimapIconOrphanDestroy": {
+    "file": "jassdocs/common.j",
+    "line": 20218
+  },
+  "EnableOcclusion": {
+    "file": "jassdocs/common.j",
+    "line": 20223
+  },
+  "SetIntroShotText": {
+    "file": "jassdocs/common.j",
+    "line": 20228
+  },
+  "SetIntroShotModel": {
+    "file": "jassdocs/common.j",
+    "line": 20233
+  },
+  "EnableWorldFogBoundary": {
+    "file": "jassdocs/common.j",
+    "line": 20238
+  },
+  "PlayModelCinematic": {
+    "file": "jassdocs/common.j",
+    "line": 20243
+  },
+  "PlayCinematic": {
+    "file": "jassdocs/common.j",
+    "line": 20248
+  },
+  "ForceUIKey": {
+    "file": "jassdocs/common.j",
+    "line": 20259
+  },
+  "ForceUICancel": {
+    "file": "jassdocs/common.j",
+    "line": 20276
+  },
+  "DisplayLoadDialog": {
+    "file": "jassdocs/common.j",
+    "line": 20285
+  },
+  "SetAltMinimapIcon": {
+    "file": "jassdocs/common.j",
+    "line": 20296
+  },
+  "DisableRestartMission": {
+    "file": "jassdocs/common.j",
+    "line": 20308
+  },
+  "CreateTextTag": {
+    "file": "jassdocs/common.j",
+    "line": 20328
+  },
+  "DestroyTextTag": {
+    "file": "jassdocs/common.j",
+    "line": 20339
+  },
+  "SetTextTagText": {
+    "file": "jassdocs/common.j",
+    "line": 20379
+  },
+  "SetTextTagPos": {
+    "file": "jassdocs/common.j",
+    "line": 20397
+  },
+  "SetTextTagPosUnit": {
+    "file": "jassdocs/common.j",
+    "line": 20414
+  },
+  "SetTextTagColor": {
+    "file": "jassdocs/common.j",
+    "line": 20435
+  },
+  "SetTextTagVelocity": {
+    "file": "jassdocs/common.j",
+    "line": 20454
+  },
+  "SetTextTagVisibility": {
+    "file": "jassdocs/common.j",
+    "line": 20465
+  },
+  "SetTextTagSuspended": {
+    "file": "jassdocs/common.j",
+    "line": 20481
+  },
+  "SetTextTagPermanent": {
+    "file": "jassdocs/common.j",
+    "line": 20500
+  },
+  "SetTextTagAge": {
+    "file": "jassdocs/common.j",
+    "line": 20517
+  },
+  "SetTextTagLifespan": {
+    "file": "jassdocs/common.j",
+    "line": 20534
+  },
+  "SetTextTagFadepoint": {
+    "file": "jassdocs/common.j",
+    "line": 20554
+  },
+  "SetReservedLocalHeroButtons": {
+    "file": "jassdocs/common.j",
+    "line": 20560
+  },
+  "GetAllyColorFilterState": {
+    "file": "jassdocs/common.j",
+    "line": 20587
+  },
+  "SetAllyColorFilterState": {
+    "file": "jassdocs/common.j",
+    "line": 20617
+  },
+  "GetCreepCampFilterState": {
+    "file": "jassdocs/common.j",
+    "line": 20631
+  },
+  "SetCreepCampFilterState": {
+    "file": "jassdocs/common.j",
+    "line": 20642
+  },
+  "EnableMinimapFilterButtons": {
+    "file": "jassdocs/common.j",
+    "line": 20664
+  },
+  "EnableDragSelect": {
+    "file": "jassdocs/common.j",
+    "line": 20689
+  },
+  "EnablePreSelect": {
+    "file": "jassdocs/common.j",
+    "line": 20704
+  },
+  "EnableSelect": {
+    "file": "jassdocs/common.j",
+    "line": 20728
+  },
+  "CreateTrackable": {
+    "file": "jassdocs/common.j",
+    "line": 20772
+  },
+  "CreateQuest": {
+    "file": "jassdocs/common.j",
+    "line": 20793
+  },
+  "DestroyQuest": {
+    "file": "jassdocs/common.j",
+    "line": 20811
+  },
+  "QuestSetTitle": {
+    "file": "jassdocs/common.j",
+    "line": 20826
+  },
+  "QuestSetDescription": {
+    "file": "jassdocs/common.j",
+    "line": 20843
+  },
+  "QuestSetIconPath": {
+    "file": "jassdocs/common.j",
+    "line": 20863
+  },
+  "QuestSetRequired": {
+    "file": "jassdocs/common.j",
+    "line": 20880
+  },
+  "QuestSetCompleted": {
+    "file": "jassdocs/common.j",
+    "line": 20900
+  },
+  "QuestSetDiscovered": {
+    "file": "jassdocs/common.j",
+    "line": 20925
+  },
+  "QuestSetFailed": {
+    "file": "jassdocs/common.j",
+    "line": 20941
+  },
+  "QuestSetEnabled": {
+    "file": "jassdocs/common.j",
+    "line": 20965
+  },
+  "IsQuestRequired": {
+    "file": "jassdocs/common.j",
+    "line": 20975
+  },
+  "IsQuestCompleted": {
+    "file": "jassdocs/common.j",
+    "line": 20984
+  },
+  "IsQuestDiscovered": {
+    "file": "jassdocs/common.j",
+    "line": 20993
+  },
+  "IsQuestFailed": {
+    "file": "jassdocs/common.j",
+    "line": 21002
+  },
+  "IsQuestEnabled": {
+    "file": "jassdocs/common.j",
+    "line": 21011
+  },
+  "QuestCreateItem": {
+    "file": "jassdocs/common.j",
+    "line": 21035
+  },
+  "QuestItemSetDescription": {
+    "file": "jassdocs/common.j",
+    "line": 21053
+  },
+  "QuestItemSetCompleted": {
+    "file": "jassdocs/common.j",
+    "line": 21069
+  },
+  "IsQuestItemCompleted": {
+    "file": "jassdocs/common.j",
+    "line": 21079
+  },
+  "CreateDefeatCondition": {
+    "file": "jassdocs/common.j",
+    "line": 21103
+  },
+  "DestroyDefeatCondition": {
+    "file": "jassdocs/common.j",
+    "line": 21115
+  },
+  "DefeatConditionSetDescription": {
+    "file": "jassdocs/common.j",
+    "line": 21132
+  },
+  "FlashQuestDialogButton": {
+    "file": "jassdocs/common.j",
+    "line": 21145
+  },
+  "ForceQuestDialogUpdate": {
+    "file": "jassdocs/common.j",
+    "line": 21158
+  },
+  "CreateTimerDialog": {
+    "file": "jassdocs/common.j",
+    "line": 21182
+  },
+  "DestroyTimerDialog": {
+    "file": "jassdocs/common.j",
+    "line": 21193
+  },
+  "TimerDialogSetTitle": {
+    "file": "jassdocs/common.j",
+    "line": 21210
+  },
+  "TimerDialogSetTitleColor": {
+    "file": "jassdocs/common.j",
+    "line": 21230
+  },
+  "TimerDialogSetTimeColor": {
+    "file": "jassdocs/common.j",
+    "line": 21250
+  },
+  "TimerDialogSetSpeed": {
+    "file": "jassdocs/common.j",
+    "line": 21274
+  },
+  "TimerDialogDisplay": {
+    "file": "jassdocs/common.j",
+    "line": 21324
+  },
+  "IsTimerDialogDisplayed": {
+    "file": "jassdocs/common.j",
+    "line": 21335
+  },
+  "TimerDialogSetRealTimeRemaining": {
+    "file": "jassdocs/common.j",
+    "line": 21356
+  },
+  "CreateLeaderboard": {
+    "file": "jassdocs/common.j",
+    "line": 21371
+  },
+  "DestroyLeaderboard": {
+    "file": "jassdocs/common.j",
+    "line": 21376
+  },
+  "LeaderboardDisplay": {
+    "file": "jassdocs/common.j",
+    "line": 21382
+  },
+  "IsLeaderboardDisplayed": {
+    "file": "jassdocs/common.j",
+    "line": 21387
+  },
+  "LeaderboardGetItemCount": {
+    "file": "jassdocs/common.j",
+    "line": 21393
+  },
+  "LeaderboardSetSizeByItemCount": {
+    "file": "jassdocs/common.j",
+    "line": 21399
+  },
+  "LeaderboardAddItem": {
+    "file": "jassdocs/common.j",
+    "line": 21404
+  },
+  "LeaderboardRemoveItem": {
+    "file": "jassdocs/common.j",
+    "line": 21409
+  },
+  "LeaderboardRemovePlayerItem": {
+    "file": "jassdocs/common.j",
+    "line": 21414
+  },
+  "LeaderboardClear": {
+    "file": "jassdocs/common.j",
+    "line": 21419
+  },
+  "LeaderboardSortItemsByValue": {
+    "file": "jassdocs/common.j",
+    "line": 21425
+  },
+  "LeaderboardSortItemsByPlayer": {
+    "file": "jassdocs/common.j",
+    "line": 21430
+  },
+  "LeaderboardSortItemsByLabel": {
+    "file": "jassdocs/common.j",
+    "line": 21435
+  },
+  "LeaderboardHasPlayerItem": {
+    "file": "jassdocs/common.j",
+    "line": 21441
+  },
+  "LeaderboardGetPlayerIndex": {
+    "file": "jassdocs/common.j",
+    "line": 21446
+  },
+  "LeaderboardSetLabel": {
+    "file": "jassdocs/common.j",
+    "line": 21451
+  },
+  "LeaderboardGetLabelText": {
+    "file": "jassdocs/common.j",
+    "line": 21456
+  },
+  "PlayerSetLeaderboard": {
+    "file": "jassdocs/common.j",
+    "line": 21462
+  },
+  "PlayerGetLeaderboard": {
+    "file": "jassdocs/common.j",
+    "line": 21467
+  },
+  "LeaderboardSetLabelColor": {
+    "file": "jassdocs/common.j",
+    "line": 21473
+  },
+  "LeaderboardSetValueColor": {
+    "file": "jassdocs/common.j",
+    "line": 21478
+  },
+  "LeaderboardSetStyle": {
+    "file": "jassdocs/common.j",
+    "line": 21483
+  },
+  "LeaderboardSetItemValue": {
+    "file": "jassdocs/common.j",
+    "line": 21489
+  },
+  "LeaderboardSetItemLabel": {
+    "file": "jassdocs/common.j",
+    "line": 21494
+  },
+  "LeaderboardSetItemStyle": {
+    "file": "jassdocs/common.j",
+    "line": 21499
+  },
+  "LeaderboardSetItemLabelColor": {
+    "file": "jassdocs/common.j",
+    "line": 21504
+  },
+  "LeaderboardSetItemValueColor": {
+    "file": "jassdocs/common.j",
+    "line": 21509
+  },
+  "CreateMultiboard": {
+    "file": "jassdocs/common.j",
+    "line": 21541
+  },
+  "DestroyMultiboard": {
+    "file": "jassdocs/common.j",
+    "line": 21560
+  },
+  "MultiboardDisplay": {
+    "file": "jassdocs/common.j",
+    "line": 21583
+  },
+  "IsMultiboardDisplayed": {
+    "file": "jassdocs/common.j",
+    "line": 21594
+  },
+  "MultiboardMinimize": {
+    "file": "jassdocs/common.j",
+    "line": 21609
+  },
+  "IsMultiboardMinimized": {
+    "file": "jassdocs/common.j",
+    "line": 21622
+  },
+  "MultiboardClear": {
+    "file": "jassdocs/common.j",
+    "line": 21639
+  },
+  "MultiboardSetTitleText": {
+    "file": "jassdocs/common.j",
+    "line": 21656
+  },
+  "MultiboardGetTitleText": {
+    "file": "jassdocs/common.j",
+    "line": 21665
+  },
+  "MultiboardSetTitleTextColor": {
+    "file": "jassdocs/common.j",
+    "line": 21690
+  },
+  "MultiboardGetRowCount": {
+    "file": "jassdocs/common.j",
+    "line": 21702
+  },
+  "MultiboardGetColumnCount": {
+    "file": "jassdocs/common.j",
+    "line": 21713
+  },
+  "MultiboardSetColumnCount": {
+    "file": "jassdocs/common.j",
+    "line": 21725
+  },
+  "MultiboardSetRowCount": {
+    "file": "jassdocs/common.j",
+    "line": 21740
+  },
+  "MultiboardSetItemsStyle": {
+    "file": "jassdocs/common.j",
+    "line": 21753
+  },
+  "MultiboardSetItemsValue": {
+    "file": "jassdocs/common.j",
+    "line": 21764
+  },
+  "MultiboardSetItemsValueColor": {
+    "file": "jassdocs/common.j",
+    "line": 21788
+  },
+  "MultiboardSetItemsWidth": {
+    "file": "jassdocs/common.j",
+    "line": 21802
+  },
+  "MultiboardSetItemsIcon": {
+    "file": "jassdocs/common.j",
+    "line": 21815
+  },
+  "MultiboardGetItem": {
+    "file": "jassdocs/common.j",
+    "line": 21837
+  },
+  "MultiboardReleaseItem": {
+    "file": "jassdocs/common.j",
+    "line": 21847
+  },
+  "MultiboardSetItemStyle": {
+    "file": "jassdocs/common.j",
+    "line": 21866
+  },
+  "MultiboardSetItemValue": {
+    "file": "jassdocs/common.j",
+    "line": 21883
+  },
+  "MultiboardSetItemValueColor": {
+    "file": "jassdocs/common.j",
+    "line": 21905
+  },
+  "MultiboardSetItemWidth": {
+    "file": "jassdocs/common.j",
+    "line": 21948
+  },
+  "MultiboardSetItemIcon": {
+    "file": "jassdocs/common.j",
+    "line": 21963
+  },
+  "MultiboardSuppressDisplay": {
+    "file": "jassdocs/common.j",
+    "line": 21981
+  },
+  "SetCameraPosition": {
+    "file": "jassdocs/common.j",
+    "line": 21989
+  },
+  "SetCameraQuickPosition": {
+    "file": "jassdocs/common.j",
+    "line": 21994
+  },
+  "SetCameraBounds": {
+    "file": "jassdocs/common.j",
+    "line": 21999
+  },
+  "StopCamera": {
+    "file": "jassdocs/common.j",
+    "line": 22004
+  },
+  "ResetToGameCamera": {
+    "file": "jassdocs/common.j",
+    "line": 22009
+  },
+  "PanCameraTo": {
+    "file": "jassdocs/common.j",
+    "line": 22014
+  },
+  "PanCameraToTimed": {
+    "file": "jassdocs/common.j",
+    "line": 22019
+  },
+  "PanCameraToWithZ": {
+    "file": "jassdocs/common.j",
+    "line": 22024
+  },
+  "PanCameraToTimedWithZ": {
+    "file": "jassdocs/common.j",
+    "line": 22029
+  },
+  "SetCinematicCamera": {
+    "file": "jassdocs/common.j",
+    "line": 22034
+  },
+  "SetCameraRotateMode": {
+    "file": "jassdocs/common.j",
+    "line": 22039
+  },
+  "SetCameraField": {
+    "file": "jassdocs/common.j",
+    "line": 22044
+  },
+  "AdjustCameraField": {
+    "file": "jassdocs/common.j",
+    "line": 22051
+  },
+  "SetCameraTargetController": {
+    "file": "jassdocs/common.j",
+    "line": 22056
+  },
+  "SetCameraOrientController": {
+    "file": "jassdocs/common.j",
+    "line": 22061
+  },
+  "CreateCameraSetup": {
+    "file": "jassdocs/common.j",
+    "line": 22080
+  },
+  "CameraSetupSetField": {
+    "file": "jassdocs/common.j",
+    "line": 22096
+  },
+  "CameraSetupGetField": {
+    "file": "jassdocs/common.j",
+    "line": 22110
+  },
+  "CameraSetupSetDestPosition": {
+    "file": "jassdocs/common.j",
+    "line": 22126
+  },
+  "CameraSetupGetDestPositionLoc": {
+    "file": "jassdocs/common.j",
+    "line": 22135
+  },
+  "CameraSetupGetDestPositionX": {
+    "file": "jassdocs/common.j",
+    "line": 22144
+  },
+  "CameraSetupGetDestPositionY": {
+    "file": "jassdocs/common.j",
+    "line": 22153
+  },
+  "CameraSetupApply": {
+    "file": "jassdocs/common.j",
+    "line": 22168
+  },
+  "CameraSetupApplyWithZ": {
+    "file": "jassdocs/common.j",
+    "line": 22184
+  },
+  "CameraSetupApplyForceDuration": {
+    "file": "jassdocs/common.j",
+    "line": 22201
+  },
+  "CameraSetupApplyForceDurationWithZ": {
+    "file": "jassdocs/common.j",
+    "line": 22217
+  },
+  "BlzCameraSetupSetLabel": {
+    "file": "jassdocs/common.j",
+    "line": 22222
+  },
+  "BlzCameraSetupGetLabel": {
+    "file": "jassdocs/common.j",
+    "line": 22227
+  },
+  "CameraSetTargetNoise": {
+    "file": "jassdocs/common.j",
+    "line": 22241
+  },
+  "CameraSetSourceNoise": {
+    "file": "jassdocs/common.j",
+    "line": 22255
+  },
+  "CameraSetTargetNoiseEx": {
+    "file": "jassdocs/common.j",
+    "line": 22274
+  },
+  "CameraSetSourceNoiseEx": {
+    "file": "jassdocs/common.j",
+    "line": 22287
+  },
+  "CameraSetSmoothingFactor": {
+    "file": "jassdocs/common.j",
+    "line": 22297
+  },
+  "CameraSetFocalDistance": {
+    "file": "jassdocs/common.j",
+    "line": 22307
+  },
+  "CameraSetDepthOfFieldScale": {
+    "file": "jassdocs/common.j",
+    "line": 22316
+  },
+  "SetCineFilterTexture": {
+    "file": "jassdocs/common.j",
+    "line": 22322
+  },
+  "SetCineFilterBlendMode": {
+    "file": "jassdocs/common.j",
+    "line": 22327
+  },
+  "SetCineFilterTexMapFlags": {
+    "file": "jassdocs/common.j",
+    "line": 22332
+  },
+  "SetCineFilterStartUV": {
+    "file": "jassdocs/common.j",
+    "line": 22337
+  },
+  "SetCineFilterEndUV": {
+    "file": "jassdocs/common.j",
+    "line": 22342
+  },
+  "SetCineFilterStartColor": {
+    "file": "jassdocs/common.j",
+    "line": 22347
+  },
+  "SetCineFilterEndColor": {
+    "file": "jassdocs/common.j",
+    "line": 22352
+  },
+  "SetCineFilterDuration": {
+    "file": "jassdocs/common.j",
+    "line": 22357
+  },
+  "DisplayCineFilter": {
+    "file": "jassdocs/common.j",
+    "line": 22362
+  },
+  "IsCineFilterDisplayed": {
+    "file": "jassdocs/common.j",
+    "line": 22367
+  },
+  "SetCinematicScene": {
+    "file": "jassdocs/common.j",
+    "line": 22373
+  },
+  "EndCinematicScene": {
+    "file": "jassdocs/common.j",
+    "line": 22378
+  },
+  "ForceCinematicSubtitles": {
+    "file": "jassdocs/common.j",
+    "line": 22383
+  },
+  "SetCinematicAudio": {
+    "file": "jassdocs/common.j",
+    "line": 22388
+  },
+  "GetCameraMargin": {
+    "file": "jassdocs/common.j",
+    "line": 22394
+  },
+  "GetCameraBoundMinX": {
+    "file": "jassdocs/common.j",
+    "line": 22405
+  },
+  "GetCameraBoundMinY": {
+    "file": "jassdocs/common.j",
+    "line": 22414
+  },
+  "GetCameraBoundMaxX": {
+    "file": "jassdocs/common.j",
+    "line": 22423
+  },
+  "GetCameraBoundMaxY": {
+    "file": "jassdocs/common.j",
+    "line": 22432
+  },
+  "GetCameraField": {
+    "file": "jassdocs/common.j",
+    "line": 22441
+  },
+  "GetCameraTargetPositionX": {
+    "file": "jassdocs/common.j",
+    "line": 22450
+  },
+  "GetCameraTargetPositionY": {
+    "file": "jassdocs/common.j",
+    "line": 22459
+  },
+  "GetCameraTargetPositionZ": {
+    "file": "jassdocs/common.j",
+    "line": 22468
+  },
+  "GetCameraTargetPositionLoc": {
+    "file": "jassdocs/common.j",
+    "line": 22477
+  },
+  "GetCameraEyePositionX": {
+    "file": "jassdocs/common.j",
+    "line": 22486
+  },
+  "GetCameraEyePositionY": {
+    "file": "jassdocs/common.j",
+    "line": 22495
+  },
+  "GetCameraEyePositionZ": {
+    "file": "jassdocs/common.j",
+    "line": 22504
+  },
+  "GetCameraEyePositionLoc": {
+    "file": "jassdocs/common.j",
+    "line": 22513
+  },
+  "NewSoundEnvironment": {
+    "file": "jassdocs/common.j",
+    "line": 22522
+  },
+  "CreateSound": {
+    "file": "jassdocs/common.j",
+    "line": 22567
+  },
+  "CreateSoundFilenameWithLabel": {
+    "file": "jassdocs/common.j",
+    "line": 22609
+  },
+  "CreateSoundFromLabel": {
+    "file": "jassdocs/common.j",
+    "line": 22614
+  },
+  "CreateMIDISound": {
+    "file": "jassdocs/common.j",
+    "line": 22619
+  },
+  "SetSoundParamsFromLabel": {
+    "file": "jassdocs/common.j",
+    "line": 22640
+  },
+  "SetSoundDistanceCutoff": {
+    "file": "jassdocs/common.j",
+    "line": 22645
+  },
+  "SetSoundChannel": {
+    "file": "jassdocs/common.j",
+    "line": 22650
+  },
+  "SetSoundVolume": {
+    "file": "jassdocs/common.j",
+    "line": 22661
+  },
+  "SetSoundPitch": {
+    "file": "jassdocs/common.j",
+    "line": 22673
+  },
+  "SetSoundPlayPosition": {
+    "file": "jassdocs/common.j",
+    "line": 22682
+  },
+  "SetSoundDistances": {
+    "file": "jassdocs/common.j",
+    "line": 22691
+  },
+  "SetSoundConeAngles": {
+    "file": "jassdocs/common.j",
+    "line": 22698
+  },
+  "SetSoundConeOrientation": {
+    "file": "jassdocs/common.j",
+    "line": 22705
+  },
+  "SetSoundPosition": {
+    "file": "jassdocs/common.j",
+    "line": 22712
+  },
+  "SetSoundVelocity": {
+    "file": "jassdocs/common.j",
+    "line": 22719
+  },
+  "AttachSoundToUnit": {
+    "file": "jassdocs/common.j",
+    "line": 22734
+  },
+  "StartSound": {
+    "file": "jassdocs/common.j",
+    "line": 22750
+  },
+  "StartSoundEx": {
+    "file": "jassdocs/common.j",
+    "line": 22764
+  },
+  "StopSound": {
+    "file": "jassdocs/common.j",
+    "line": 22777
+  },
+  "KillSoundWhenDone": {
+    "file": "jassdocs/common.j",
+    "line": 22784
+  },
+  "SetMapMusic": {
+    "file": "jassdocs/common.j",
+    "line": 22795
+  },
+  "ClearMapMusic": {
+    "file": "jassdocs/common.j",
+    "line": 22802
+  },
+  "PlayMusic": {
+    "file": "jassdocs/common.j",
+    "line": 22823
+  },
+  "PlayMusicEx": {
+    "file": "jassdocs/common.j",
+    "line": 22845
+  },
+  "StopMusic": {
+    "file": "jassdocs/common.j",
+    "line": 22852
+  },
+  "ResumeMusic": {
+    "file": "jassdocs/common.j",
+    "line": 22859
+  },
+  "PlayThematicMusic": {
+    "file": "jassdocs/common.j",
+    "line": 22873
+  },
+  "PlayThematicMusicEx": {
+    "file": "jassdocs/common.j",
+    "line": 22888
+  },
+  "EndThematicMusic": {
+    "file": "jassdocs/common.j",
+    "line": 22895
+  },
+  "SetMusicVolume": {
+    "file": "jassdocs/common.j",
+    "line": 22905
+  },
+  "SetMusicPlayPosition": {
+    "file": "jassdocs/common.j",
+    "line": 22910
+  },
+  "SetThematicMusicVolume": {
+    "file": "jassdocs/common.j",
+    "line": 22915
+  },
+  "SetThematicMusicPlayPosition": {
+    "file": "jassdocs/common.j",
+    "line": 22920
+  },
+  "SetSoundDuration": {
+    "file": "jassdocs/common.j",
+    "line": 22927
+  },
+  "GetSoundDuration": {
+    "file": "jassdocs/common.j",
+    "line": 22940
+  },
+  "GetSoundFileDuration": {
+    "file": "jassdocs/common.j",
+    "line": 22953
+  },
+  "VolumeGroupSetVolume": {
+    "file": "jassdocs/common.j",
+    "line": 22959
+  },
+  "VolumeGroupReset": {
+    "file": "jassdocs/common.j",
+    "line": 22964
+  },
+  "GetSoundIsPlaying": {
+    "file": "jassdocs/common.j",
+    "line": 22974
+  },
+  "GetSoundIsLoading": {
+    "file": "jassdocs/common.j",
+    "line": 22979
+  },
+  "RegisterStackedSound": {
+    "file": "jassdocs/common.j",
+    "line": 22985
+  },
+  "UnregisterStackedSound": {
+    "file": "jassdocs/common.j",
+    "line": 22990
+  },
+  "SetSoundFacialAnimationLabel": {
+    "file": "jassdocs/common.j",
+    "line": 22996
+  },
+  "SetSoundFacialAnimationGroupLabel": {
+    "file": "jassdocs/common.j",
+    "line": 23001
+  },
+  "SetSoundFacialAnimationSetFilepath": {
+    "file": "jassdocs/common.j",
+    "line": 23006
+  },
+  "SetDialogueSpeakerNameKey": {
+    "file": "jassdocs/common.j",
+    "line": 23013
+  },
+  "GetDialogueSpeakerNameKey": {
+    "file": "jassdocs/common.j",
+    "line": 23018
+  },
+  "SetDialogueTextKey": {
+    "file": "jassdocs/common.j",
+    "line": 23023
+  },
+  "GetDialogueTextKey": {
+    "file": "jassdocs/common.j",
+    "line": 23028
+  },
+  "AddWeatherEffect": {
+    "file": "jassdocs/common.j",
+    "line": 23065
+  },
+  "RemoveWeatherEffect": {
+    "file": "jassdocs/common.j",
+    "line": 23074
+  },
+  "EnableWeatherEffect": {
+    "file": "jassdocs/common.j",
+    "line": 23087
+  },
+  "TerrainDeformCrater": {
+    "file": "jassdocs/common.j",
+    "line": 23116
+  },
+  "TerrainDeformRipple": {
+    "file": "jassdocs/common.j",
+    "line": 23125
+  },
+  "TerrainDeformWave": {
+    "file": "jassdocs/common.j",
+    "line": 23132
+  },
+  "TerrainDeformRandom": {
+    "file": "jassdocs/common.j",
+    "line": 23141
+  },
+  "TerrainDeformStop": {
+    "file": "jassdocs/common.j",
+    "line": 23146
+  },
+  "TerrainDeformStopAll": {
+    "file": "jassdocs/common.j",
+    "line": 23151
+  },
+  "AddSpecialEffect": {
+    "file": "jassdocs/common.j",
+    "line": 23168
+  },
+  "AddSpecialEffectLoc": {
+    "file": "jassdocs/common.j",
+    "line": 23182
+  },
+  "AddSpecialEffectTarget": {
+    "file": "jassdocs/common.j",
+    "line": 23210
+  },
+  "DestroyEffect": {
+    "file": "jassdocs/common.j",
+    "line": 23228
+  },
+  "AddSpellEffect": {
+    "file": "jassdocs/common.j",
+    "line": 23237
+  },
+  "AddSpellEffectLoc": {
+    "file": "jassdocs/common.j",
+    "line": 23245
+  },
+  "AddSpellEffectById": {
+    "file": "jassdocs/common.j",
+    "line": 23268
+  },
+  "AddSpellEffectByIdLoc": {
+    "file": "jassdocs/common.j",
+    "line": 23282
+  },
+  "AddSpellEffectTarget": {
+    "file": "jassdocs/common.j",
+    "line": 23287
+  },
+  "AddSpellEffectTargetById": {
+    "file": "jassdocs/common.j",
+    "line": 23310
+  },
+  "AddLightning": {
+    "file": "jassdocs/common.j",
+    "line": 23338
+  },
+  "AddLightningEx": {
+    "file": "jassdocs/common.j",
+    "line": 23366
+  },
+  "DestroyLightning": {
+    "file": "jassdocs/common.j",
+    "line": 23375
+  },
+  "MoveLightning": {
+    "file": "jassdocs/common.j",
+    "line": 23395
+  },
+  "MoveLightningEx": {
+    "file": "jassdocs/common.j",
+    "line": 23419
+  },
+  "GetLightningColorA": {
+    "file": "jassdocs/common.j",
+    "line": 23426
+  },
+  "GetLightningColorR": {
+    "file": "jassdocs/common.j",
+    "line": 23433
+  },
+  "GetLightningColorG": {
+    "file": "jassdocs/common.j",
+    "line": 23440
+  },
+  "GetLightningColorB": {
+    "file": "jassdocs/common.j",
+    "line": 23447
+  },
+  "SetLightningColor": {
+    "file": "jassdocs/common.j",
+    "line": 23468
+  },
+  "GetAbilityEffect": {
+    "file": "jassdocs/common.j",
+    "line": 23479
+  },
+  "GetAbilityEffectById": {
+    "file": "jassdocs/common.j",
+    "line": 23486
+  },
+  "GetAbilitySound": {
+    "file": "jassdocs/common.j",
+    "line": 23496
+  },
+  "GetAbilitySoundById": {
+    "file": "jassdocs/common.j",
+    "line": 23503
+  },
+  "GetTerrainCliffLevel": {
+    "file": "jassdocs/common.j",
+    "line": 23523
+  },
+  "SetWaterBaseColor": {
+    "file": "jassdocs/common.j",
+    "line": 23542
+  },
+  "SetWaterDeforms": {
+    "file": "jassdocs/common.j",
+    "line": 23556
+  },
+  "GetTerrainType": {
+    "file": "jassdocs/common.j",
+    "line": 23561
+  },
+  "GetTerrainVariance": {
+    "file": "jassdocs/common.j",
+    "line": 23566
+  },
+  "SetTerrainType": {
+    "file": "jassdocs/common.j",
+    "line": 23571
+  },
+  "IsTerrainPathable": {
+    "file": "jassdocs/common.j",
+    "line": 23580
+  },
+  "SetTerrainPathable": {
+    "file": "jassdocs/common.j",
+    "line": 23585
+  },
+  "CreateImage": {
+    "file": "jassdocs/common.j",
+    "line": 23634
+  },
+  "DestroyImage": {
+    "file": "jassdocs/common.j",
+    "line": 23646
+  },
+  "ShowImage": {
+    "file": "jassdocs/common.j",
+    "line": 23654
+  },
+  "SetImageConstantHeight": {
+    "file": "jassdocs/common.j",
+    "line": 23663
+  },
+  "SetImagePosition": {
+    "file": "jassdocs/common.j",
+    "line": 23673
+  },
+  "SetImageColor": {
+    "file": "jassdocs/common.j",
+    "line": 23680
+  },
+  "SetImageRender": {
+    "file": "jassdocs/common.j",
+    "line": 23687
+  },
+  "SetImageRenderAlways": {
+    "file": "jassdocs/common.j",
+    "line": 23695
+  },
+  "SetImageAboveWater": {
+    "file": "jassdocs/common.j",
+    "line": 23704
+  },
+  "SetImageType": {
+    "file": "jassdocs/common.j",
+    "line": 23723
+  },
+  "CreateUbersplat": {
+    "file": "jassdocs/common.j",
+    "line": 23732
+  },
+  "DestroyUbersplat": {
+    "file": "jassdocs/common.j",
+    "line": 23737
+  },
+  "ResetUbersplat": {
+    "file": "jassdocs/common.j",
+    "line": 23744
+  },
+  "FinishUbersplat": {
+    "file": "jassdocs/common.j",
+    "line": 23751
+  },
+  "ShowUbersplat": {
+    "file": "jassdocs/common.j",
+    "line": 23756
+  },
+  "SetUbersplatRender": {
+    "file": "jassdocs/common.j",
+    "line": 23761
+  },
+  "SetUbersplatRenderAlways": {
+    "file": "jassdocs/common.j",
+    "line": 23766
+  },
+  "SetBlight": {
+    "file": "jassdocs/common.j",
+    "line": 23775
+  },
+  "SetBlightRect": {
+    "file": "jassdocs/common.j",
+    "line": 23780
+  },
+  "SetBlightPoint": {
+    "file": "jassdocs/common.j",
+    "line": 23785
+  },
+  "SetBlightLoc": {
+    "file": "jassdocs/common.j",
+    "line": 23790
+  },
+  "CreateBlightedGoldmine": {
+    "file": "jassdocs/common.j",
+    "line": 23805
+  },
+  "IsPointBlighted": {
+    "file": "jassdocs/common.j",
+    "line": 23810
+  },
+  "SetDoodadAnimation": {
+    "file": "jassdocs/common.j",
+    "line": 23847
+  },
+  "SetDoodadAnimationRect": {
+    "file": "jassdocs/common.j",
+    "line": 23864
+  },
+  "StartMeleeAI": {
+    "file": "jassdocs/common.j",
+    "line": 23873
+  },
+  "StartCampaignAI": {
+    "file": "jassdocs/common.j",
+    "line": 23878
+  },
+  "CommandAI": {
+    "file": "jassdocs/common.j",
+    "line": 23883
+  },
+  "PauseCompAI": {
+    "file": "jassdocs/common.j",
+    "line": 23888
+  },
+  "GetAIDifficulty": {
+    "file": "jassdocs/common.j",
+    "line": 23893
+  },
+  "RemoveGuardPosition": {
+    "file": "jassdocs/common.j",
+    "line": 23899
+  },
+  "RecycleGuardPosition": {
+    "file": "jassdocs/common.j",
+    "line": 23904
+  },
+  "RemoveAllGuardPositions": {
+    "file": "jassdocs/common.j",
+    "line": 23909
+  },
+  "Cheat": {
+    "file": "jassdocs/common.j",
+    "line": 23925
+  },
+  "IsNoVictoryCheat": {
+    "file": "jassdocs/common.j",
+    "line": 23932
+  },
+  "IsNoDefeatCheat": {
+    "file": "jassdocs/common.j",
+    "line": 23939
+  },
+  "Preload": {
+    "file": "jassdocs/common.j",
+    "line": 24021
+  },
+  "PreloadEnd": {
+    "file": "jassdocs/common.j",
+    "line": 24031
+  },
+  "PreloadStart": {
+    "file": "jassdocs/common.j",
+    "line": 24043
+  },
+  "PreloadRefresh": {
+    "file": "jassdocs/common.j",
+    "line": 24052
+  },
+  "PreloadEndEx": {
+    "file": "jassdocs/common.j",
+    "line": 24061
+  },
+  "PreloadGenClear": {
+    "file": "jassdocs/common.j",
+    "line": 24071
+  },
+  "PreloadGenStart": {
+    "file": "jassdocs/common.j",
+    "line": 24084
+  },
+  "PreloadGenEnd": {
+    "file": "jassdocs/common.j",
+    "line": 24119
+  },
+  "Preloader": {
+    "file": "jassdocs/common.j",
+    "line": 24175
+  },
+  "BlzHideCinematicPanels": {
+    "file": "jassdocs/common.j",
+    "line": 24193
+  },
+  "AutomationSetTestType": {
+    "file": "jassdocs/common.j",
+    "line": 24201
+  },
+  "AutomationTestStart": {
+    "file": "jassdocs/common.j",
+    "line": 24206
+  },
+  "AutomationTestEnd": {
+    "file": "jassdocs/common.j",
+    "line": 24211
+  },
+  "AutomationTestingFinished": {
+    "file": "jassdocs/common.j",
+    "line": 24216
+  },
+  "BlzGetTriggerPlayerMouseX": {
+    "file": "jassdocs/common.j",
+    "line": 24233
+  },
+  "BlzGetTriggerPlayerMouseY": {
+    "file": "jassdocs/common.j",
+    "line": 24248
+  },
+  "BlzGetTriggerPlayerMousePosition": {
+    "file": "jassdocs/common.j",
+    "line": 24263
+  },
+  "BlzGetTriggerPlayerMouseButton": {
+    "file": "jassdocs/common.j",
+    "line": 24274
+  },
+  "BlzSetAbilityTooltip": {
+    "file": "jassdocs/common.j",
+    "line": 24281
+  },
+  "BlzSetAbilityActivatedTooltip": {
+    "file": "jassdocs/common.j",
+    "line": 24288
+  },
+  "BlzSetAbilityExtendedTooltip": {
+    "file": "jassdocs/common.j",
+    "line": 24295
+  },
+  "BlzSetAbilityActivatedExtendedTooltip": {
+    "file": "jassdocs/common.j",
+    "line": 24302
+  },
+  "BlzSetAbilityResearchTooltip": {
+    "file": "jassdocs/common.j",
+    "line": 24309
+  },
+  "BlzSetAbilityResearchExtendedTooltip": {
+    "file": "jassdocs/common.j",
+    "line": 24316
+  },
+  "BlzGetAbilityTooltip": {
+    "file": "jassdocs/common.j",
+    "line": 24326
+  },
+  "BlzGetAbilityActivatedTooltip": {
+    "file": "jassdocs/common.j",
+    "line": 24335
+  },
+  "BlzGetAbilityExtendedTooltip": {
+    "file": "jassdocs/common.j",
+    "line": 24345
+  },
+  "BlzGetAbilityActivatedExtendedTooltip": {
+    "file": "jassdocs/common.j",
+    "line": 24354
+  },
+  "BlzGetAbilityResearchTooltip": {
+    "file": "jassdocs/common.j",
+    "line": 24363
+  },
+  "BlzGetAbilityResearchExtendedTooltip": {
+    "file": "jassdocs/common.j",
+    "line": 24372
+  },
+  "BlzSetAbilityIcon": {
+    "file": "jassdocs/common.j",
+    "line": 24379
+  },
+  "BlzGetAbilityIcon": {
+    "file": "jassdocs/common.j",
+    "line": 24387
+  },
+  "BlzSetAbilityActivatedIcon": {
+    "file": "jassdocs/common.j",
+    "line": 24394
+  },
+  "BlzGetAbilityActivatedIcon": {
+    "file": "jassdocs/common.j",
+    "line": 24401
+  },
+  "BlzGetAbilityPosX": {
+    "file": "jassdocs/common.j",
+    "line": 24408
+  },
+  "BlzGetAbilityPosY": {
+    "file": "jassdocs/common.j",
+    "line": 24415
+  },
+  "BlzSetAbilityPosX": {
+    "file": "jassdocs/common.j",
+    "line": 24423
+  },
+  "BlzSetAbilityPosY": {
+    "file": "jassdocs/common.j",
+    "line": 24432
+  },
+  "BlzGetAbilityActivatedPosX": {
+    "file": "jassdocs/common.j",
+    "line": 24439
+  },
+  "BlzGetAbilityActivatedPosY": {
+    "file": "jassdocs/common.j",
+    "line": 24446
+  },
+  "BlzSetAbilityActivatedPosX": {
+    "file": "jassdocs/common.j",
+    "line": 24453
+  },
+  "BlzSetAbilityActivatedPosY": {
+    "file": "jassdocs/common.j",
+    "line": 24460
+  },
+  "BlzGetUnitMaxHP": {
+    "file": "jassdocs/common.j",
+    "line": 24467
+  },
+  "BlzSetUnitMaxHP": {
+    "file": "jassdocs/common.j",
+    "line": 24474
+  },
+  "BlzGetUnitMaxMana": {
+    "file": "jassdocs/common.j",
+    "line": 24481
+  },
+  "BlzSetUnitMaxMana": {
+    "file": "jassdocs/common.j",
+    "line": 24488
+  },
+  "BlzSetItemName": {
+    "file": "jassdocs/common.j",
+    "line": 24497
+  },
+  "BlzSetItemDescription": {
+    "file": "jassdocs/common.j",
+    "line": 24504
+  },
+  "BlzGetItemDescription": {
+    "file": "jassdocs/common.j",
+    "line": 24513
+  },
+  "BlzSetItemTooltip": {
+    "file": "jassdocs/common.j",
+    "line": 24522
+  },
+  "BlzGetItemTooltip": {
+    "file": "jassdocs/common.j",
+    "line": 24531
+  },
+  "BlzSetItemExtendedTooltip": {
+    "file": "jassdocs/common.j",
+    "line": 24538
+  },
+  "BlzGetItemExtendedTooltip": {
+    "file": "jassdocs/common.j",
+    "line": 24547
+  },
+  "BlzSetItemIconPath": {
+    "file": "jassdocs/common.j",
+    "line": 24554
+  },
+  "BlzGetItemIconPath": {
+    "file": "jassdocs/common.j",
+    "line": 24561
+  },
+  "BlzSetUnitName": {
+    "file": "jassdocs/common.j",
+    "line": 24581
+  },
+  "BlzSetHeroProperName": {
+    "file": "jassdocs/common.j",
+    "line": 24592
+  },
+  "BlzGetUnitBaseDamage": {
+    "file": "jassdocs/common.j",
+    "line": 24599
+  },
+  "BlzSetUnitBaseDamage": {
+    "file": "jassdocs/common.j",
+    "line": 24606
+  },
+  "BlzGetUnitDiceNumber": {
+    "file": "jassdocs/common.j",
+    "line": 24613
+  },
+  "BlzSetUnitDiceNumber": {
+    "file": "jassdocs/common.j",
+    "line": 24620
+  },
+  "BlzGetUnitDiceSides": {
+    "file": "jassdocs/common.j",
+    "line": 24627
+  },
+  "BlzSetUnitDiceSides": {
+    "file": "jassdocs/common.j",
+    "line": 24634
+  },
+  "BlzGetUnitAttackCooldown": {
+    "file": "jassdocs/common.j",
+    "line": 24642
+  },
+  "BlzSetUnitAttackCooldown": {
+    "file": "jassdocs/common.j",
+    "line": 24649
+  },
+  "BlzSetSpecialEffectColorByPlayer": {
+    "file": "jassdocs/common.j",
+    "line": 24675
+  },
+  "BlzSetSpecialEffectColor": {
+    "file": "jassdocs/common.j",
+    "line": 24705
+  },
+  "BlzSetSpecialEffectAlpha": {
+    "file": "jassdocs/common.j",
+    "line": 24729
+  },
+  "BlzSetSpecialEffectScale": {
+    "file": "jassdocs/common.j",
+    "line": 24757
+  },
+  "BlzSetSpecialEffectPosition": {
+    "file": "jassdocs/common.j",
+    "line": 24766
+  },
+  "BlzSetSpecialEffectHeight": {
+    "file": "jassdocs/common.j",
+    "line": 24783
+  },
+  "BlzSetSpecialEffectTimeScale": {
+    "file": "jassdocs/common.j",
+    "line": 24792
+  },
+  "BlzSetSpecialEffectTime": {
+    "file": "jassdocs/common.j",
+    "line": 24801
+  },
+  "BlzSetSpecialEffectOrientation": {
+    "file": "jassdocs/common.j",
+    "line": 24818
+  },
+  "BlzSetSpecialEffectYaw": {
+    "file": "jassdocs/common.j",
+    "line": 24831
+  },
+  "BlzSetSpecialEffectPitch": {
+    "file": "jassdocs/common.j",
+    "line": 24842
+  },
+  "BlzSetSpecialEffectRoll": {
+    "file": "jassdocs/common.j",
+    "line": 24853
+  },
+  "BlzSetSpecialEffectX": {
+    "file": "jassdocs/common.j",
+    "line": 24869
+  },
+  "BlzSetSpecialEffectY": {
+    "file": "jassdocs/common.j",
+    "line": 24885
+  },
+  "BlzSetSpecialEffectZ": {
+    "file": "jassdocs/common.j",
+    "line": 24908
+  },
+  "BlzSetSpecialEffectPositionLoc": {
+    "file": "jassdocs/common.j",
+    "line": 24922
+  },
+  "BlzGetLocalSpecialEffectX": {
+    "file": "jassdocs/common.j",
+    "line": 24933
+  },
+  "BlzGetLocalSpecialEffectY": {
+    "file": "jassdocs/common.j",
+    "line": 24944
+  },
+  "BlzGetLocalSpecialEffectZ": {
+    "file": "jassdocs/common.j",
+    "line": 24959
+  },
+  "BlzSpecialEffectClearSubAnimations": {
+    "file": "jassdocs/common.j",
+    "line": 24991
+  },
+  "BlzSpecialEffectRemoveSubAnimation": {
+    "file": "jassdocs/common.j",
+    "line": 25000
+  },
+  "BlzSpecialEffectAddSubAnimation": {
+    "file": "jassdocs/common.j",
+    "line": 25007
+  },
+  "BlzPlaySpecialEffect": {
+    "file": "jassdocs/common.j",
+    "line": 25016
+  },
+  "BlzPlaySpecialEffectWithTimeScale": {
+    "file": "jassdocs/common.j",
+    "line": 25028
+  },
+  "BlzGetAnimName": {
+    "file": "jassdocs/common.j",
+    "line": 25035
+  },
+  "BlzGetUnitArmor": {
+    "file": "jassdocs/common.j",
+    "line": 25044
+  },
+  "BlzSetUnitArmor": {
+    "file": "jassdocs/common.j",
+    "line": 25053
+  },
+  "BlzUnitHideAbility": {
+    "file": "jassdocs/common.j",
+    "line": 25068
+  },
+  "BlzUnitDisableAbility": {
+    "file": "jassdocs/common.j",
+    "line": 25097
+  },
+  "BlzUnitCancelTimedLife": {
+    "file": "jassdocs/common.j",
+    "line": 25104
+  },
+  "BlzIsUnitSelectable": {
+    "file": "jassdocs/common.j",
+    "line": 25111
+  },
+  "BlzIsUnitInvulnerable": {
+    "file": "jassdocs/common.j",
+    "line": 25118
+  },
+  "BlzUnitInterruptAttack": {
+    "file": "jassdocs/common.j",
+    "line": 25125
+  },
+  "BlzGetUnitCollisionSize": {
+    "file": "jassdocs/common.j",
+    "line": 25132
+  },
+  "BlzGetAbilityManaCost": {
+    "file": "jassdocs/common.j",
+    "line": 25141
+  },
+  "BlzGetAbilityCooldown": {
+    "file": "jassdocs/common.j",
+    "line": 25148
+  },
+  "BlzSetUnitAbilityCooldown": {
+    "file": "jassdocs/common.j",
+    "line": 25170
+  },
+  "BlzGetUnitAbilityCooldown": {
+    "file": "jassdocs/common.j",
+    "line": 25179
+  },
+  "BlzGetUnitAbilityCooldownRemaining": {
+    "file": "jassdocs/common.j",
+    "line": 25188
+  },
+  "BlzEndUnitAbilityCooldown": {
+    "file": "jassdocs/common.j",
+    "line": 25195
+  },
+  "BlzStartUnitAbilityCooldown": {
+    "file": "jassdocs/common.j",
+    "line": 25200
+  },
+  "BlzGetUnitAbilityManaCost": {
+    "file": "jassdocs/common.j",
+    "line": 25207
+  },
+  "BlzSetUnitAbilityManaCost": {
+    "file": "jassdocs/common.j",
+    "line": 25218
+  },
+  "BlzGetLocalUnitZ": {
+    "file": "jassdocs/common.j",
+    "line": 25236
+  },
+  "BlzDecPlayerTechResearched": {
+    "file": "jassdocs/common.j",
+    "line": 25245
+  },
+  "BlzSetEventDamage": {
+    "file": "jassdocs/common.j",
+    "line": 25277
+  },
+  "BlzGetEventDamageTarget": {
+    "file": "jassdocs/common.j",
+    "line": 25288
+  },
+  "BlzGetEventAttackType": {
+    "file": "jassdocs/common.j",
+    "line": 25298
+  },
+  "BlzGetEventDamageType": {
+    "file": "jassdocs/common.j",
+    "line": 25308
+  },
+  "BlzGetEventWeaponType": {
+    "file": "jassdocs/common.j",
+    "line": 25317
+  },
+  "BlzSetEventAttackType": {
+    "file": "jassdocs/common.j",
+    "line": 25327
+  },
+  "BlzSetEventDamageType": {
+    "file": "jassdocs/common.j",
+    "line": 25337
+  },
+  "BlzSetEventWeaponType": {
+    "file": "jassdocs/common.j",
+    "line": 25347
+  },
+  "BlzGetEventIsAttack": {
+    "file": "jassdocs/common.j",
+    "line": 25352
+  },
+  "BlzGetUnitZ": {
+    "file": "jassdocs/common.j",
+    "line": 25365
+  },
+  "BlzEnableSelections": {
+    "file": "jassdocs/common.j",
+    "line": 25379
+  },
+  "BlzIsSelectionEnabled": {
+    "file": "jassdocs/common.j",
+    "line": 25389
+  },
+  "BlzIsSelectionCircleEnabled": {
+    "file": "jassdocs/common.j",
+    "line": 25399
+  },
+  "BlzCameraSetupApplyForceDurationSmooth": {
+    "file": "jassdocs/common.j",
+    "line": 25404
+  },
+  "BlzEnableTargetIndicator": {
+    "file": "jassdocs/common.j",
+    "line": 25411
+  },
+  "BlzIsTargetIndicatorEnabled": {
+    "file": "jassdocs/common.j",
+    "line": 25418
+  },
+  "BlzShowTerrain": {
+    "file": "jassdocs/common.j",
+    "line": 25429
+  },
+  "BlzShowSkyBox": {
+    "file": "jassdocs/common.j",
+    "line": 25436
+  },
+  "BlzStartRecording": {
+    "file": "jassdocs/common.j",
+    "line": 25445
+  },
+  "BlzEndRecording": {
+    "file": "jassdocs/common.j",
+    "line": 25454
+  },
+  "BlzShowUnitTeamGlow": {
+    "file": "jassdocs/common.j",
+    "line": 25466
+  },
+  "BlzGetOriginFrame": {
+    "file": "jassdocs/common.j",
+    "line": 25510
+  },
+  "BlzEnableUIAutoPosition": {
+    "file": "jassdocs/common.j",
+    "line": 25517
+  },
+  "BlzHideOriginFrames": {
+    "file": "jassdocs/common.j",
+    "line": 25528
+  },
+  "BlzConvertColor": {
+    "file": "jassdocs/common.j",
+    "line": 25535
+  },
+  "BlzLoadTOCFile": {
+    "file": "jassdocs/common.j",
+    "line": 25545
+  },
+  "BlzCreateFrame": {
+    "file": "jassdocs/common.j",
+    "line": 25556
+  },
+  "BlzCreateSimpleFrame": {
+    "file": "jassdocs/common.j",
+    "line": 25565
+  },
+  "BlzCreateFrameByType": {
+    "file": "jassdocs/common.j",
+    "line": 25609
+  },
+  "BlzDestroyFrame": {
+    "file": "jassdocs/common.j",
+    "line": 25614
+  },
+  "BlzFrameSetPoint": {
+    "file": "jassdocs/common.j",
+    "line": 25625
+  },
+  "BlzFrameSetAbsPoint": {
+    "file": "jassdocs/common.j",
+    "line": 25647
+  },
+  "BlzFrameClearAllPoints": {
+    "file": "jassdocs/common.j",
+    "line": 25655
+  },
+  "BlzFrameSetAllPoints": {
+    "file": "jassdocs/common.j",
+    "line": 25669
+  },
+  "BlzFrameSetVisible": {
+    "file": "jassdocs/common.j",
+    "line": 25678
+  },
+  "BlzFrameIsVisible": {
+    "file": "jassdocs/common.j",
+    "line": 25689
+  },
+  "BlzGetFrameByName": {
+    "file": "jassdocs/common.j",
+    "line": 25703
+  },
+  "BlzFrameGetName": {
+    "file": "jassdocs/common.j",
+    "line": 25715
+  },
+  "BlzFrameClick": {
+    "file": "jassdocs/common.j",
+    "line": 25725
+  },
+  "BlzFrameSetText": {
+    "file": "jassdocs/common.j",
+    "line": 25740
+  },
+  "BlzFrameGetText": {
+    "file": "jassdocs/common.j",
+    "line": 25754
+  },
+  "BlzFrameAddText": {
+    "file": "jassdocs/common.j",
+    "line": 25761
+  },
+  "BlzFrameSetTextSizeLimit": {
+    "file": "jassdocs/common.j",
+    "line": 25771
+  },
+  "BlzFrameGetTextSizeLimit": {
+    "file": "jassdocs/common.j",
+    "line": 25779
+  },
+  "BlzFrameSetTextColor": {
+    "file": "jassdocs/common.j",
+    "line": 25789
+  },
+  "BlzFrameSetFocus": {
+    "file": "jassdocs/common.j",
+    "line": 25797
+  },
+  "BlzFrameSetModel": {
+    "file": "jassdocs/common.j",
+    "line": 25809
+  },
+  "BlzFrameSetEnable": {
+    "file": "jassdocs/common.j",
+    "line": 25819
+  },
+  "BlzFrameGetEnable": {
+    "file": "jassdocs/common.j",
+    "line": 25826
+  },
+  "BlzFrameSetAlpha": {
+    "file": "jassdocs/common.j",
+    "line": 25835
+  },
+  "BlzFrameGetAlpha": {
+    "file": "jassdocs/common.j",
+    "line": 25842
+  },
+  "BlzFrameSetSpriteAnimate": {
+    "file": "jassdocs/common.j",
+    "line": 25923
+  },
+  "BlzFrameSetTexture": {
+    "file": "jassdocs/common.j",
+    "line": 25934
+  },
+  "BlzFrameSetScale": {
+    "file": "jassdocs/common.j",
+    "line": 25943
+  },
+  "BlzFrameSetTooltip": {
+    "file": "jassdocs/common.j",
+    "line": 25960
+  },
+  "BlzFrameCageMouse": {
+    "file": "jassdocs/common.j",
+    "line": 25971
+  },
+  "BlzFrameSetValue": {
+    "file": "jassdocs/common.j",
+    "line": 25979
+  },
+  "BlzFrameGetValue": {
+    "file": "jassdocs/common.j",
+    "line": 25989
+  },
+  "BlzFrameSetMinMaxValue": {
+    "file": "jassdocs/common.j",
+    "line": 25997
+  },
+  "BlzFrameSetStepSize": {
+    "file": "jassdocs/common.j",
+    "line": 26004
+  },
+  "BlzFrameSetSize": {
+    "file": "jassdocs/common.j",
+    "line": 26016
+  },
+  "BlzFrameSetVertexColor": {
+    "file": "jassdocs/common.j",
+    "line": 26025
+  },
+  "BlzFrameSetLevel": {
+    "file": "jassdocs/common.j",
+    "line": 26036
+  },
+  "BlzFrameSetParent": {
+    "file": "jassdocs/common.j",
+    "line": 26041
+  },
+  "BlzFrameGetParent": {
+    "file": "jassdocs/common.j",
+    "line": 26046
+  },
+  "BlzFrameGetHeight": {
+    "file": "jassdocs/common.j",
+    "line": 26053
+  },
+  "BlzFrameGetWidth": {
+    "file": "jassdocs/common.j",
+    "line": 26060
+  },
+  "BlzFrameSetFont": {
+    "file": "jassdocs/common.j",
+    "line": 26076
+  },
+  "BlzFrameSetTextAlignment": {
+    "file": "jassdocs/common.j",
+    "line": 26093
+  },
+  "BlzFrameGetChildrenCount": {
+    "file": "jassdocs/common.j",
+    "line": 26100
+  },
+  "BlzFrameGetChild": {
+    "file": "jassdocs/common.j",
+    "line": 26109
+  },
+  "BlzTriggerRegisterFrameEvent": {
+    "file": "jassdocs/common.j",
+    "line": 26127
+  },
+  "BlzGetTriggerFrame": {
+    "file": "jassdocs/common.j",
+    "line": 26132
+  },
+  "BlzGetTriggerFrameEvent": {
+    "file": "jassdocs/common.j",
+    "line": 26137
+  },
+  "BlzGetTriggerFrameValue": {
+    "file": "jassdocs/common.j",
+    "line": 26147
+  },
+  "BlzGetTriggerFrameText": {
+    "file": "jassdocs/common.j",
+    "line": 26159
+  },
+  "BlzTriggerRegisterPlayerSyncEvent": {
+    "file": "jassdocs/common.j",
+    "line": 26172
+  },
+  "BlzSendSyncData": {
+    "file": "jassdocs/common.j",
+    "line": 26184
+  },
+  "BlzGetTriggerSyncPrefix": {
+    "file": "jassdocs/common.j",
+    "line": 26189
+  },
+  "BlzGetTriggerSyncData": {
+    "file": "jassdocs/common.j",
+    "line": 26194
+  },
+  "BlzTriggerRegisterPlayerKeyEvent": {
+    "file": "jassdocs/common.j",
+    "line": 26224
+  },
+  "BlzGetTriggerPlayerKey": {
+    "file": "jassdocs/common.j",
+    "line": 26235
+  },
+  "BlzGetTriggerPlayerMetaKey": {
+    "file": "jassdocs/common.j",
+    "line": 26257
+  },
+  "BlzGetTriggerPlayerIsKeyDown": {
+    "file": "jassdocs/common.j",
+    "line": 26262
+  },
+  "BlzEnableCursor": {
+    "file": "jassdocs/common.j",
+    "line": 26271
+  },
+  "BlzSetMousePos": {
+    "file": "jassdocs/common.j",
+    "line": 26278
+  },
+  "BlzGetLocalClientWidth": {
+    "file": "jassdocs/common.j",
+    "line": 26287
+  },
+  "BlzGetLocalClientHeight": {
+    "file": "jassdocs/common.j",
+    "line": 26296
+  },
+  "BlzIsLocalClientActive": {
+    "file": "jassdocs/common.j",
+    "line": 26305
+  },
+  "BlzGetMouseFocusUnit": {
+    "file": "jassdocs/common.j",
+    "line": 26314
+  },
+  "BlzChangeMinimapTerrainTex": {
+    "file": "jassdocs/common.j",
+    "line": 26321
+  },
+  "BlzGetLocale": {
+    "file": "jassdocs/common.j",
+    "line": 26362
+  },
+  "BlzGetSpecialEffectScale": {
+    "file": "jassdocs/common.j",
+    "line": 26371
+  },
+  "BlzSetSpecialEffectMatrixScale": {
+    "file": "jassdocs/common.j",
+    "line": 26412
+  },
+  "BlzResetSpecialEffectMatrix": {
+    "file": "jassdocs/common.j",
+    "line": 26426
+  },
+  "BlzGetUnitAbility": {
+    "file": "jassdocs/common.j",
+    "line": 26433
+  },
+  "BlzGetUnitAbilityByIndex": {
+    "file": "jassdocs/common.j",
+    "line": 26442
+  },
+  "BlzGetAbilityId": {
+    "file": "jassdocs/common.j",
+    "line": 26447
+  },
+  "BlzDisplayChatMessage": {
+    "file": "jassdocs/common.j",
+    "line": 26466
+  },
+  "BlzPauseUnitEx": {
+    "file": "jassdocs/common.j",
+    "line": 26473
+  },
+  "BlzSetUnitFacingEx": {
+    "file": "jassdocs/common.j",
+    "line": 26480
+  },
+  "CreateCommandButtonEffect": {
+    "file": "jassdocs/common.j",
+    "line": 26486
+  },
+  "CreateUpgradeCommandButtonEffect": {
+    "file": "jassdocs/common.j",
+    "line": 26491
+  },
+  "CreateLearnCommandButtonEffect": {
+    "file": "jassdocs/common.j",
+    "line": 26496
+  },
+  "DestroyCommandButtonEffect": {
+    "file": "jassdocs/common.j",
+    "line": 26501
+  },
+  "BlzBitOr": {
+    "file": "jassdocs/common.j",
+    "line": 26515
+  },
+  "BlzBitAnd": {
+    "file": "jassdocs/common.j",
+    "line": 26530
+  },
+  "BlzBitXor": {
+    "file": "jassdocs/common.j",
+    "line": 26542
+  },
+  "BlzGetAbilityBooleanField": {
+    "file": "jassdocs/common.j",
+    "line": 26550
+  },
+  "BlzGetAbilityIntegerField": {
+    "file": "jassdocs/common.j",
+    "line": 26555
+  },
+  "BlzGetAbilityRealField": {
+    "file": "jassdocs/common.j",
+    "line": 26560
+  },
+  "BlzGetAbilityStringField": {
+    "file": "jassdocs/common.j",
+    "line": 26565
+  },
+  "BlzGetAbilityBooleanLevelField": {
+    "file": "jassdocs/common.j",
+    "line": 26574
+  },
+  "BlzGetAbilityIntegerLevelField": {
+    "file": "jassdocs/common.j",
+    "line": 26581
+  },
+  "BlzGetAbilityRealLevelField": {
+    "file": "jassdocs/common.j",
+    "line": 26588
+  },
+  "BlzGetAbilityStringLevelField": {
+    "file": "jassdocs/common.j",
+    "line": 26594
+  },
+  "BlzGetAbilityBooleanLevelArrayField": {
+    "file": "jassdocs/common.j",
+    "line": 26601
+  },
+  "BlzGetAbilityIntegerLevelArrayField": {
+    "file": "jassdocs/common.j",
+    "line": 26608
+  },
+  "BlzGetAbilityRealLevelArrayField": {
+    "file": "jassdocs/common.j",
+    "line": 26615
+  },
+  "BlzGetAbilityStringLevelArrayField": {
+    "file": "jassdocs/common.j",
+    "line": 26622
+  },
+  "BlzSetAbilityBooleanField": {
+    "file": "jassdocs/common.j",
+    "line": 26632
+  },
+  "BlzSetAbilityIntegerField": {
+    "file": "jassdocs/common.j",
+    "line": 26644
+  },
+  "BlzSetAbilityRealField": {
+    "file": "jassdocs/common.j",
+    "line": 26654
+  },
+  "BlzSetAbilityStringField": {
+    "file": "jassdocs/common.j",
+    "line": 26665
+  },
+  "BlzSetAbilityBooleanLevelField": {
+    "file": "jassdocs/common.j",
+    "line": 26679
+  },
+  "BlzSetAbilityIntegerLevelField": {
+    "file": "jassdocs/common.j",
+    "line": 26686
+  },
+  "BlzSetAbilityRealLevelField": {
+    "file": "jassdocs/common.j",
+    "line": 26698
+  },
+  "BlzSetAbilityStringLevelField": {
+    "file": "jassdocs/common.j",
+    "line": 26765
+  },
+  "BlzSetAbilityBooleanLevelArrayField": {
+    "file": "jassdocs/common.j",
+    "line": 26777
+  },
+  "BlzSetAbilityIntegerLevelArrayField": {
+    "file": "jassdocs/common.j",
+    "line": 26789
+  },
+  "BlzSetAbilityRealLevelArrayField": {
+    "file": "jassdocs/common.j",
+    "line": 26801
+  },
+  "BlzSetAbilityStringLevelArrayField": {
+    "file": "jassdocs/common.j",
+    "line": 26813
+  },
+  "BlzAddAbilityBooleanLevelArrayField": {
+    "file": "jassdocs/common.j",
+    "line": 26825
+  },
+  "BlzAddAbilityIntegerLevelArrayField": {
+    "file": "jassdocs/common.j",
+    "line": 26837
+  },
+  "BlzAddAbilityRealLevelArrayField": {
+    "file": "jassdocs/common.j",
+    "line": 26849
+  },
+  "BlzAddAbilityStringLevelArrayField": {
+    "file": "jassdocs/common.j",
+    "line": 26861
+  },
+  "BlzRemoveAbilityBooleanLevelArrayField": {
+    "file": "jassdocs/common.j",
+    "line": 26873
+  },
+  "BlzRemoveAbilityIntegerLevelArrayField": {
+    "file": "jassdocs/common.j",
+    "line": 26885
+  },
+  "BlzRemoveAbilityRealLevelArrayField": {
+    "file": "jassdocs/common.j",
+    "line": 26897
+  },
+  "BlzRemoveAbilityStringLevelArrayField": {
+    "file": "jassdocs/common.j",
+    "line": 26909
+  },
+  "BlzGetItemAbilityByIndex": {
+    "file": "jassdocs/common.j",
+    "line": 26916
+  },
+  "BlzGetItemAbility": {
+    "file": "jassdocs/common.j",
+    "line": 26921
+  },
+  "BlzItemAddAbility": {
+    "file": "jassdocs/common.j",
+    "line": 26928
+  },
+  "BlzGetItemBooleanField": {
+    "file": "jassdocs/common.j",
+    "line": 26933
+  },
+  "BlzGetItemIntegerField": {
+    "file": "jassdocs/common.j",
+    "line": 26938
+  },
+  "BlzGetItemRealField": {
+    "file": "jassdocs/common.j",
+    "line": 26943
+  },
+  "BlzGetItemStringField": {
+    "file": "jassdocs/common.j",
+    "line": 26948
+  },
+  "BlzSetItemBooleanField": {
+    "file": "jassdocs/common.j",
+    "line": 26953
+  },
+  "BlzSetItemIntegerField": {
+    "file": "jassdocs/common.j",
+    "line": 26958
+  },
+  "BlzSetItemRealField": {
+    "file": "jassdocs/common.j",
+    "line": 26963
+  },
+  "BlzSetItemStringField": {
+    "file": "jassdocs/common.j",
+    "line": 26968
+  },
+  "BlzItemRemoveAbility": {
+    "file": "jassdocs/common.j",
+    "line": 26973
+  },
+  "BlzGetUnitBooleanField": {
+    "file": "jassdocs/common.j",
+    "line": 26982
+  },
+  "BlzGetUnitIntegerField": {
+    "file": "jassdocs/common.j",
+    "line": 26989
+  },
+  "BlzGetUnitRealField": {
+    "file": "jassdocs/common.j",
+    "line": 26996
+  },
+  "BlzGetUnitStringField": {
+    "file": "jassdocs/common.j",
+    "line": 27007
+  },
+  "BlzSetUnitBooleanField": {
+    "file": "jassdocs/common.j",
+    "line": 27014
+  },
+  "BlzSetUnitIntegerField": {
+    "file": "jassdocs/common.j",
+    "line": 27040
+  },
+  "BlzSetUnitRealField": {
+    "file": "jassdocs/common.j",
+    "line": 27047
+  },
+  "BlzSetUnitStringField": {
+    "file": "jassdocs/common.j",
+    "line": 27060
+  },
+  "BlzGetUnitWeaponBooleanField": {
+    "file": "jassdocs/common.j",
+    "line": 27069
+  },
+  "BlzGetUnitWeaponIntegerField": {
+    "file": "jassdocs/common.j",
+    "line": 27076
+  },
+  "BlzGetUnitWeaponRealField": {
+    "file": "jassdocs/common.j",
+    "line": 27083
+  },
+  "BlzGetUnitWeaponStringField": {
+    "file": "jassdocs/common.j",
+    "line": 27090
+  },
+  "BlzSetUnitWeaponBooleanField": {
+    "file": "jassdocs/common.j",
+    "line": 27095
+  },
+  "BlzSetUnitWeaponIntegerField": {
+    "file": "jassdocs/common.j",
+    "line": 27100
+  },
+  "BlzSetUnitWeaponRealField": {
+    "file": "jassdocs/common.j",
+    "line": 27110
+  },
+  "BlzSetUnitWeaponStringField": {
+    "file": "jassdocs/common.j",
+    "line": 27115
+  },
+  "BlzGetUnitSkin": {
+    "file": "jassdocs/common.j",
+    "line": 27122
+  },
+  "BlzGetItemSkin": {
+    "file": "jassdocs/common.j",
+    "line": 27127
+  },
+  "BlzSetUnitSkin": {
+    "file": "jassdocs/common.j",
+    "line": 27144
+  },
+  "BlzSetItemSkin": {
+    "file": "jassdocs/common.j",
+    "line": 27149
+  },
+  "BlzCreateItemWithSkin": {
+    "file": "jassdocs/common.j",
+    "line": 27156
+  },
+  "BlzCreateUnitWithSkin": {
+    "file": "jassdocs/common.j",
+    "line": 27178
+  },
+  "BlzCreateDestructableWithSkin": {
+    "file": "jassdocs/common.j",
+    "line": 27191
+  },
+  "BlzCreateDestructableZWithSkin": {
+    "file": "jassdocs/common.j",
+    "line": 27204
+  },
+  "BlzCreateDeadDestructableWithSkin": {
+    "file": "jassdocs/common.j",
+    "line": 27215
+  },
+  "BlzCreateDeadDestructableZWithSkin": {
+    "file": "jassdocs/common.j",
+    "line": 27226
+  },
+  "BlzGetPlayerTownHallCount": {
+    "file": "jassdocs/common.j",
+    "line": 27253
+  },
+  "BlzQueueImmediateOrderById": {
+    "file": "jassdocs/common.j",
+    "line": 27259
+  },
+  "BlzQueuePointOrderById": {
+    "file": "jassdocs/common.j",
+    "line": 27269
+  },
+  "BlzQueueTargetOrderById": {
+    "file": "jassdocs/common.j",
+    "line": 27274
+  },
+  "BlzQueueInstantPointOrderById": {
+    "file": "jassdocs/common.j",
+    "line": 27279
+  },
+  "BlzQueueInstantTargetOrderById": {
+    "file": "jassdocs/common.j",
+    "line": 27284
+  },
+  "BlzQueueBuildOrderById": {
+    "file": "jassdocs/common.j",
+    "line": 27295
+  },
+  "BlzQueueNeutralImmediateOrderById": {
+    "file": "jassdocs/common.j",
+    "line": 27300
+  },
+  "BlzQueueNeutralPointOrderById": {
+    "file": "jassdocs/common.j",
+    "line": 27305
+  },
+  "BlzQueueNeutralTargetOrderById": {
+    "file": "jassdocs/common.j",
+    "line": 27310
+  },
+  "BlzGetUnitOrderCount": {
+    "file": "jassdocs/common.j",
+    "line": 27319
+  },
+  "BlzUnitClearOrders": {
+    "file": "jassdocs/common.j",
+    "line": 27327
+  },
+  "BlzUnitForceStopOrder": {
+    "file": "jassdocs/common.j",
+    "line": 27335
+  }
+}
